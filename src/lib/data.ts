@@ -7405,6 +7405,38 @@ export const series: Series[] = [
         ]
       }
     ]
+  },
+  {
+    id: 'underage',
+    title: 'underageTitle',
+    year: '2026',
+    posterUrl: 'https://l.top4top.io/p_3985tg7en1.jpg',
+    ageRating: 14,
+    rating: 8.4,
+    genres: ['Mystery', 'Social', 'Crime', 'Thriller', 'Youth', 'Drama', 'Suspense', 'Teen drama'],
+    description: 'underagePlot',
+    category: 'MBC Shahid',
+    audioTracks: ['Arabic'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://filemoon.sx/e/j4sp1sqa2neu', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://filemoon.sx/e/gfamyb7piz62', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://filemoon.sx/e/mzbdscvq18mf', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://filemoon.sx/e/vue89qjg2e3l', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://filemoon.sx/e/p2sd0zn9mghm', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://filemoon.sx/e/6cflp9vi3dup', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://bysesukior.com/e/zufwwvq7v7xp', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://filemoon.sx/e/8cukrufatlrm', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://filemoon.sx/e/q047dc2d5i0o', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://voe.sx/e/x9jw0qcxeteq', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://filemoon.sx/e/qthls34etcfv', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://filemoon.sx/e/1sdbb7ll1x7u', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 }
+        ]
+      }
+    ]
   }
 ];
 

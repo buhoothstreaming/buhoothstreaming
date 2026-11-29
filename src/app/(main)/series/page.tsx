@@ -138,12 +138,13 @@ export default function SeriesPage() {
   const vertaChip = "04. Verta";
   const virginsOneChip = "05. VirginsOne";
   const netflixChip = "06. Netflix";
-  const youthClassicsChip = "07. " + t('youthClassics');
-  const animationCategoryChip = `08. ${t('animationCategory')}`;
-  const fantasySeriesChip = `09. ${t('fantasySeries')}`;
-  const comedySeriesChip = `10. ${t('comedySeries')}`;
-  const dramaSeriesChip = `11. ${t('dramaSeries')}`;
-  const ramadanChip = `12. ${t('ramadan')}`;
+  const mbcShahidChip = `07. ${t('mbcShahid')}`;
+  const youthClassicsChip = "08. " + t('youthClassics');
+  const animationCategoryChip = `09. ${t('animationCategory')}`;
+  const fantasySeriesChip = `10. ${t('fantasySeries')}`;
+  const comedySeriesChip = `11. ${t('comedySeries')}`;
+  const dramaSeriesChip = `12. ${t('dramaSeries')}`;
+  const ramadanChip = `13. ${t('ramadan')}`;
 
   const chips = useMemo(() => {
     const baseChips = [
@@ -153,6 +154,7 @@ export default function SeriesPage() {
       vertaChip,
       virginsOneChip,
       netflixChip,
+      mbcShahidChip,
       youthClassicsChip,
       animationCategoryChip, 
       fantasySeriesChip,
@@ -164,7 +166,7 @@ export default function SeriesPage() {
       baseChips.push(t('adultContent'));
     }
     return baseChips;
-  }, [t, hideAdult, youthClassicsChip, animationCategoryChip, fantasySeriesChip, comedySeriesChip, dramaSeriesChip, ramadanChip]);
+  }, [t, hideAdult, mbcShahidChip, youthClassicsChip, animationCategoryChip, fantasySeriesChip, comedySeriesChip, dramaSeriesChip, ramadanChip]);
 
   useEffect(() => {
     if (chips.length > 1 && !activeChip) {
@@ -228,6 +230,8 @@ export default function SeriesPage() {
         filteredSeries = shuffledSeries.filter(item => item.category === 'VirginsOne');
     } else if (activeChip === netflixChip) {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Netflix');
+    } else if (activeChip === mbcShahidChip) {
+        filteredSeries = shuffledSeries.filter(item => item.category === 'MBC Shahid');
     } else if (activeChip === youthClassicsChip) {
         filteredSeries = shuffledSeries.filter(item => 
           item.category === 'Youth Classics' || 
@@ -254,7 +258,7 @@ export default function SeriesPage() {
     }
     
     return filteredSeries;
-  }, [activeChip, favorites, t, hideAdult, shuffledSeries, youthClassicsChip, animationCategoryChip, fantasySeriesChip, comedySeriesChip, dramaSeriesChip, ramadanChip]);
+  }, [activeChip, favorites, t, hideAdult, shuffledSeries, mbcShahidChip, youthClassicsChip, animationCategoryChip, fantasySeriesChip, comedySeriesChip, dramaSeriesChip, ramadanChip]);
 
   const handleChipClick = (chip: string) => {
     if (chip !== activeChip) {
@@ -290,6 +294,7 @@ export default function SeriesPage() {
                 activeChip === chip && chip === vertaChip && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent",
                 activeChip === chip && chip === virginsOneChip && "bg-[#e30000] text-white hover:bg-[#e30000]/90",
                 activeChip === chip && chip === netflixChip && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent",
+                activeChip === chip && chip === mbcShahidChip && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent",
                 activeChip === chip && chip === animationCategoryChip && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white",
                 activeChip === chip && chip === fantasySeriesChip && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent",
                 activeChip === chip && chip === comedySeriesChip && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent",
