@@ -3,7 +3,7 @@
 import AdvertBanner from '@/components/advert-banner';
 import ContentCard from '@/components/content-card';
 import { Button } from '@/components/ui/button';
-import { channels, C10SAT_REMOVED_CHANNEL_IDS } from '@/lib/data';
+import { channels, C10SAT_REMOVED_CHANNEL_IDS, getOtherChannels } from '@/lib/data';
 import { useEffect, useState, useMemo } from 'react';
 import { Separator } from '@/components/ui/separator';
 import ContentCardSkeleton from '@/components/content-card-skeleton';
@@ -71,7 +71,7 @@ export default function ChannelsPage() {
       return channels.filter(channel => favorites.has(channel.id));
     }
     if (activeCategoryId === 'other') {
-        return channels.filter(channel => channel.category === 'OTHER');
+        return getOtherChannels();
     }
     if (activeCategoryId === 'yiv') {
         return channels.filter(channel => channel.category === 'C10SAT' || channel.category === 'Yiv');
@@ -95,8 +95,8 @@ export default function ChannelsPage() {
   };
 
   const getChannelSubtitle = (channel: any) => {
-    if (activeCategoryId === 'other' && channel.category === 'OTHER') {
-        const otherChannels = channels.filter(c => c.category === 'OTHER');
+    if (activeCategoryId === 'other') {
+        const otherChannels = getOtherChannels();
         const index = otherChannels.findIndex(c => c.id === channel.id);
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }

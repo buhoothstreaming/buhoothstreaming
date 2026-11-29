@@ -64,6 +64,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'mystreet',
   'blades-magic',
   'dude-thats-my-ghost',
+  'in-your-arms',
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
@@ -83,6 +84,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'yomyat-saleh-yasser',
   'mystreet',
   'garteam',
+  'in-your-arms',
 ]);
 
 export default function SeriesPage() {
@@ -229,7 +231,7 @@ export default function SeriesPage() {
     } else if (activeChip === youthClassicsChip) {
         filteredSeries = shuffledSeries.filter(item => 
           item.category === 'Youth Classics' || 
-          ['mystery-lies', 'the-music-freaks', 'telegachers', 'love-island-minescope', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint'].includes(item.id)
+          ['mystery-lies', 'the-music-freaks', 'telegachers', 'love-island-minescope', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint', 'in-your-arms'].includes(item.id)
         );
     } else if (activeChip === animationCategoryChip) {
       filteredSeries = shuffledSeries.filter(item => item.category === 'رسوم متحركة');

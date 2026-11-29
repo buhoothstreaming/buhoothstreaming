@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
-import { channels, C10SAT_REMOVED_CHANNEL_IDS } from '@/lib/data';
+import { channels, C10SAT_REMOVED_CHANNEL_IDS, getOtherChannels } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import SafeImage from '@/components/safe-image';
 import { useRouter } from 'next/navigation';
@@ -71,7 +71,7 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
         initialCat = 'favorites';
       } else if (context === 'our-channels' && currentChannel?.category === 'OUR_CHANNELS') {
         initialCat = 'our-channels';
-      } else if (context === 'other' && currentChannel?.category === 'OTHER') {
+      } else if (context === 'other' && getOtherChannels().some(c => c.id === currentChannelId)) {
         initialCat = 'other';
       } else if (context === 'yiv' && (currentChannel?.category === 'C10SAT' || currentChannel?.category === 'Yiv')) {
         initialCat = 'yiv';
@@ -130,7 +130,7 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
       return channels.filter(channel => favorites.has(channel.id));
     }
     if (selectedCategory === 'other') {
-        return channels.filter(channel => channel.category === 'OTHER');
+        return getOtherChannels();
     }
     if (selectedCategory === 'yiv') {
         return channels.filter(channel => channel.category === 'C10SAT' || channel.category === 'Yiv');
@@ -161,8 +161,8 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
   };
 
   const getChannelSubtitle = (channel: any) => {
-    if (selectedCategory === 'other' && channel.category === 'OTHER') {
-        const otherChannels = channels.filter(c => c.category === 'OTHER');
+    if (selectedCategory === 'other') {
+        const otherChannels = getOtherChannels();
         const index = otherChannels.findIndex(c => c.id === channel.id);
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }

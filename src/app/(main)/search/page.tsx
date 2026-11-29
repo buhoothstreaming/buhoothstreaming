@@ -222,7 +222,8 @@ export default function SearchPage() {
               'mystreet',
               'yuzumi-rinelia',
               'karusel-disney-9',
-              'speedpaint'
+              'speedpaint',
+              'in-your-arms'
             ];
             const youthClassicsSeries = allSeriesPool.filter(s => youthClassicsIds.includes(s.id));
             allContent.push(...getFiltered(youthClassicsSeries).map(s => ({...s, type: 'series' as const})));

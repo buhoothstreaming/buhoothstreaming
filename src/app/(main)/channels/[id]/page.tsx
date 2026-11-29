@@ -1,6 +1,6 @@
 'use client'
 
-import { channels, C10SAT_REMOVED_CHANNEL_IDS } from '@/lib/data';
+import { channels, C10SAT_REMOVED_CHANNEL_IDS, getOtherChannels } from '@/lib/data';
 import { notFound, useParams, useRouter } from 'next/navigation';
 import { useLanguage } from '@/contexts/language-context';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
@@ -147,8 +147,8 @@ export default function ChannelPlayerPage() {
     }
 
     // 2. If browsing context was Other, use Other localized numbering
-    if (context === 'other' && channel.category === 'OTHER') {
-        const otherChannels = channels.filter(c => c.category === 'OTHER');
+    if (context === 'other') {
+        const otherChannels = getOtherChannels();
         const index = otherChannels.findIndex(c => c.id === channel.id);
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }
