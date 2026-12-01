@@ -5630,12 +5630,14 @@ export const series: Series[] = [
           { episodeNumber: 17, title: 'd4_s2e17_title', description: 'd4_s2e17_desc', streamUrl: 'https://www.youtube.com/embed/jEAejNgnPHc?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/jEAejNgnPHc/0.jpg', ageRating: 7 },
           { episodeNumber: 18, title: 'd4_s2e18_title', description: 'd4_s2e18_desc', streamUrl: 'https://www.youtube.com/embed/GlSZEb4zLKg?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/GlSZEb4zLKg/0.jpg', ageRating: 7 },
           { episodeNumber: 19, title: 'd4_s2e19_title', description: 'd4_s2e19_desc', streamUrl: 'https://www.youtube.com/embed/pCQEaoUA9W8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/pCQEaoUA9W8/0.jpg', ageRating: 7 },
-          { episodeNumber: 20, title: 'd4_s2e20_title', description: 'd4_s2e20_desc', streamUrl: 'https://www.youtube.com/embed/LqmQ8EF8sb8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/LqmQ8EF8sb8/0.jpg', ageRating: 7 },
+          { episodeNumber: 20, title: 'd4_s2e20_title', description: 'd4_s2e20_desc', streamUrl: 'https://www.youtube.com/embed/KHBWKPAAKCw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/KHBWKPAAKCw/0.jpg', ageRating: 7 },
           { episodeNumber: 21, title: 'd4_s2e21_title', description: 'd4_s2e21_desc', streamUrl: 'https://www.youtube.com/embed/crUUF0eV_G8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/crUUF0eV_G8/0.jpg', ageRating: 7 },
           { episodeNumber: 22, title: 'd4_s2e22_title', description: 'd4_s2e22_desc', streamUrl: 'https://www.youtube.com/embed/PUUcvTZZyyU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/PUUcvTZZyyU/0.jpg', ageRating: 7 },
           { episodeNumber: 23, title: 'd4_s2e23_title', description: 'd4_s2e23_desc', streamUrl: 'https://www.youtube.com/embed/sEfOoOv2IlM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/sEfOoOv2IlM/0.jpg', ageRating: 7 },
           { episodeNumber: 24, title: 'd4_s2e24_title', description: 'd4_s2e24_desc', streamUrl: 'https://www.youtube.com/embed/ldTwhrCjN3k?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ldTwhrCjN3k/0.jpg', ageRating: 7 },
-          { episodeNumber: 25, title: 'd4_s2e25_title', description: 'd4_s2e25_desc', streamUrl: 'https://www.youtube.com/embed/_ewr9Z-3SYw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/_ewr9Z-3SYw/0.jpg', ageRating: 7 }
+          { episodeNumber: 25, title: 'd4_s2e25_title', description: 'd4_s2e25_desc', streamUrl: 'https://www.youtube.com/embed/IeOQE_5yigw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/IeOQE_5yigw/0.jpg', ageRating: 7 },
+          { episodeNumber: 26, title: 'd4_s2e26_title', description: 'd4_s2e26_desc', streamUrl: 'https://www.youtube.com/embed/3t8OPBGo4os?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/3t8OPBGo4os/0.jpg', ageRating: 7 },
+          { episodeNumber: 27, title: 'd4_s2e27_title', description: 'd4_s2e27_desc', streamUrl: 'https://www.youtube.com/embed/Wog9J1YWh2E?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Wog9J1YWh2E/0.jpg', ageRating: 7 }
         ]
       }
     ]
