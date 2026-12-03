@@ -12,6 +12,7 @@ import PlayerSettingsSheet from '@/components/player-settings-sheet';
 import AdvertPlayer from '@/components/advert-player';
 import ContentWarning from '@/components/content-warning';
 import AgeRatingOverlay from '@/components/age-rating-overlay';
+import { recordMovieView } from '@/lib/view-counts';
 
 export default function MoviePlayerPage() {
   const params = useParams<{ id: string }>();
@@ -29,10 +30,18 @@ export default function MoviePlayerPage() {
   const [showAd, setShowAd] = useState(true);
   const [showWarning, setShowWarning] = useState(false);
   const [origin, setOrigin] = useState('');
+  const recordedMovieIdRef = useRef<string | null>(null);
 
   useEffect(() => {
     setOrigin(window.location.origin);
   }, []);
+
+  useEffect(() => {
+    if (!movie || showAd || showWarning) return;
+    if (recordedMovieIdRef.current === movie.id) return;
+    recordedMovieIdRef.current = movie.id;
+    recordMovieView(movie.id).catch(() => {});
+  }, [movie, showAd, showWarning]);
 
   const handleAdComplete = () => {
     setShowAd(false);

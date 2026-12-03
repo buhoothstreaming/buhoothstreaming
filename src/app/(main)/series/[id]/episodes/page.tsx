@@ -2,7 +2,7 @@
 'use client';
 
 import { series } from "@/lib/data";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, Eye } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import EpisodeThumbnail from "@/components/episode-thumbnail";
@@ -21,6 +21,11 @@ import { cn } from "@/lib/utils";
 import type { Season } from '@/lib/types';
 import AgeRatingBadge from "@/components/age-rating-badge";
 import { ScrollArea } from "@/components/ui/scroll-area";
+import {
+  formatViewCount,
+  getEpisodeKey,
+  subscribeToSeriesEpisodeViews,
+} from "@/lib/view-counts";
 
 export default function SeriesEpisodesPage() {
     const params = useParams<{ id: string }>();
@@ -28,13 +33,20 @@ export default function SeriesEpisodesPage() {
     const router = useRouter();
     const s = series.find(s => s.id === params.id);
     
-    const { t, direction } = useLanguage();
+    const { t, direction, language } = useLanguage();
     const BackIcon = direction === 'rtl' ? ArrowRight : ArrowLeft;
 
     const initialSeasonNum = parseInt(searchParams.get('season') || '1');
     const [selectedSeason, setSelectedSeason] = useState<Season | undefined>(
       s?.seasons.find(season => season.seasonNumber === initialSeasonNum) || s?.seasons[0]
     );
+    const [episodeViewCounts, setEpisodeViewCounts] = useState<Record<string, number>>({});
+
+    useEffect(() => {
+        if (!s?.id) return;
+        const unsubscribe = subscribeToSeriesEpisodeViews(s.id, setEpisodeViewCounts);
+        return () => unsubscribe();
+    }, [s?.id]);
 
     useEffect(() => {
         if (s) {
@@ -117,6 +129,10 @@ export default function SeriesEpisodesPage() {
                                 </h3>
                                 <p className="text-muted-foreground text-xs line-clamp-2 leading-relaxed h-8">
                                     {episode.title && t(episode.title) !== episode.title ? t(episode.title) : (episode.description ? t(episode.description) : "")}
+                                </p>
+                                <p className="text-[11px] text-muted-foreground flex items-center gap-1 tabular-nums pt-0.5">
+                                    <Eye className="w-3.5 h-3.5 shrink-0 text-primary/80" />
+                                    <span>{t('countOfViews')}: {formatViewCount(episodeViewCounts[getEpisodeKey(selectedSeason.seasonNumber, episode.episodeNumber)] ?? 0, language)}</span>
                                 </p>
                             </div>
                         </Link>

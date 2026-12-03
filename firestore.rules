@@ -1,0 +1,93 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidViewStat(data, contentId) {
+      return data.keys().hasAll(['contentId', 'contentType', 'views', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['contentId', 'contentType', 'views', 'createdAt', 'updatedAt'])
+        && isValidId(data.contentId)
+        && data.contentId == contentId
+        && data.contentType is string
+        && data.contentType in ['movie', 'series']
+        && data.views is int
+        && data.views >= 1
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidEpisodeViewStat(data, episodeDocId) {
+      return data.keys().hasAll(['seriesId', 'seasonNumber', 'episodeNumber', 'views', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['seriesId', 'seasonNumber', 'episodeNumber', 'views', 'createdAt', 'updatedAt'])
+        && isValidId(data.seriesId)
+        && data.seasonNumber is int
+        && data.seasonNumber >= 1
+        && data.seasonNumber <= 100
+        && data.episodeNumber is int
+        && data.episodeNumber >= 1
+        && data.episodeNumber <= 1000
+        && episodeDocId == data.seriesId + '_s' + string(data.seasonNumber) + '_e' + string(data.episodeNumber)
+        && data.views is int
+        && data.views >= 1
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /viewStats/{contentId} {
+      allow get: if isValidId(contentId);
+      allow list: if false;
+      allow create: if isValidId(contentId)
+        && isValidViewStat(incoming(), contentId)
+        && incoming().views == 1
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(contentId)
+        && isValidViewStat(incoming(), contentId)
+        && incoming().diff(existing()).affectedKeys().hasOnly(['views', 'updatedAt'])
+        && incoming().contentId == existing().contentId
+        && incoming().contentType == existing().contentType
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().views == existing().views + 1;
+      allow delete: if false;
+    }
+
+    match /episodeViewStats/{episodeDocId} {
+      allow get: if isValidId(episodeDocId);
+      allow list: if resource.data.seriesId is string
+        && isValidId(resource.data.seriesId)
+        && request.query.limit != null
+        && request.query.limit <= 500;
+      allow create: if isValidId(episodeDocId)
+        && isValidEpisodeViewStat(incoming(), episodeDocId)
+        && incoming().views == 1
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(episodeDocId)
+        && isValidEpisodeViewStat(incoming(), episodeDocId)
+        && incoming().diff(existing()).affectedKeys().hasOnly(['views', 'updatedAt'])
+        && incoming().seriesId == existing().seriesId
+        && incoming().seasonNumber == existing().seasonNumber
+        && incoming().episodeNumber == existing().episodeNumber
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().views == existing().views + 1;
+      allow delete: if false;
+    }
+  }
+}

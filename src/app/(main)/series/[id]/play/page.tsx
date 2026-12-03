@@ -16,6 +16,7 @@ import CustomVideoPlayer from '@/components/custom-video-player';
 import AgeRatingOverlay from '@/components/age-rating-overlay';
 import EndCard from '@/components/end-card';
 import { useContinueWatching } from '@/hooks/use-continue-watching';
+import { recordEpisodeView } from '@/lib/view-counts';
 
 export default function SeriesPlayerPage() {
   const params = useParams<{ id: string }>();
@@ -42,6 +43,7 @@ export default function SeriesPlayerPage() {
   const [showWarning, setShowWarning] = useState(false);
   const [episodeEnded, setEpisodeEnded] = useState(false);
   const [origin, setOrigin] = useState('');
+  const recordedEpisodeKeyRef = useRef<string | null>(null);
 
   useEffect(() => {
     setOrigin(window.location.origin);
@@ -59,6 +61,14 @@ export default function SeriesPlayerPage() {
         setContinueWatchingEpisode(params.id as string, currentSeason, currentEpisode);
     }
   }, [params.id, currentSeason, currentEpisode, setContinueWatchingEpisode]);
+
+  useEffect(() => {
+    if (!s || !currentEpisodeData || showAd || showWarning || episodeEnded) return;
+    const playKey = `${s.id}_s${currentSeason}_e${currentEpisodeData.episodeNumber}`;
+    if (recordedEpisodeKeyRef.current === playKey) return;
+    recordedEpisodeKeyRef.current = playKey;
+    recordEpisodeView(s.id, currentSeason, currentEpisodeData.episodeNumber).catch(() => {});
+  }, [s, currentSeason, currentEpisodeData, showAd, showWarning, episodeEnded]);
 
   useEffect(() => {
     if (s) {

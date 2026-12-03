@@ -1,0 +1,83 @@
+{
+  "entities": {
+    "ViewStat": {
+      "title": "ViewStat",
+      "description": "Tracks total viewer watch count for a movie or series.",
+      "type": "object",
+      "properties": {
+        "contentId": {
+          "type": "string",
+          "description": "Sanitized identifier of the movie or series.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "contentType": {
+          "type": "string",
+          "description": "Whether this record tracks a movie or a series.",
+          "enum": ["movie", "series"]
+        },
+        "views": {
+          "type": "integer",
+          "description": "Cumulative number of views recorded across viewers."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the counter document was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest recorded view."
+        }
+      },
+      "required": ["contentId", "contentType", "views", "createdAt", "updatedAt"]
+    },
+    "EpisodeViewStat": {
+      "title": "EpisodeViewStat",
+      "description": "Tracks viewer watch count for an individual series episode.",
+      "type": "object",
+      "properties": {
+        "seriesId": {
+          "type": "string",
+          "description": "Sanitized identifier of the parent series.",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "seasonNumber": {
+          "type": "integer",
+          "description": "Season number of the episode."
+        },
+        "episodeNumber": {
+          "type": "integer",
+          "description": "Episode number within the season."
+        },
+        "views": {
+          "type": "integer",
+          "description": "Cumulative number of views recorded for this episode."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when the episode counter document was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest recorded view."
+        }
+      },
+      "required": ["seriesId", "seasonNumber", "episodeNumber", "views", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/viewStats/{contentId}": {
+      "schema": { "$ref": "#/entities/ViewStat" },
+      "description": "Publicly readable, increment-only view counter documents keyed by sanitized movie or series ID."
+    },
+    "/episodeViewStats/{episodeDocId}": {
+      "schema": { "$ref": "#/entities/EpisodeViewStat" },
+      "description": "Publicly readable, increment-only view counter documents keyed by {seriesId}_s{seasonNumber}_e{episodeNumber}."
+    }
+  }
+}

@@ -7466,6 +7466,180 @@ export const series: Series[] = [
         ]
       }
     ]
+  },
+  {
+    id: 'big-brother-minescope',
+    title: 'bigBrotherMinescopeTitle',
+    year: '2015-2025',
+    posterUrl: 'https://up6.cc/2026/12/179631025389391.jpg',
+    ageRating: 14,
+    rating: 8.7,
+    genres: ['Reality-show', 'Entertainment', 'Animation', 'Youth'],
+    description: 'bigBrotherMinescopePlot',
+    category: 'VirginsOne',
+    audioTracks: ['English'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/JLMkknkpxM8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/JLMkknkpxM8/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/zJ05E19ul-M?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/zJ05E19ul-M/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/Dfi0eQzsH9o?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Dfi0eQzsH9o/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/koHGs7_KsKw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/koHGs7_KsKw/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/15zZ0_8ClAs?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/15zZ0_8ClAs/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/knO64ZzaO-M?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/knO64ZzaO-M/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/oomgVpFtADk?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/oomgVpFtADk/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/H9Pk7QvskPg?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/H9Pk7QvskPg/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/xHDH1hvRq5Q?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/xHDH1hvRq5Q/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/Etvtkk8ZZ4w?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Etvtkk8ZZ4w/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/KZK35Jg8hoI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/KZK35Jg8hoI/0.jpg', ageRating: 14 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://www.youtube.com/embed/RUvd0zdHVJE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/RUvd0zdHVJE/0.jpg', ageRating: 14 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://www.youtube.com/embed/2YLwgp2CuaE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/2YLwgp2CuaE/0.jpg', ageRating: 14 },
+          { episodeNumber: 14, title: 'Episode 14', streamUrl: 'https://www.youtube.com/embed/VbVVVKRzmSQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/VbVVVKRzmSQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 15, title: 'Episode 15', streamUrl: 'https://www.youtube.com/embed/22JjBEEaTUE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/22JjBEEaTUE/0.jpg', ageRating: 14 },
+          { episodeNumber: 16, title: 'Episode 16', streamUrl: 'https://www.youtube.com/embed/B6KyLYnqDzo?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/B6KyLYnqDzo/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 2,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/9i7D5cHELH4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/9i7D5cHELH4/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/kq6WfXfwf8o?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/kq6WfXfwf8o/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/vRdfKmzULWw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/vRdfKmzULWw/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/5_Pj4I0YBwc?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/5_Pj4I0YBwc/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/ldoQQXIULx8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ldoQQXIULx8/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/oVnSJL605QA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/oVnSJL605QA/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/XV5dHDyeCns?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/XV5dHDyeCns/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/PHUyJUro6zw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/PHUyJUro6zw/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/4viJE8VgG4A?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/4viJE8VgG4A/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/09rGvlyrWDA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/09rGvlyrWDA/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/6YrZVxcc49A?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/6YrZVxcc49A/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 3,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/ssLXGhbE8NI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ssLXGhbE8NI/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/Pvi_qe6Ds1Q?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Pvi_qe6Ds1Q/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/iB75t_X_tp8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/iB75t_X_tp8/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/Bm_VsoOBfDQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Bm_VsoOBfDQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/jaLJkqoGUu0?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/jaLJkqoGUu0/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/PnV6S_GBtHI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/PnV6S_GBtHI/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/lCdPbPeF70Q?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/lCdPbPeF70Q/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/GdGLJhAQc4A?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/GdGLJhAQc4A/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/0f42tZq8yHs?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/0f42tZq8yHs/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/XYMOsv0AOrI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/XYMOsv0AOrI/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/mvu7wfvqDN0?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/mvu7wfvqDN0/0.jpg', ageRating: 14 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://www.youtube.com/embed/heUipi6dUMA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/heUipi6dUMA/0.jpg', ageRating: 14 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://www.youtube.com/embed/bIVJbq1oQqU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/bIVJbq1oQqU/0.jpg', ageRating: 14 },
+          { episodeNumber: 14, title: 'Episode 14', streamUrl: 'https://www.youtube.com/embed/dLSoRHVn_Us?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/dLSoRHVn_Us/0.jpg', ageRating: 14 },
+          { episodeNumber: 15, title: 'Episode 15', streamUrl: 'https://www.youtube.com/embed/OpYEs4pBGGg?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/OpYEs4pBGGg/0.jpg', ageRating: 14 },
+          { episodeNumber: 16, title: 'Episode 16', streamUrl: 'https://www.youtube.com/embed/h3yuCTqT9_8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/h3yuCTqT9_8/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 4,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/42KzZU68DhQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/42KzZU68DhQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/iTQzaHSYNNI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/iTQzaHSYNNI/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/S12LstPNzyg?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/S12LstPNzyg/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/YfrXxFuw034?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/YfrXxFuw034/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/confOzNh6oc?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/confOzNh6oc/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/juiv3RJjQsI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/juiv3RJjQsI/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/V5X4CSm-yMA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/V5X4CSm-yMA/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/l_WLc0JhepQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/l_WLc0JhepQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/l9E9nPN5m2M?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/l9E9nPN5m2M/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/0UrC7_ZDdIo?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/0UrC7_ZDdIo/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/tQgOi2ZS8R0?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/tQgOi2ZS8R0/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 5,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/So4ctHYdjXs?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/So4ctHYdjXs/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/KKWd2J3R2NU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/KKWd2J3R2NU/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/fA87ckN3HZg?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/fA87ckN3HZg/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/vvbekPqvcJg?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/vvbekPqvcJg/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/euEo5VdkuDc?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/euEo5VdkuDc/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/ULSIObDQZd4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ULSIObDQZd4/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/SIPKpZ81MYE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/SIPKpZ81MYE/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/UhekdIMbFSc?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/UhekdIMbFSc/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/X1FQ7F0Fvqo?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/X1FQ7F0Fvqo/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/XeFHbae0GGA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/XeFHbae0GGA/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/zbI01YcvxmU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/zbI01YcvxmU/0.jpg', ageRating: 14 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://www.youtube.com/embed/r78pqJDu3fU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/r78pqJDu3fU/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 6,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/Wum5dP_IR1w?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Wum5dP_IR1w/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/WJE4mhf2GjY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/WJE4mhf2GjY/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/69_J-l3HPJU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/69_J-l3HPJU/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/158UE4_G2LQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/158UE4_G2LQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/NNlzyc8ntI0?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/NNlzyc8ntI0/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/zJb5r3T9FkA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/zJb5r3T9FkA/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/Q1hooQsqcMs?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Q1hooQsqcMs/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/riB9N42UcEU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/riB9N42UcEU/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/_UCqU8R4lcA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/_UCqU8R4lcA/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/fWXqtaDfivw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/fWXqtaDfivw/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/JTwNSerG3b0?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/JTwNSerG3b0/0.jpg', ageRating: 14 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://www.youtube.com/embed/GinugYe4e-c?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/GinugYe4e-c/0.jpg', ageRating: 14 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://www.youtube.com/embed/h9kkmvxzYmY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/h9kkmvxzYmY/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 7,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/iucDDeFdggE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/iucDDeFdggE/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/3JxWuhq_XmU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/3JxWuhq_XmU/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/sQBmOp2NT2k?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/sQBmOp2NT2k/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/twGHgO5ISrM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/twGHgO5ISrM/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/grCzsMoSc8M?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/grCzsMoSc8M/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/vHlZ2j9HeSA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/vHlZ2j9HeSA/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/RXvpz9XwIkw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/RXvpz9XwIkw/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/g0y1t-YymVQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/g0y1t-YymVQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/J_1ST2gbXMQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/J_1ST2gbXMQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/YjHb_Xa8NlQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/YjHb_Xa8NlQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/zfKCgjxywYg?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/zfKCgjxywYg/0.jpg', ageRating: 14 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://www.youtube.com/embed/pygTc2kFjwQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/pygTc2kFjwQ/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 8,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/zRv9d_1lKi4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/zRv9d_1lKi4/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/khhGZeWQgj8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/khhGZeWQgj8/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/pL6flLKhTds?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/pL6flLKhTds/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/vyvmbv-phmw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/vyvmbv-phmw/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/6RSG-zExWiU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/6RSG-zExWiU/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/vLDwbhumi4U?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/vLDwbhumi4U/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/a0KMrhdHvHY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/a0KMrhdHvHY/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/wajgjxBsG_k?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/wajgjxBsG_k/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/_iYyySDOHA4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/_iYyySDOHA4/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/EAJfosmnXG8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/EAJfosmnXG8/0.jpg', ageRating: 14 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://www.youtube.com/embed/ayLRmpPqPLM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ayLRmpPqPLM/0.jpg', ageRating: 14 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://www.youtube.com/embed/Ph08Hr2B-sQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Ph08Hr2B-sQ/0.jpg', ageRating: 14 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://www.youtube.com/embed/Z1zx8gAGDDs?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Z1zx8gAGDDs/0.jpg', ageRating: 14 }
+        ]
+      },
+      {
+        seasonNumber: 9,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.youtube.com/embed/Ly33T6lpPw4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Ly33T6lpPw4/0.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.youtube.com/embed/nBgnUI6vf80?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/nBgnUI6vf80/0.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.youtube.com/embed/LYQmHDffcCY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/LYQmHDffcCY/0.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.youtube.com/embed/gZrZoQFo-5U?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/gZrZoQFo-5U/0.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.youtube.com/embed/hWSj_MrU_24?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/hWSj_MrU_24/0.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.youtube.com/embed/g4SLKGhKtqM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/g4SLKGhKtqM/0.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.youtube.com/embed/tCY3_XlPOXI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/tCY3_XlPOXI/0.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/CuIP0PLBn7Y?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/CuIP0PLBn7Y/0.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/9mClxDDBZO4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/9mClxDDBZO4/0.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/Ko7ctIHhJcA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Ko7ctIHhJcA/0.jpg', ageRating: 14 }
+        ]
+      }
+    ]
   }
 ];
 

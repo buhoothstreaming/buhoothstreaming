@@ -5,7 +5,7 @@ import AgeRatingBadge from "@/components/age-rating-badge";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { movies } from "@/lib/data";
-import { Heart, Play, Star, ArrowLeft, ArrowRight, Clapperboard, Timer } from "lucide-react";
+import { Heart, Play, Star, ArrowLeft, ArrowRight, Clapperboard, Timer, Eye } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound, useParams, useRouter } from "next/navigation";
@@ -13,6 +13,7 @@ import { useState, useEffect } from "react";
 import { Skeleton } from "@/components/ui/skeleton";
 import { useLanguage } from "@/contexts/language-context";
 import { cn } from "@/lib/utils";
+import { formatViewCount, subscribeToContentViews } from "@/lib/view-counts";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -38,9 +39,16 @@ export default function MovieInfoPage() {
   const [timeLeft, setTimeLeft] = useState<{days: number, hours: number, minutes: number, seconds: number} | null>(null);
   const [posterSrc, setPosterSrc] = useState(movie?.posterUrl || '/images/placeholder-poster.png');
   const [posterError, setPosterError] = useState(false);
+  const [viewsCount, setViewsCount] = useState(0);
 
   const { t, direction, language } = useLanguage();
   const BackIcon = direction === 'rtl' ? ArrowRight : ArrowLeft;
+
+  useEffect(() => {
+    if (!movie?.id) return;
+    const unsubscribe = subscribeToContentViews(movie.id, setViewsCount);
+    return () => unsubscribe();
+  }, [movie?.id]);
 
   useEffect(() => {
     if (movie?.posterUrl) {
@@ -201,7 +209,7 @@ export default function MovieInfoPage() {
             </div>
             <div className="md:col-span-2 space-y-4">
               <h1 className="text-4xl font-bold">{t(movie.title)}</h1>
-              <div className="flex items-center gap-2 text-muted-foreground">
+              <div className="flex items-center gap-2 text-muted-foreground flex-wrap">
                 <span>{yearDisplay}</span>
                 <span>&#8226;</span>
                 <AgeRatingBadge rating={movie.ageRating} />
@@ -209,6 +217,12 @@ export default function MovieInfoPage() {
                 <div className="flex items-center gap-1">
                   <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" />
                   <span>{movie.rating}</span>
+                </div>
+                <span>&#8226;</span>
+                <div className="flex items-center gap-1.5 text-foreground/90">
+                  <Eye className="w-4 h-4 text-primary" />
+                  <span className="font-medium">{t('countOfViews')}:</span>
+                  <span className="tabular-nums font-semibold">{formatViewCount(viewsCount, language)}</span>
                 </div>
               </div>
               

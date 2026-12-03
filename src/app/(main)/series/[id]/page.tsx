@@ -5,7 +5,7 @@ import AgeRatingBadge from "@/components/age-rating-badge";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { series } from "@/lib/data";
-import { Heart, Play, Star, ArrowLeft, ArrowRight, Clapperboard, ChevronRight, ChevronLeft, Timer } from "lucide-react";
+import { Heart, Play, Star, ArrowLeft, ArrowRight, Clapperboard, ChevronRight, ChevronLeft, Timer, Eye } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import EpisodeThumbnail from "@/components/episode-thumbnail";
@@ -34,6 +34,12 @@ import {
 import { cn } from "@/lib/utils";
 import type { Season } from '@/lib/types';
 import { useContinueWatching } from "@/hooks/use-continue-watching";
+import {
+  formatViewCount,
+  getEpisodeKey,
+  subscribeToContentViews,
+  subscribeToSeriesEpisodeViews,
+} from "@/lib/view-counts";
 
 const FAVORITES_KEY = 'favorite_series';
 
@@ -52,10 +58,22 @@ export default function SeriesInfoPage() {
     const [timeLeft, setTimeLeft] = useState<{days: number, hours: number, minutes: number, seconds: number} | null>(null);
     const [posterSrc, setPosterSrc] = useState(s?.posterUrl || '/images/placeholder-poster.png');
     const [posterError, setPosterError] = useState(false);
+    const [seriesViewsCount, setSeriesViewsCount] = useState(0);
+    const [episodeViewCounts, setEpisodeViewCounts] = useState<Record<string, number>>({});
 
     const { t, direction, language } = useLanguage();
     const BackIcon = direction === 'rtl' ? ArrowRight : ArrowLeft;
     const MoreIcon = direction === 'rtl' ? ChevronLeft : ChevronRight;
+
+    useEffect(() => {
+        if (!s?.id) return;
+        const unsubscribeSeries = subscribeToContentViews(s.id, setSeriesViewsCount);
+        const unsubscribeEpisodes = subscribeToSeriesEpisodeViews(s.id, setEpisodeViewCounts);
+        return () => {
+            unsubscribeSeries();
+            unsubscribeEpisodes();
+        };
+    }, [s?.id]);
 
     useEffect(() => {
         if (s?.posterUrl) {
@@ -303,6 +321,12 @@ export default function SeriesInfoPage() {
                             <span>{`${totalSeasons} ${t('seasons')}`}</span>
                             <span>&#8226;</span>
                             <span>{`${totalEpisodes} ${t('episodes')}`}</span>
+                            <span>&#8226;</span>
+                            <div className="flex items-center gap-1.5 text-foreground/90">
+                                <Eye className="w-4 h-4 text-primary" />
+                                <span className="font-medium">{t('countOfViews')}:</span>
+                                <span className="tabular-nums font-semibold">{formatViewCount(seriesViewsCount, language)}</span>
+                            </div>
                         </div>
                         <p className="text-lg leading-relaxed">
                             {t(s.description || 'seriesDescription')}
@@ -417,6 +441,10 @@ export default function SeriesInfoPage() {
                                 <div className={cn("flex-1 text-sm", direction === 'rtl' ? 'text-right' : 'text-left')}>
                                     <p className="font-semibold">{`${t('season')} ${continueWatching.season} - ${t('episode')} ${continueWatching.episode}`}</p>
                                     <p className="text-muted-foreground">{continueWatchingEpisodeData.title ? t(continueWatchingEpisodeData.title) : (continueWatchingEpisodeData.description ? t(continueWatchingEpisodeData.description) : `${t('episode')} ${continueWatching.episode}`)}</p>
+                                    <p className="text-xs text-muted-foreground flex items-center gap-1 mt-1 tabular-nums">
+                                        <Eye className="w-3.5 h-3.5 shrink-0 text-primary/80" />
+                                        <span>{t('countOfViews')}: {formatViewCount(episodeViewCounts[getEpisodeKey(continueWatching.season, continueWatching.episode)] ?? 0, language)}</span>
+                                    </p>
                                 </div>
                             </div>
                         </Link>
@@ -463,6 +491,10 @@ export default function SeriesInfoPage() {
                             <div className={cn("flex-1 text-sm", direction === 'rtl' ? 'text-right' : 'text-left')}>
                                 <p className="font-semibold">{t('episode')} {episode.episodeNumber}</p>
                                 <p className="text-muted-foreground truncate max-w-xs">{episode.title ? t(episode.title) : (episode.description ? t(episode.description) : `${t('episode')} ${episode.episodeNumber}`)}</p>
+                                <p className="text-xs text-muted-foreground flex items-center gap-1 mt-1 tabular-nums">
+                                    <Eye className="w-3.5 h-3.5 shrink-0 text-primary/80" />
+                                    <span>{t('countOfViews')}: {formatViewCount(episodeViewCounts[getEpisodeKey(selectedSeason?.seasonNumber || 1, episode.episodeNumber)] ?? 0, language)}</span>
+                                </p>
                             </div>
                         </Link>
                     ))}

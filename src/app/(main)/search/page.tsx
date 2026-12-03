@@ -196,7 +196,7 @@ export default function SearchPage() {
               s.category === 'Verta' || 
               s.category === 'VIVA' || 
               s.category === 'VirginsOne' ||
-              ['yomyat-daaboul-wa-alishko', 'yomyat-hamody-saif', 'kaido-moon-craft', 'sharara-show', 'deviantart-arabic', 'dont-mess-with-the-angel', 'love-island-minescope', 'mystery-lies', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint', 'garteam'].includes(s.id)
+              ['yomyat-daaboul-wa-alishko', 'yomyat-hamody-saif', 'kaido-moon-craft', 'sharara-show', 'deviantart-arabic', 'dont-mess-with-the-angel', 'love-island-minescope', 'mystery-lies', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint', 'garteam', 'big-brother-minescope'].includes(s.id)
             );
             allContent.push(...getFiltered(mineScopeSeries).map(s => ({...s, type: 'series' as const})));
         } else if (activeChip === joyt1Chip) {
@@ -223,7 +223,8 @@ export default function SearchPage() {
               'yuzumi-rinelia',
               'karusel-disney-9',
               'speedpaint',
-              'in-your-arms'
+              'in-your-arms',
+              'big-brother-minescope'
             ];
             const youthClassicsSeries = allSeriesPool.filter(s => youthClassicsIds.includes(s.id));
             allContent.push(...getFiltered(youthClassicsSeries).map(s => ({...s, type: 'series' as const})));
