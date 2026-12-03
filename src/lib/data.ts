@@ -3724,7 +3724,7 @@ export const series: Series[] = [
   {
     id: 'yomyat-cn-johnny-al-jameel',
     title: 'yomyatCnJohnnyAlJameel',
-    year: '2025-',
+    year: '2025',
     posterUrl: 'https://f.top4top.io/p_3696zcdqi1.jpeg',
     ageRating: 12,
     rating: 7.0,
@@ -3855,7 +3855,7 @@ export const series: Series[] = [
   {
     id: 'chloe-the-butterfly-girl',
     title: 'chloeTheButterflyGirl',
-    year: '2025-',
+    year: '2025-2026',
     posterUrl: 'https://g.top4top.io/p_39000du4z1.png',
     ageRating: 12,
     rating: 7.5,
@@ -5637,7 +5637,8 @@ export const series: Series[] = [
           { episodeNumber: 24, title: 'd4_s2e24_title', description: 'd4_s2e24_desc', streamUrl: 'https://www.youtube.com/embed/ldTwhrCjN3k?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ldTwhrCjN3k/0.jpg', ageRating: 7 },
           { episodeNumber: 25, title: 'd4_s2e25_title', description: 'd4_s2e25_desc', streamUrl: 'https://www.youtube.com/embed/IeOQE_5yigw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/IeOQE_5yigw/0.jpg', ageRating: 7 },
           { episodeNumber: 26, title: 'd4_s2e26_title', description: 'd4_s2e26_desc', streamUrl: 'https://www.youtube.com/embed/3t8OPBGo4os?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/3t8OPBGo4os/0.jpg', ageRating: 7 },
-          { episodeNumber: 27, title: 'd4_s2e27_title', description: 'd4_s2e27_desc', streamUrl: 'https://www.youtube.com/embed/Wog9J1YWh2E?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Wog9J1YWh2E/0.jpg', ageRating: 7 }
+          { episodeNumber: 27, title: 'd4_s2e27_title', description: 'd4_s2e27_desc', streamUrl: 'https://www.youtube.com/embed/Wog9J1YWh2E?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Wog9J1YWh2E/0.jpg', ageRating: 7 },
+          { episodeNumber: 28, title: 'd4_s2e28_title', description: 'd4_s2e28_desc', streamUrl: 'https://www.youtube.com/embed/gkKO2JME_vo?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/gkKO2JME_vo/0.jpg', ageRating: 7 }
         ]
       }
     ]
@@ -7436,6 +7437,32 @@ export const series: Series[] = [
           { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://voe.sx/e/x9jw0qcxeteq', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
           { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://filemoon.sx/e/qthls34etcfv', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 },
           { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://filemoon.sx/e/1sdbb7ll1x7u', thumbnailUrl: 'https://l.top4top.io/p_3985tg7en1.jpg', ageRating: 14 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'criminart',
+    title: 'criminartTitle',
+    year: '2015-2026',
+    posterUrl: 'https://up6.cc/2026/12/17962916732141.jpg',
+    ageRating: 12,
+    rating: 8.6,
+    genres: ['Comedy', 'Drama', 'Crime', 'Slice-of-life', 'Animation'],
+    description: 'criminartPlot',
+    category: 'رسوم متحركة',
+    audioTracks: ['Russian'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          { episodeNumber: 1, title: 'criminart_s1e1_title', description: 'criminart_s1e1_title', streamUrl: 'https://www.youtube.com/embed/AGkNhuf8hQo?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/AGkNhuf8hQo/0.jpg', ageRating: 12 },
+          { episodeNumber: 2, title: 'criminart_s1e2_title', description: 'criminart_s1e2_title', streamUrl: 'https://www.youtube.com/embed/jj9IYa52QMo?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/jj9IYa52QMo/0.jpg', ageRating: 12 },
+          { episodeNumber: 3, title: 'criminart_s1e3_title', description: 'criminart_s1e3_title', streamUrl: 'https://www.youtube.com/embed/WkwBWVvgnaA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/WkwBWVvgnaA/0.jpg', ageRating: 12 },
+          { episodeNumber: 4, title: 'criminart_s1e4_title', description: 'criminart_s1e4_title', streamUrl: 'https://www.youtube.com/embed/ihcsiA4-LKE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ihcsiA4-LKE/0.jpg', ageRating: 16 },
+          { episodeNumber: 5, title: 'criminart_s1e5_title', description: 'criminart_s1e5_title', streamUrl: 'https://www.youtube.com/embed/8iQLG5Hj9ZI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/8iQLG5Hj9ZI/0.jpg', ageRating: 12 },
+          { episodeNumber: 6, title: 'criminart_s1e6_title', description: 'criminart_s1e6_title', streamUrl: 'https://www.youtube.com/embed/2I5A-V_WhG4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/2I5A-V_WhG4/0.jpg', ageRating: 16 }
         ]
       }
     ]

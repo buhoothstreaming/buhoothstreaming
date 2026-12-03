@@ -65,6 +65,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'blades-magic',
   'dude-thats-my-ghost',
   'in-your-arms',
+  'criminart',
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
@@ -85,6 +86,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'mystreet',
   'garteam',
   'in-your-arms',
+  'criminart',
 ]);
 
 export default function SeriesPage() {
