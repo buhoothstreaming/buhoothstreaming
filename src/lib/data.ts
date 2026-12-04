@@ -3032,6 +3032,14 @@ export const series: Series[] = [
             thumbnailUrl: 'https://c.top4top.io/p_3984lvt1s1.jpeg',
             description: 'voices_s1e14_desc',
             ageRating: 12,
+          },
+          {
+            episodeNumber: 15,
+            title: 'voices_s1e15_title',
+            streamUrl: 'https://files.catbox.moe/iv0k79.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179634394409291.jpeg',
+            description: 'voices_s1e15_desc',
+            ageRating: 12,
           }
         ]
       }

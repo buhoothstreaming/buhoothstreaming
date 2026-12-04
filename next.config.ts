@@ -27,6 +27,9 @@ const nextConfig: NextConfig = {
     ],
   },
   webpack: (config, { dev, isServer }) => {
+    if (dev) {
+      config.cache = false;
+    }
     if (!isServer) {
       config.output.chunkLoadTimeout = 300000;
       if (dev) {
