@@ -4038,6 +4038,15 @@ export const series: Series[] = [
           { episodeNumber: 29, title: 'daaboul_s2e29_title', description: 'daaboul_s2e29_desc', streamUrl: 'https://www.youtube.com/embed/bD5_P5QRaQE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/bD5_P5QRaQE/0.jpg', ageRating: 7 },
           { episodeNumber: 30, title: 'daaboul_s2e30_title', description: 'daaboul_s2e30_desc', streamUrl: 'https://www.youtube.com/embed/KdXs55M46lQ?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/KdXs55M46lQ/0.jpg', ageRating: 7 },
         ]
+      },
+      {
+        seasonNumber: 3,
+        episodes: [
+          { episodeNumber: 1, title: 'daaboul_s3e1_title', description: 'daaboul_s3e1_desc', streamUrl: 'https://www.youtube.com/embed/FH7iTsJ5JB4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/FH7iTsJ5JB4/0.jpg', ageRating: 7 },
+          { episodeNumber: 2, title: 'daaboul_s3e2_title', description: 'daaboul_s3e2_desc', streamUrl: 'https://www.youtube.com/embed/7dy9pNgcp3E?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/7dy9pNgcp3E/0.jpg', ageRating: 7 },
+          { episodeNumber: 3, title: 'daaboul_s3e3_title', description: 'daaboul_s3e3_desc', streamUrl: 'https://www.youtube.com/embed/cQ4EEvTK_pA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/cQ4EEvTK_pA/0.jpg', ageRating: 7 },
+          { episodeNumber: 4, title: 'daaboul_s3e4_title', description: 'daaboul_s3e4_desc', streamUrl: 'https://www.youtube.com/embed/3oOcFoaxjvY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/3oOcFoaxjvY/0.jpg', ageRating: 7 },
+        ]
       }
     ]
   },
