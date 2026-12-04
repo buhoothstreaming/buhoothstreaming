@@ -62,14 +62,22 @@ export const channels: Channel[] = [
     id: 'buhooth-2',
     name: 'Buhooth 2',
     number: '0002',
-    logo: 'https://j.top4top.io/p_3919d6cct1.jpeg',
+    logo: 'https://up6.cc/2026/12/17963942368871.jpeg',
     streamUrl: 'https://canva.link/72rnwfjtewz1w4g',
+    category: 'OUR_CHANNELS',
+  },
+  {
+    id: 'buhooth-3',
+    name: 'Buhooth 3',
+    number: '0003',
+    logo: 'https://up6.cc/2026/12/179639423697292.jpeg',
+    streamUrl: 'https://canva.link/j5qgg37rtjl9r1l',
     category: 'OUR_CHANNELS',
   },
   {
     id: 'buhooth-showcase',
     name: 'Buhooth Showcase',
-    number: '0003',
+    number: '0004',
     logo: 'https://l.top4top.io/p_37939cjbs1.jpeg',
     streamUrl: [
       'https://canva.link/k028xok68icdgos',
@@ -80,7 +88,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-365',
     name: 'Buhooth 365',
-    number: '0004',
+    number: '0005',
     logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
     streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
     category: 'OUR_CHANNELS',
@@ -88,7 +96,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-comedy',
     name: 'Buhooth Comedy',
-    number: '0005',
+    number: '0006',
     logo: 'https://b.top4top.io/p_3782zr5c71.jpeg',
     streamUrl: [
       'https://canva.link/uev13hrrp4qoric',
@@ -99,7 +107,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-indigo',
     name: 'Buhooth Indigo',
-    number: '0006',
+    number: '0007',
     logo: 'https://b.top4top.io/p_3791luk581.jpeg',
     streamUrl: [
       'https://canva.link/i8g0lqa2iavorqq',
@@ -110,7 +118,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-kineko',
     name: 'Buhooth Kineko',
-    number: '0007',
+    number: '0008',
     logo: 'https://a.top4top.io/p_3924cjluj3.jpeg',
     streamUrl: [
       'https://canva.link/2zoxi27n3fbtak1',
@@ -121,7 +129,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-cinema',
     name: 'Buhooth Cinema',
-    number: '0008',
+    number: '0009',
     logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
     streamUrl: [
       'https://canva.link/r3jn6p5hd95r8af',
@@ -132,7 +140,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-series',
     name: 'Buhooth Series',
-    number: '0009',
+    number: '0010',
     logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
     streamUrl: [
       'https://canva.link/ajf4gj6rn4dp6pj',
@@ -143,7 +151,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-show',
     name: 'Buhooth Show',
-    number: '0010',
+    number: '0011',
     logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
     streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
     category: 'OUR_CHANNELS',
@@ -151,7 +159,7 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-fictions',
     name: 'Buhooth Fictions',
-    number: '0011',
+    number: '0012',
     logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
     streamUrl: 'https://canva.link/3oei5nv44alohy3',
     category: 'OUR_CHANNELS',
@@ -159,8 +167,8 @@ export const channels: Channel[] = [
   {
     id: 'buhooth-hikayat',
     name: 'Buhooth Hikayat',
-    number: '0012',
-    logo: 'https://i.top4top.io/p_3974ihtnk1.jpeg',
+    number: '0013',
+    logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
     streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
     category: 'OUR_CHANNELS',
   },
