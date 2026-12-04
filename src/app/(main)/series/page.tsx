@@ -87,6 +87,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'garteam',
   'in-your-arms',
   'criminart',
+  'musical-tendencies',
 ]);
 
 export default function SeriesPage() {

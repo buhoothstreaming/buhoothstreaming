@@ -1579,7 +1579,11 @@ export const translations: Record<Language, Record<string, string>> = {
         "biography": "سيرة ذاتية",
         "Biography": "سيرة ذاتية",
         "Part Duke": "بارت ديوك",
-        "part duke": "بارت ديوك"
+        "part duke": "بارت ديوك",
+        "musicalTendenciesTitle": "ميول موسيقية",
+        "musicalTendenciesPlot": "مرحبًا بكم في المواجهة المسرحية الحاسمة، حيث تتنافس الفرق المتخاصمة في معارك غنائية حماسية بين الفتيات ضد الفتيان، والمراهقين ضد الآباء، ومعارك الغناء العائلية من أجل الفخر والسيطرة. ومع اشتداد الصدامات الموسيقية التي تدفع كل متسابق إلى أقصى حدوده، يجد ماريا ريتشي ودانيال ماغري نفسيهما عالقين بين أضواء المنافسة، والثنائيات الموسيقية السريعة المليئة بالطاقة، وقصة رومانسية لا يمكن إنكارها.",
+        "musicalTendencies_s1e1_title": "معركة غناء أفماو (الجزء الأول)",
+        "musicalTendencies_s1e1_desc": "معركة غناء أفماو (الجزء الأول)"
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3161,6 +3165,10 @@ export const translations: Record<Language, Record<string, string>> = {
         "biography": "Biography",
         "Biography": "Biography",
         "Part Duke": "Part Duke",
-        "part duke": "Part Duke"
+        "part duke": "Part Duke",
+        "musicalTendenciesTitle": "Musical Tendencies",
+        "musicalTendenciesPlot": "Welcome to the ultimate stage showdown, where rival teams face off in electrifying Girls vs. Boys, Teens vs. Parents, and family singing battles for pride and dominance. As fierce musical clashes push every competitor to their limit, Maria Richi and Daniel Magre find themselves caught between rival spotlights, high-energy Nightcore duets, and an undeniable romance.",
+        "musicalTendencies_s1e1_title": "Aphmau's singing battle (Part 1)",
+        "musicalTendencies_s1e1_desc": "Aphmau's singing battle (Part 1)"
     }
 };

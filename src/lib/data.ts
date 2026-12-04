@@ -3989,7 +3989,7 @@ export const series: Series[] = [
           { episodeNumber: 5, title: 'daaboul_s1e5_title', description: 'daaboul_s1e5_desc', streamUrl: 'https://www.youtube.com/embed/i-JuHYzBL4w?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/i-JuHYzBL4w/0.jpg', ageRating: 12 },
           { episodeNumber: 6, title: 'daaboul_s1e6_title', description: 'daaboul_s1e6_desc', streamUrl: 'https://www.youtube.com/embed/0iBG0nJqvBM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/0iBG0nJqvBM/0.jpg', ageRating: 7 },
           { episodeNumber: 7, title: 'daaboul_s1e7_title', description: 'daaboul_s1e7_desc', streamUrl: 'https://www.youtube.com/embed/0vo14ndqqT8?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/0vo14ndqqT8/0.jpg', ageRating: 7 },
-          { episodeNumber: 8, title: 'daaboul_s1e8_title', description: 'daaboul_s1e8_desc', streamUrl: 'https://www.youtube.com/embed/7ZAJwXIdDqI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/7ZAJwXIdDqI/0.jpg', ageRating: 7 },
+          { episodeNumber: 8, title: 'daaboul_s1e8_title', description: 'daaboul_s1e8_desc', streamUrl: 'https://www.youtube.com/embed/SIr25ScIXCY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/SIr25ScIXCY/0.jpg', ageRating: 7 },
           { episodeNumber: 9, title: 'daaboul_s1e9_title', description: 'daaboul_s1e9_desc', streamUrl: 'https://www.youtube.com/embed/8yxMiJlg9UM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/8yxMiJlg9UM/0.jpg', ageRating: 7 },
           { episodeNumber: 10, title: 'daaboul_s1e10_title', description: 'daaboul_s1e10_desc', streamUrl: 'https://www.youtube.com/embed/nK6uQk3oA-w?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/nK6uQk3oA-w/0.jpg', ageRating: 7 },
           { episodeNumber: 11, title: 'daaboul_s1e11_title', description: 'daaboul_s1e11_desc', streamUrl: 'https://www.youtube.com/embed/jWAT2V0zzgM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/jWAT2V0zzgM/0.jpg', ageRating: 7 },
@@ -7664,6 +7664,34 @@ export const series: Series[] = [
           { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.youtube.com/embed/CuIP0PLBn7Y?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/CuIP0PLBn7Y/0.jpg', ageRating: 14 },
           { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://www.youtube.com/embed/9mClxDDBZO4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/9mClxDDBZO4/0.jpg', ageRating: 14 },
           { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://www.youtube.com/embed/Ko7ctIHhJcA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Ko7ctIHhJcA/0.jpg', ageRating: 14 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'musical-tendencies',
+    title: 'musicalTendenciesTitle',
+    year: '2016',
+    posterUrl: 'https://up6.cc/2026/12/17964177144321.jpeg',
+    ageRating: 12,
+    rating: 8.2,
+    genres: ['Romance', 'Drama', 'Musical', 'Teen drama', 'Youth'],
+    description: 'musicalTendenciesPlot',
+    category: '4Entertainment',
+    audioTracks: ['Bulgarian'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          {
+            episodeNumber: 1,
+            title: 'musicalTendencies_s1e1_title',
+            description: 'musicalTendencies_s1e1_desc',
+            streamUrl: 'https://files.catbox.moe/7zq7rz.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179641851347831.jpeg',
+            ageRating: 12
+          }
         ]
       }
     ]
