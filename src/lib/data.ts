@@ -7691,6 +7691,38 @@ export const series: Series[] = [
             streamUrl: 'https://files.catbox.moe/7zq7rz.mp4',
             thumbnailUrl: 'https://up6.cc/2026/12/179641851347831.jpeg',
             ageRating: 12
+          },
+          {
+            episodeNumber: 2,
+            title: 'musicalTendencies_s1e2_title',
+            description: 'musicalTendencies_s1e2_desc',
+            streamUrl: 'https://files.catbox.moe/z931y0.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179642569642541.jpeg',
+            ageRating: 12
+          },
+          {
+            episodeNumber: 3,
+            title: 'musicalTendencies_s1e3_title',
+            description: 'musicalTendencies_s1e3_desc',
+            streamUrl: 'https://files.catbox.moe/8ncrxu.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179642924489251.jpeg',
+            ageRating: 14
+          },
+          {
+            episodeNumber: 4,
+            title: 'musicalTendencies_s1e4_title',
+            description: 'musicalTendencies_s1e4_desc',
+            streamUrl: 'https://files.catbox.moe/zydpc8.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179643219435961.jpeg',
+            ageRating: 14
+          },
+          {
+            episodeNumber: 5,
+            title: 'musicalTendencies_s1e5_title',
+            description: 'musicalTendencies_s1e5_desc',
+            streamUrl: 'https://files.catbox.moe/8mwmpt.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179643464021031.jpeg',
+            ageRating: 12
           }
         ]
       }
