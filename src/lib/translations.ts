@@ -668,6 +668,8 @@ export const translations: Record<Language, Record<string, string>> = {
         "daaboul_s3e4_desc": "وجه السطلة تحكم بنا",
         "daaboul_s3e5_title": "انقاذ دعبول من السجن",
         "daaboul_s3e5_desc": "انقاذ دعبول من السجن",
+        "daaboul_s3e6_title": "عليشكو العملاق",
+        "daaboul_s3e6_desc": "عليشكو العملاق",
         "minescopeCreativeSeries": "سلسلة إبداع MineScope",
         "minescopeCreativeSeriesPlot": "هذه فقرة قصيرة عن إبداع لجمهور MineScope الشبابي.",
         "creative_s1e1_title": "كواليس فيديو وأغاني",
@@ -1236,6 +1238,8 @@ export const translations: Record<Language, Record<string, string>> = {
         "d4_s3e4_desc": "البقاء على قيد الحياة من لعنة الوحش والمشعوذة",
         "d4_s3e5_title": "البقاء على قيد الحياة من توم المتكلم داخل تم تم تم سحور",
         "d4_s3e5_desc": "البقاء على قيد الحياة من توم المتكلم داخل تم تم تم سحور",
+        "d4_s3e6_title": "ديفور وهانك وشادو في تحدي البحث عن الزر",
+        "d4_s3e6_desc": "ديفور وهانك وشادو في تحدي البحث عن الزر",
         "garteamTitle": "فريق الزبالة",
         "garteamPlot": "مسلسل كوميدي ودرامي ساخر يتبع يوميات شرارة ومصطفى ورؤيا وبقية أفراد «فريق الزبالة» في سلسلة من المواقف الفوضوية والمقالب والصراعات المضحكة.",
         "garteam_s1e6_title": "الكل يكرهونني بسبب مصطفى",
@@ -1603,7 +1607,13 @@ export const translations: Record<Language, Record<string, string>> = {
         "musicalTendencies_s1e4_title": "الفتيات ضد الفتيان - معركة الغناء في الغابة",
         "musicalTendencies_s1e4_desc": "الفتيات ضد الفتيان - معركة الغناء في الغابة",
         "musicalTendencies_s1e5_title": "ثنائي نايتكور",
-        "musicalTendencies_s1e5_desc": "ثنائي نايتكور"
+        "musicalTendencies_s1e5_desc": "ثنائي نايتكور",
+        "loveAndCrimeTitle": "حب وجريمة",
+        "loveAndCrimePlot": "في عالم مشترك يجمع بين «كلوي: فتاة الفراشة» و«نيفـيريتا»، يدخل كل من كلوي أنتون، ولاريا سوفسكي، وتوماس أنتون، وأرتور ميغورتشي إلى كهف غامض، ليتحولوا بفعل ضباب عجيب. تتحول لاريا وأرتور إلى تشيكيتا وتشارلي بتلر، وهما فنانان مرحان يعشقان الرومانسية والرسم والفكاهة ومساعدة الآخرين، بينما يتحول كلوي وتوماس إلى هيناتا وريكاردو دي كارلي، الباحثين عن الإثارة والمنجذبين إلى الجريمة والسرقة والأكشن والانتقام. وعندما تختطف المنصتان الشريرتان المجسدتان روتيوب وكينوبويسك هيناتا دي كارلي، يضطر ريكاردو إلى توحيد قواه مع آل بتلر طيبي القلب لتنفيذ مهمة الإنقاذ الحاسمة.",
+        "americanPsychoTitle": "المختل الأمريكي",
+        "americanPsychoPlot": "في مدينة نيويورك عام 1987، يُخفي المدير التنفيذي الثري في مجال الاستثمار المصرفي باتريك بيتمان جانبه المظلم وشخصيته السيكوباتية عن زملائه وأصدقائه السطحيين، بينما ينحدر بشكل متزايد نحو الهوس والغرور وأعمال العنف المروعة.",
+        "friendsTitle": "فريندز",
+        "friendsPlot": "يتتبع المسلسل حياة ستة أصدقاء مقربين في العشرينيات من عمرهم—رايتشل ومونيكا وفيبي وجوي وتشاندلر وروس—وهم يخوضون معًا تحديات الحب والعمل والمواقف الكوميدية والحياة اليومية في مانهاتن، مع مقهاهم المفضل «سنترال بيرك» كملاذهم الدائم."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -2273,6 +2283,8 @@ export const translations: Record<Language, Record<string, string>> = {
         "daaboul_s3e4_desc": "Bucket-Face Controlled Us",
         "daaboul_s3e5_title": "Rescuing Daaboul from Prison",
         "daaboul_s3e5_desc": "Rescuing Daaboul from Prison",
+        "daaboul_s3e6_title": "Giant Alishko",
+        "daaboul_s3e6_desc": "Giant Alishko",
         "minescopeCreativeSeries": "MineScope Creative Series",
         "minescopeCreativeSeriesPlot": "This is a short segment about creativity for the young MineScope audience.",
         "creative_s1e1_title": "Behind the Scenes of Videos and Songs",
@@ -2841,6 +2853,8 @@ export const translations: Record<Language, Record<string, string>> = {
         "d4_s3e4_desc": "Surviving the Curse of the Monster and the Sorceress",
         "d4_s3e5_title": "Surviving Talking Tom Inside Tung Tung Tung Sahur",
         "d4_s3e5_desc": "Surviving Talking Tom Inside Tung Tung Tung Sahur",
+        "d4_s3e6_title": "D4, Hank, and Shadow in the Find the Button Challenge",
+        "d4_s3e6_desc": "D4, Hank, and Shadow in the Find the Button Challenge",
         "garteamTitle": "GARTEAM",
         "garteamPlot": "A satirical comedy-drama series following Sharara, Mustafa, Roaya, and the rest of the GARTEAM crew through a chaotic string of misadventures, pranks, and hilarious rivalries.",
         "garteam_s1e6_title": "Everyone Hates Me Because of Mustafa",
@@ -3209,6 +3223,12 @@ export const translations: Record<Language, Record<string, string>> = {
         "musicalTendencies_s1e4_title": "Girls vs. Boys - Forest Singing Battle",
         "musicalTendencies_s1e4_desc": "Girls vs. Boys - Forest Singing Battle",
         "musicalTendencies_s1e5_title": "Nightcore Duet",
-        "musicalTendencies_s1e5_desc": "Nightcore Duet"
+        "musicalTendencies_s1e5_desc": "Nightcore Duet",
+        "loveAndCrimeTitle": "Love & Crime",
+        "loveAndCrimePlot": "In a crossover world uniting Chloe: The Butterfly Girl and Neverita, Chloe Anton, Lariä Sovski, Thomas Anton, and Artür Migörče enter a mysterious cave and are transformed by a strange fog. Lariä and Artür become Chiquita and Charlie Butler, cheerful artists who love romance, drawing, humor, and helping others, while Chloe and Thomas become Hinata and Riccardo de Carli, thrill-seekers drawn to crime, stealing, action, and revenge. When the villainous humanized platforms Rutube and Kinopoisk kidnap Hinata de Carlie, Riccardo must join forces with the kind-hearted Butlers to pull off the ultimate rescue mission.",
+        "americanPsychoTitle": "American Psycho",
+        "americanPsychoPlot": "In 1987 New York City, wealthy investment banking executive Patrick Bateman hides his dark, psychopathic alter ego from his superficial colleagues and friends as he spirals deeper into obsession, vanity, and horrific acts of violence.",
+        "friendsTitle": "Friends",
+        "friendsPlot": "Six close-knit friends in their twenties—Rachel, Monica, Phoebe, Joey, Chandler, and Ross—navigate love, careers, heartbreak, and everyday life together in Manhattan, leaning on each other and their favorite hangout, Central Perk."
     }
 };

@@ -38,6 +38,7 @@ const ACTION_EXCLUDED_IDS = new Set([
   'yeni-sunucu-mustafadan-intikam-الماك',
   'minescope-red-wedding',
   'incredibles-2',
+  'love-and-crime',
 ]);
 
 const HORROR_EXCLUDED_IDS = new Set([
@@ -63,6 +64,8 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'al-hareefa-2',
   'flight-404',
   'pervaya',
+  'love-and-crime',
+  'american-psycho',
 ]);
 
 const COMEDY_EXCLUDED_IDS = new Set([
@@ -111,6 +114,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'moody-and-troublemaker-friends',
   'soul',
   'barbie',
+  'love-and-crime',
 ]);
 
 const FANTASY_EXCLUDED_IDS = new Set([
@@ -133,6 +137,7 @@ const FANTASY_EXCLUDED_IDS = new Set([
   'a-minecraft-movie',
   'enemies-to-lovers',
   'mad-hound',
+  'love-and-crime',
 ]);
 
 export default function MoviesPage() {
@@ -262,7 +267,7 @@ export default function MoviesPage() {
       case 'youth-cinema':
         filteredMovies = shuffledMovies.filter(movie => 
           movie.category === 'سينما الشباب' || 
-          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers'].includes(movie.id)
+          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime'].includes(movie.id)
         );
         break;
       case 'docstory':
