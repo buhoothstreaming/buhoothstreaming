@@ -283,7 +283,8 @@ export const channels: Channel[] = [
     logo: 'https://b.top4top.io/p_3826jgion1.png',
     streamUrl: [
       'https://canva.link/6z2rqkj4vlhbnx2',
-      'https://canva.link/38jcyp0h0eot0vh'
+      'https://canva.link/38jcyp0h0eot0vh',
+      'https://canva.link/s57jrlq4j3v1qkg'
     ],
     category: 'C10SAT',
   },
@@ -7797,6 +7798,14 @@ export const series: Series[] = [
             streamUrl: 'https://files.catbox.moe/3qb74g.mp4',
             thumbnailUrl: 'https://up6.cc/2026/12/179695739132641.jpeg',
             ageRating: 12
+          },
+          {
+            episodeNumber: 10,
+            title: 'musicalTendencies_s1e10_title',
+            description: 'musicalTendencies_s1e10_desc',
+            streamUrl: 'https://files.catbox.moe/mu4ows.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179701006949381.jpeg',
+            ageRating: 14
           }
         ]
       }
