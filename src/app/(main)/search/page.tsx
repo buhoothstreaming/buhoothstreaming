@@ -316,7 +316,7 @@ export default function SearchPage() {
     const isAdult = activeChip === t('adultContent');
     
     const pepinOriginalResults = isAdult 
-      ? results.filter((r): r is ((Movie & { type: 'movie' }) | (SeriesType & { type: 'series' })) => r.type !== 'channel' && (r.category === 'Pepin Original' || (('subCategories' in r) && r.subCategories?.includes('Pepin Original'))))
+      ? results.filter((r): r is ((Movie & { type: 'movie' }) | (SeriesType & { type: 'series' })) => r.type !== 'channel' && (r.category === 'Pepin Original' || Boolean(('subCategories' in r) && r.subCategories?.includes('Pepin Original'))))
       : [];
 
     const channelsResults = results.filter(r => r.type === 'channel');

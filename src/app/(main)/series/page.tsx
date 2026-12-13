@@ -66,6 +66,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'dude-thats-my-ghost',
   'in-your-arms',
   'criminart',
+  'kuu-kuu-harajuku',
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
