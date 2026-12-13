@@ -323,7 +323,7 @@ export default function SearchPage() {
     const moviesResults = results.filter(r => r.type === 'movie');
     const seriesResults = results.filter(r => r.type === 'series');
 
-    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime'];
+    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home'];
     const is4Ent = activeChip === virginsOneChip;
     const isJoyt1 = activeChip === joyt1Chip;
     const isYouthClassics = activeChip === youthClassicsChip;

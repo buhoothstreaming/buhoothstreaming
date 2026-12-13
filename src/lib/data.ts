@@ -2730,6 +2730,50 @@ export const movies: Movie[] = [
     audioTracks: ['English'],
     subtitleTracks: [],
   },
+  {
+    id: 'aphmaus-first-movie',
+    title: 'aphmausFirstMovieTitle',
+    year: 2026,
+    posterUrl: 'https://up6.cc/2026/12/179711108458261.png',
+    ageRating: 12,
+    rating: 8.4,
+    genres: ['Drama', 'Comedy', 'Animation', 'Entertainment'],
+    description: 'aphmausFirstMoviePlot',
+    category: 'MineScope Original',
+    subCategories: ['MineScope Original', 'سينما الشباب', 'Youth Cinema', 'VirginsOne', 'Original Movies'],
+    streamUrl: 'https://canva.link/a3jef4gb4p5g1e0',
+    audioTracks: ['English'],
+    subtitleTracks: [],
+  },
+  {
+    id: 'master-x-home',
+    title: 'masterXHomeTitle',
+    year: 2026,
+    posterUrl: 'https://up6.cc/2026/12/17971126632041.png',
+    ageRating: 12,
+    rating: 8.2,
+    genres: ['Comedy', 'Drama', 'Slice of Life'],
+    description: 'masterXHomePlot',
+    category: 'سينما الشباب',
+    subCategories: ['سينما الشباب', 'Youth Cinema', 'VirginsOne', 'Original Movies'],
+    streamUrl: 'https://canva.link/uywzwfxono7a4zg',
+    audioTracks: ['Arabic'],
+    subtitleTracks: [],
+  },
+  {
+    id: 'part-duke',
+    title: 'partDukeTitle',
+    year: 2026,
+    posterUrl: 'https://up6.cc/2026/12/179711295113071.png',
+    ageRating: 18,
+    rating: 8.0,
+    genres: ['Drama', 'Thriller', 'Erotic', 'Romance', 'Comedy', 'LGBTQ+', 'Gay', "Boys' Love"],
+    description: 'partDukePlot',
+    category: 'Pepin Original',
+    streamUrl: 'https://canva.link/gf95alwoshg5wuo',
+    audioTracks: ['Arabic'],
+    subtitleTracks: [],
+  },
 ];
 
 export const series: Series[] = [
@@ -2972,7 +3016,7 @@ export const series: Series[] = [
             episodeNumber: 2,
             title: 'voices_s1e2_title',
             streamUrl: 'https://j.top4top.io/m_3731kgx2s1.mp4',
-            thumbnailUrl: 'https://a.top4top.io/p_3731ihz441.jpeg',
+            thumbnailUrl: 'https://up6.cc/2026/12/179709573993311.jpeg',
             description: 'voices_s1e2_desc',
             ageRating: 12,
           },
@@ -2996,7 +3040,7 @@ export const series: Series[] = [
             episodeNumber: 5,
             title: 'voices_s1e5_title',
             streamUrl: 'https://h.top4top.io/m_37517hhyo1.mp4',
-            thumbnailUrl: 'https://g.top4top.io/p_3751e65g61.jpeg',
+            thumbnailUrl: 'https://up6.cc/2026/12/17970957400272.jpeg',
             description: 'voices_s1e5_desc',
             ageRating: 12,
           },
@@ -3004,7 +3048,7 @@ export const series: Series[] = [
             episodeNumber: 6,
             title: 'voices_s1e6_title',
             streamUrl: 'https://d.top4top.io/m_38089kap01.mp4',
-            thumbnailUrl: 'https://j.top4top.io/p_3808dh2771.jpeg',
+            thumbnailUrl: 'https://up6.cc/2026/12/179709574009843.jpeg',
             description: 'voices_s1e6_desc',
             ageRating: 12,
           },
@@ -3028,7 +3072,7 @@ export const series: Series[] = [
             episodeNumber: 9,
             title: 'voices_s1e9_title',
             streamUrl: 'https://b.top4top.io/m_3907uwpjw1.mp4',
-            thumbnailUrl: 'https://f.top4top.io/p_3907po01k1.jpeg',
+            thumbnailUrl: 'https://up6.cc/2026/12/179709574020374.jpeg',
             description: 'voices_s1e9_desc',
             ageRating: 12,
           },
@@ -4087,6 +4131,15 @@ export const series: Series[] = [
           { episodeNumber: 4, title: 'daaboul_s3e4_title', description: 'daaboul_s3e4_desc', streamUrl: 'https://www.youtube.com/embed/3oOcFoaxjvY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/3oOcFoaxjvY/0.jpg', ageRating: 7 },
           { episodeNumber: 5, title: 'daaboul_s3e5_title', description: 'daaboul_s3e5_desc', streamUrl: 'https://www.youtube.com/embed/Dchq7z8LnoU?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/Dchq7z8LnoU/0.jpg', ageRating: 7 },
           { episodeNumber: 6, title: 'daaboul_s3e6_title', description: 'daaboul_s3e6_desc', streamUrl: 'https://www.youtube.com/embed/DocYI9tYxfY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/DocYI9tYxfY/0.jpg', ageRating: 7 },
+          { episodeNumber: 7, title: 'daaboul_s3e7_title', description: 'daaboul_s3e7_desc', streamUrl: 'https://www.youtube.com/embed/FQM_KwFktYY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/FQM_KwFktYY/0.jpg', ageRating: 7 },
+          { episodeNumber: 8, title: 'daaboul_s3e8_title', description: 'daaboul_s3e8_desc', streamUrl: 'https://www.youtube.com/embed/J-tfGoIxMLk?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/J-tfGoIxMLk/0.jpg', ageRating: 7 },
+          { episodeNumber: 9, title: 'daaboul_s3e9_title', description: 'daaboul_s3e9_desc', streamUrl: 'https://www.youtube.com/embed/LxCUFNQKY4E?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/LxCUFNQKY4E/0.jpg', ageRating: 7 },
+          { episodeNumber: 10, title: 'daaboul_s3e10_title', description: 'daaboul_s3e10_desc', streamUrl: 'https://www.youtube.com/embed/oaIW6qUqKek?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/oaIW6qUqKek/0.jpg', ageRating: 7 },
+          { episodeNumber: 11, title: 'daaboul_s3e11_title', description: 'daaboul_s3e11_desc', streamUrl: 'https://www.youtube.com/embed/9TbYZbxq62U?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/9TbYZbxq62U/0.jpg', ageRating: 7 },
+          { episodeNumber: 12, title: 'daaboul_s3e12_title', description: 'daaboul_s3e12_desc', streamUrl: 'https://www.youtube.com/embed/c2y_plpb_88?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/c2y_plpb_88/0.jpg', ageRating: 7 },
+          { episodeNumber: 13, title: 'daaboul_s3e13_title', description: 'daaboul_s3e13_desc', streamUrl: 'https://www.youtube.com/embed/6pSQHZHmf88?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/6pSQHZHmf88/0.jpg', ageRating: 7 },
+          { episodeNumber: 14, title: 'daaboul_s3e14_title', description: 'daaboul_s3e14_desc', streamUrl: 'https://www.youtube.com/embed/QudEhJg80wM?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/QudEhJg80wM/0.jpg', ageRating: 7 },
+          { episodeNumber: 15, title: 'daaboul_s3e15_title', description: 'daaboul_s3e15_desc', streamUrl: 'https://www.youtube.com/embed/V2eX07tuPnA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/V2eX07tuPnA/0.jpg', ageRating: 7 },
         ]
       }
     ]
@@ -5717,7 +5770,16 @@ export const series: Series[] = [
           { episodeNumber: 3, title: 'd4_s3e3_title', description: 'd4_s3e3_desc', streamUrl: 'https://www.youtube.com/embed/uFgVsC063lc?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/uFgVsC063lc/0.jpg', ageRating: 7 },
           { episodeNumber: 4, title: 'd4_s3e4_title', description: 'd4_s3e4_desc', streamUrl: 'https://www.youtube.com/embed/df-7CorHrq4?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/df-7CorHrq4/0.jpg', ageRating: 7 },
           { episodeNumber: 5, title: 'd4_s3e5_title', description: 'd4_s3e5_desc', streamUrl: 'https://www.youtube.com/embed/koVkOkky-6M?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/koVkOkky-6M/0.jpg', ageRating: 7 },
-          { episodeNumber: 6, title: 'd4_s3e6_title', description: 'd4_s3e6_desc', streamUrl: 'https://www.youtube.com/embed/eOBjN6mTOnY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/eOBjN6mTOnY/0.jpg', ageRating: 7 }
+          { episodeNumber: 6, title: 'd4_s3e6_title', description: 'd4_s3e6_desc', streamUrl: 'https://www.youtube.com/embed/eOBjN6mTOnY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/eOBjN6mTOnY/0.jpg', ageRating: 7 },
+          { episodeNumber: 7, title: 'd4_s3e7_title', description: 'd4_s3e7_desc', streamUrl: 'https://www.youtube.com/embed/gMM4Xlo6QMY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/gMM4Xlo6QMY/0.jpg', ageRating: 7 },
+          { episodeNumber: 8, title: 'd4_s3e8_title', description: 'd4_s3e8_desc', streamUrl: 'https://www.youtube.com/embed/FKA36lUzb3A?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/FKA36lUzb3A/0.jpg', ageRating: 7 },
+          { episodeNumber: 9, title: 'd4_s3e9_title', description: 'd4_s3e9_desc', streamUrl: 'https://www.youtube.com/embed/HXYbI_MpGqY?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/HXYbI_MpGqY/0.jpg', ageRating: 7 },
+          { episodeNumber: 10, title: 'd4_s3e10_title', description: 'd4_s3e10_desc', streamUrl: 'https://www.youtube.com/embed/RpaWJU_uXNI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/RpaWJU_uXNI/0.jpg', ageRating: 7 },
+          { episodeNumber: 11, title: 'd4_s3e11_title', description: 'd4_s3e11_desc', streamUrl: 'https://www.youtube.com/embed/p5ZT0b8irhA?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/p5ZT0b8irhA/0.jpg', ageRating: 7 },
+          { episodeNumber: 12, title: 'd4_s3e12_title', description: 'd4_s3e12_desc', streamUrl: 'https://www.youtube.com/embed/ywA-iHQEhRw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/ywA-iHQEhRw/0.jpg', ageRating: 7 },
+          { episodeNumber: 13, title: 'd4_s3e13_title', description: 'd4_s3e13_desc', streamUrl: 'https://www.youtube.com/embed/sfV8X1V4hko?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/sfV8X1V4hko/0.jpg', ageRating: 7 },
+          { episodeNumber: 14, title: 'd4_s3e14_title', description: 'd4_s3e14_desc', streamUrl: 'https://www.youtube.com/embed/y0_kGyM2sCw?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/y0_kGyM2sCw/0.jpg', ageRating: 7 },
+          { episodeNumber: 15, title: 'd4_s3e15_title', description: 'd4_s3e15_desc', streamUrl: 'https://www.youtube.com/embed/M9P6xIYq4W0?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/M9P6xIYq4W0/0.jpg', ageRating: 7 }
         ]
       }
     ]
@@ -7831,6 +7893,30 @@ export const series: Series[] = [
             streamUrl: 'https://files.catbox.moe/2xxagc.mp4',
             thumbnailUrl: 'https://up6.cc/2026/12/179704776320511.jpeg',
             ageRating: 12
+          },
+          {
+            episodeNumber: 13,
+            title: 'musicalTendencies_s1e13_title',
+            description: 'musicalTendencies_s1e13_desc',
+            streamUrl: 'https://files.catbox.moe/ppb6ug.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179711748661051.jpeg',
+            ageRating: 14
+          },
+          {
+            episodeNumber: 14,
+            title: 'musicalTendencies_s1e14_title',
+            description: 'musicalTendencies_s1e14_desc',
+            streamUrl: 'https://files.catbox.moe/4mpi4d.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179712081088081.jpeg',
+            ageRating: 12
+          },
+          {
+            episodeNumber: 15,
+            title: 'musicalTendencies_s1e15_title',
+            description: 'musicalTendencies_s1e15_desc',
+            streamUrl: 'https://canva.link/wimlcxt9aetiihc',
+            thumbnailUrl: 'https://up6.cc/2026/12/179712201146511.jpeg',
+            ageRating: 14
           }
         ]
       }
@@ -7933,6 +8019,35 @@ export const series: Series[] = [
           { episodeNumber: 22, title: 'Episode 22', streamUrl: 'https://vipserver.liiivideo.com/embed-gr10uji1ltv8.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
           { episodeNumber: 23, title: 'Episode 23', streamUrl: 'https://vipserver.liiivideo.com/embed-iid5ujonat5f.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
           { episodeNumber: 24, title: 'Episode 24', streamUrl: 'https://vipserver.liiivideo.com/embed-llfmhucnposp.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 }
+        ]
+      },
+      {
+        seasonNumber: 4,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://vipserver.liiivideo.com/embed-030jodksgmjw.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://vipserver.liiivideo.com/embed-tmh3xdctphrn.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://vipserver.liiivideo.com/embed-w0g7wac460sa.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://vipserver.liiivideo.com/embed-059yqiaud2ob.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://vipserver.liiivideo.com/embed-tcaeoaa2rlhh.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://vipserver.liiivideo.com/embed-f3mg9tfiubni.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://vipserver.liiivideo.com/embed-rxumhyzo5tds.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://vipserver.liiivideo.com/embed-3gk5lx9oxorc.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://vipserver.liiivideo.com/embed-6mg0jtd504nf.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://vipserver.liiivideo.com/embed-njp72rm76hif.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://vipserver.liiivideo.com/embed-e1ypt2tjz94w.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://vipserver.liiivideo.com/embed-2htxuxbumt3j.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://vipserver.liiivideo.com/embed-rdq6m1owfgh9.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 14, title: 'Episode 14', streamUrl: 'https://vipserver.liiivideo.com/embed-2ymcuk94bfvu.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 15, title: 'Episode 15', streamUrl: 'https://vipserver.liiivideo.com/embed-o0266u6eujm6.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 16, title: 'Episode 16', streamUrl: 'https://vipserver.liiivideo.com/embed-6m4x1kmkvb6b.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 17, title: 'Episode 17', streamUrl: 'https://vipserver.liiivideo.com/embed-d2rf1k6abd2z.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 18, title: 'Episode 18', streamUrl: 'https://vipserver.liiivideo.com/embed-u4ky9xax8tif.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 19, title: 'Episode 19', streamUrl: 'https://vipserver.liiivideo.com/embed-erzbgoh4zp3e.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 20, title: 'Episode 20', streamUrl: 'https://vipserver.liiivideo.com/embed-yb5rtnu1w8n2.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 21, title: 'Episode 21', streamUrl: 'https://vipserver.liiivideo.com/embed-7whkd5selsra.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 22, title: 'Episode 22', streamUrl: 'https://vipserver.liiivideo.com/embed-77j4miqzjg0c.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 23, title: 'Episode 23', streamUrl: 'https://vipserver.liiivideo.com/embed-dryt308z0om8.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 24, title: 'Episode 24', streamUrl: 'https://vipserver.liiivideo.com/embed-97cnc4ahe4pr.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 }
         ]
       }
     ]

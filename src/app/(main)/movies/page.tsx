@@ -66,6 +66,9 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'pervaya',
   'love-and-crime',
   'american-psycho',
+  'aphmaus-first-movie',
+  'master-x-home',
+  'part-duke',
 ]);
 
 const COMEDY_EXCLUDED_IDS = new Set([
@@ -115,6 +118,9 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'soul',
   'barbie',
   'love-and-crime',
+  'aphmaus-first-movie',
+  'master-x-home',
+  'part-duke',
 ]);
 
 const FANTASY_EXCLUDED_IDS = new Set([
@@ -259,7 +265,7 @@ export default function MoviesPage() {
         filteredMovies = shuffledMovies.filter(movie => favorites.has(movie.id));
         break;
       case 'minescope':
-        filteredMovies = shuffledMovies.filter(movie => movie.category === 'MineScope Original' || movie.category === '4Entertainment Original');
+        filteredMovies = shuffledMovies.filter(movie => (movie.category === 'MineScope Original' || movie.category === '4Entertainment Original') && movie.id !== 'love-and-crime');
         break;
       case 'four-ent':
         filteredMovies = shuffledMovies.filter(movie => movie.category === '4Entertainment Original');
@@ -267,7 +273,7 @@ export default function MoviesPage() {
       case 'youth-cinema':
         filteredMovies = shuffledMovies.filter(movie => 
           movie.category === 'سينما الشباب' || 
-          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime'].includes(movie.id)
+          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home'].includes(movie.id)
         );
         break;
       case 'docstory':
