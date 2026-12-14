@@ -10,6 +10,7 @@ import ContentCardSkeleton from '@/components/content-card-skeleton';
 import { useLanguage } from '@/contexts/language-context';
 import { cn } from '@/lib/utils';
 import type { Movie } from '@/lib/types';
+import { MOVIES_PAGE_CHIPS } from '@/lib/navigation-categories';
 
 const FAVORITES_KEY = 'favorite_movies';
 const ADULT_CONTENT_KEY = 'hide_adult_content';
@@ -39,6 +40,10 @@ const ACTION_EXCLUDED_IDS = new Set([
   'minescope-red-wedding',
   'incredibles-2',
   'love-and-crime',
+  'sonic-the-hedgehog',
+  'sonic-the-hedgehog-2',
+  'sonic-the-hedgehog-3',
+  'sonic-unleashed-the-movie',
 ]);
 
 const HORROR_EXCLUDED_IDS = new Set([
@@ -121,6 +126,9 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'aphmaus-first-movie',
   'master-x-home',
   'part-duke',
+  'sonic-the-hedgehog',
+  'sonic-the-hedgehog-2',
+  'sonic-the-hedgehog-3',
 ]);
 
 const FANTASY_EXCLUDED_IDS = new Set([
@@ -144,6 +152,7 @@ const FANTASY_EXCLUDED_IDS = new Set([
   'enemies-to-lovers',
   'mad-hound',
   'love-and-crime',
+  'sonic-unleashed-the-movie',
 ]);
 
 export default function MoviesPage() {
@@ -186,45 +195,15 @@ export default function MoviesPage() {
     let index = 1;
     const getLabel = (label: string) => `${String(index++).padStart(2, '0')}. ${label}`;
 
-    const categories = [
-      { id: 'favorites', label: getLabel(t('favorites')) },
-      { id: 'all', label: getLabel(t('all')) },
-      { id: 'minescope', label: getLabel("MineScope Original Movies") },
-      { id: 'four-ent', label: getLabel("4Entertainment Original Movies") },
-      { id: 'youth-cinema', label: getLabel(t('youthCinema')) },
-      { id: 'docstory', label: getLabel("DocStory") },
-      { id: 'netflix', label: getLabel("Netflix") },
-      { id: 'marvel', label: getLabel("Marvel") },
-    ];
-
-    // Add remaining public categories
-    categories.push(
-      { id: 'family', label: getLabel(t('familyMovies')) },
-      { id: 'romantic', label: getLabel(t('romanticMovies')) },
-      { id: 'action', label: getLabel(t('actionMovies')) },
-      { id: 'egyptian', label: getLabel(t('egyptianMovies')) },
-      { id: 'russian', label: getLabel(t('russianMovies')) },
-      { id: 'superhero', label: getLabel(t('superheroMovies')) },
-      { id: 'horror', label: getLabel(t('horrorMovies')) },
-      { id: 'drama', label: getLabel(t('dramaMovies')) },
-      { id: 'musical', label: getLabel(t('musicalMovies')) },
-      { id: 'documentary', label: getLabel(t('documentaryMovies')) },
-      { id: 'comedy', label: getLabel(t('comedyMovies')) },
-      { id: 'fantasy', label: getLabel(t('fantasyMovies')) },
-      { id: 'classic', label: getLabel(t('classicMovies')) }
-    );
-
-    // Conditionally add Pepin Original (Adult Content)
-    if (!hideAdult) {
-      categories.push({ id: 'pepin', label: getLabel("Pepin Original") });
-    }
-
-    // Add general Adult Content toggle chip if not hidden
-    if (!hideAdult) {
-      categories.push({ id: 'adult-toggle', label: t('adultContent') });
-    }
-
-    return categories;
+    return MOVIES_PAGE_CHIPS
+      .filter((chip) => !chip.adultOnly || !hideAdult)
+      .map((chip) => {
+        const base = chip.staticLabel ?? (chip.labelKey ? t(chip.labelKey) : chip.id);
+        return {
+          id: chip.id,
+          label: chip.numbered ? getLabel(base) : base,
+        };
+      });
   }, [t, hideAdult]);
 
   useEffect(() => {
@@ -273,7 +252,7 @@ export default function MoviesPage() {
       case 'youth-cinema':
         filteredMovies = shuffledMovies.filter(movie => 
           movie.category === 'سينما الشباب' || 
-          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home'].includes(movie.id)
+          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie'].includes(movie.id)
         );
         break;
       case 'docstory':
@@ -293,6 +272,12 @@ export default function MoviesPage() {
           movie.subCategories?.includes('Marvel') || 
           movie.genres.includes('Marvel') || 
           movie.id === 'spider-man-across-the-spider-verse'
+        );
+        break;
+      case 'paramount':
+        filteredMovies = shuffledMovies.filter(movie => 
+          movie.category === 'Paramount' || 
+          movie.subCategories?.includes('Paramount')
         );
         break;
       case 'musical':
@@ -434,6 +419,7 @@ export default function MoviesPage() {
                 activeChip === chip.label && chip.id === 'docstory' && "bg-black text-white hover:bg-black/90",
                 activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent",
                 activeChip === chip.label && chip.id === 'marvel' && "bg-[#e21b22] hover:bg-[#c4151b] text-white border-transparent shadow-sm",
+                activeChip === chip.label && chip.id === 'paramount' && "bg-[#002473] hover:bg-[#002473]/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === 'pepin' && "bg-[linear-gradient(to_right,#001e4a,#000000,#630000,#e30000)] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'family' && "bg-gradient-to-r from-[#ffaa00] to-[#ff0000] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white",

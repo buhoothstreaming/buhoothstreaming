@@ -1677,7 +1677,15 @@ export const translations: Record<Language, Record<string, string>> = {
         "partDukeTitle": "بارت ديوك",
         "partDukePlot": "تدور الأحداث في إطار رومانسي عن فتى يحب المباريات، ولكن القصة تسيطر على رجل شاب الذي يتمتع بحدود في المنزل برفقة عمه.",
         "kuuKuuHarajukuTitle": "كو كو هاراجوكو",
-        "kuuKuuHarajukuPlot": "مستوحى من غوين ستيفاني، يتتبع المسلسل المغامرات السحرية لفرقة الفتيات الغنائية HJ5—جي، لوف، أنجل، ميوزيك، وبيبي—بينما يحاولن إحياء حفلاتهن الموسيقية في عالم هاراجوكو الخيالي وسط مواجهة الأشرار والوحوش والمواقف الكوميدية والمفاجآت الطريفة."
+        "kuuKuuHarajukuPlot": "مستوحى من غوين ستيفاني، يتتبع المسلسل المغامرات السحرية لفرقة الفتيات الغنائية HJ5—جي، لوف، أنجل، ميوزيك، وبيبي—بينما يحاولن إحياء حفلاتهن الموسيقية في عالم هاراجوكو الخيالي وسط مواجهة الأشرار والوحوش والمواقف الكوميدية والمفاجآت الطريفة.",
+        "sonicTheHedgehogTitle": "القنفذ سونيك",
+        "sonicTheHedgehogPlot": "بعد اكتشافه قنفذًا أزرق صغيرًا خارق السرعة من عالم آخر، يتعاون شرطي بلدة صغيرة يُدعى توم واشوفسكي مع سونيك لإنقاذ كوكبه وإيقاف العالِم الشرير الدكتور روبوتنيك من استغلال قوى سونيك للسيطرة على العالم.",
+        "sonicTheHedgehog2Title": "القنفذ سونيك 2",
+        "sonicTheHedgehog2Plot": "عندما يعود الدكتور روبوتنيك المتعطش للانتقام إلى الأرض برفقة شريك جديد قوي وهو المحارب الإيكيدنا ناكلز للبحث عن زمردة خضراء غامضة تمتلك قوة تدمير الحضارات، يتحد سونيك مع صديقه الجديد تيلز لإيقافهما قبل فوات الأوان.",
+        "sonicTheHedgehog3Title": "القنفذ سونيك 3",
+        "sonicTheHedgehog3Plot": "يجتمع سونيك وتيلز وناكلز في مواجهة خصم غامض شديد الخطورة يُدعى شادو، يمتلك قوى خارقة لم يواجهوا مثلها من قبل، مما يجبر فريق سونيك على تكوين تحالف غير متوقع لإيقاف التهديد وحماية كوكب الأرض.",
+        "sonicUnleashedTheMovieTitle": "سونيك أنليشد: الفيلم",
+        "sonicUnleashedTheMoviePlot": "بعد أن يطلق الدكتور إيغمان العنان لقوة ظلامية من قلب الأرض تمزق الكوكب إلى قارات منفصلة وتحول سونيك ليلًا إلى «ويرهوغ»، ينطلق سونيك برفقة صديقه الجديد تشيب في مغامرة حول العالم لاستعادة زمردات الفوضى وإصلاح الكوكب."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3357,6 +3365,14 @@ export const translations: Record<Language, Record<string, string>> = {
         "partDukeTitle": "Part Duke",
         "partDukePlot": "Set in a romantic drama following a young man who loves sports matches, the story centers on him living within boundaries at home alongside his uncle.",
         "kuuKuuHarajukuTitle": "Kuu Kuu Harajuku",
-        "kuuKuuHarajukuPlot": "Inspired by Gwen Stefani, the series follows the magical adventures of the pop girl band HJ5—G, Love, Angel, Music, and Baby—as they try to perform concerts across the fantastical world of Harajuku while battling quirky villains, monsters, and endless hilarious interruptions."
+        "kuuKuuHarajukuPlot": "Inspired by Gwen Stefani, the series follows the magical adventures of the pop girl band HJ5—G, Love, Angel, Music, and Baby—as they try to perform concerts across the fantastical world of Harajuku while battling quirky villains, monsters, and endless hilarious interruptions.",
+        "sonicTheHedgehogTitle": "Sonic the Hedgehog",
+        "sonicTheHedgehogPlot": "After discovering a small, blue, fast hedgehog from another world, a small-town police officer teams up with Sonic to help him defeat the evil genius Dr. Robotnik, who plans to capture him and use his immense powers for world domination.",
+        "sonicTheHedgehog2Title": "Sonic the Hedgehog 2",
+        "sonicTheHedgehog2Plot": "When the manic Dr. Robotnik returns to Earth with a new ally, Knuckles the Echidna, in search of an emerald that has the power to destroy civilizations, Sonic teams up with his new sidekick Tails on a globe-trotting journey to find it before it falls into the wrong hands.",
+        "sonicTheHedgehog3Title": "Sonic the Hedgehog 3",
+        "sonicTheHedgehog3Plot": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched, Team Sonic must seek out an unlikely alliance to stop Shadow and protect the planet.",
+        "sonicUnleashedTheMovieTitle": "Sonic Unleashed: The Movie",
+        "sonicUnleashedTheMoviePlot": "When Dr. Eggman shatters the planet and unleashes Dark Gaia, transforming Sonic into the monstrous Werehog at night, Sonic teams up with a mysterious amnesiac creature named Chip on an epic journey across the globe to restore the Chaos Emeralds and piece the world back together."
     }
 };

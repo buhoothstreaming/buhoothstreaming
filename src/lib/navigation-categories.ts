@@ -1,0 +1,91 @@
+export interface NavigationChipDef {
+  id: string;
+  labelKey?: string;
+  staticLabel?: string;
+  numbered?: boolean;
+  adultOnly?: boolean;
+}
+
+export interface PageSectionDef {
+  id: string;
+  labelKey?: string;
+  staticLabel?: string;
+}
+
+export const CHANNELS_PAGE_CHIPS: NavigationChipDef[] = [
+  { id: 'our-channels', labelKey: 'ourChannels' },
+  { id: 'favorites', labelKey: 'favorites', numbered: true },
+  { id: 'all', labelKey: 'all', numbered: true },
+  { id: 'other', labelKey: 'other', numbered: true },
+  { id: 'yiv', staticLabel: '04. Yiv' },
+  { id: 'c10sat', staticLabel: '05. C10SAT' },
+];
+
+export const MOVIES_PAGE_CHIPS: NavigationChipDef[] = [
+  { id: 'favorites', labelKey: 'favorites', numbered: true },
+  { id: 'all', labelKey: 'all', numbered: true },
+  { id: 'minescope', staticLabel: 'MineScope Original Movies', numbered: true },
+  { id: 'four-ent', staticLabel: '4Entertainment Original Movies', numbered: true },
+  { id: 'youth-cinema', labelKey: 'youthCinema', numbered: true },
+  { id: 'docstory', staticLabel: 'DocStory', numbered: true },
+  { id: 'netflix', staticLabel: 'Netflix', numbered: true },
+  { id: 'marvel', staticLabel: 'Marvel', numbered: true },
+  { id: 'paramount', staticLabel: 'Paramount', numbered: true },
+  { id: 'family', labelKey: 'familyMovies', numbered: true },
+  { id: 'romantic', labelKey: 'romanticMovies', numbered: true },
+  { id: 'action', labelKey: 'actionMovies', numbered: true },
+  { id: 'egyptian', labelKey: 'egyptianMovies', numbered: true },
+  { id: 'russian', labelKey: 'russianMovies', numbered: true },
+  { id: 'superhero', labelKey: 'superheroMovies', numbered: true },
+  { id: 'horror', labelKey: 'horrorMovies', numbered: true },
+  { id: 'drama', labelKey: 'dramaMovies', numbered: true },
+  { id: 'musical', labelKey: 'musicalMovies', numbered: true },
+  { id: 'documentary', labelKey: 'documentaryMovies', numbered: true },
+  { id: 'comedy', labelKey: 'comedyMovies', numbered: true },
+  { id: 'fantasy', labelKey: 'fantasyMovies', numbered: true },
+  { id: 'classic', labelKey: 'classicMovies', numbered: true },
+  { id: 'pepin', staticLabel: 'Pepin Original', numbered: true, adultOnly: true },
+  { id: 'adult-toggle', labelKey: 'adultContent', numbered: false, adultOnly: true },
+];
+
+export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
+  { id: 'favorites', labelKey: 'favorites', numbered: true },
+  { id: 'all', labelKey: 'all', numbered: true },
+  { id: '4entertainment', staticLabel: '4Entertainment', numbered: true },
+  { id: 'verta', staticLabel: 'Verta', numbered: true },
+  { id: 'virginsone', staticLabel: 'VirginsOne', numbered: true },
+  { id: 'netflix', staticLabel: 'Netflix', numbered: true },
+  { id: 'mbc-shahid', labelKey: 'mbcShahid', numbered: true },
+  { id: 'youth-classics', labelKey: 'youthClassics', numbered: true },
+  { id: 'animation', labelKey: 'animationCategory', numbered: true },
+  { id: 'fantasy', labelKey: 'fantasySeries', numbered: true },
+  { id: 'comedy', labelKey: 'comedySeries', numbered: true },
+  { id: 'drama', labelKey: 'dramaSeries', numbered: true },
+  { id: 'ramadan', labelKey: 'ramadan', numbered: true },
+  { id: 'adult-toggle', labelKey: 'adultContent', numbered: false, adultOnly: true },
+];
+
+export const SEARCH_PAGE_CHIPS: NavigationChipDef[] = [
+  { id: 'all', labelKey: 'all' },
+  { id: 'all-channels', labelKey: 'allChannels' },
+  { id: 'all-movies', labelKey: 'allMovies' },
+  { id: 'all-series', labelKey: 'allSeries' },
+  { id: 'virginsone', staticLabel: 'VirginsOne' },
+  { id: 'joyt1', staticLabel: 'Joyt1' },
+  { id: 'youth-classics', labelKey: 'youthClassics' },
+  { id: 'docstory', labelKey: 'docStory' },
+  { id: 'family-content', labelKey: 'familyContent' },
+  { id: 'adult-content', labelKey: 'adultContent', adultOnly: true },
+];
+
+export const SEARCH_PAGE_SECTIONS: PageSectionDef[] = [
+  { id: 'our-exclusive-channels', labelKey: 'ourExclusiveChannels' },
+  { id: 'channels', labelKey: 'allChannels' },
+  { id: 'original-movies', labelKey: 'originalMovies' },
+  { id: 'documentary-films', labelKey: 'documentaryFilms' },
+  { id: 'original-series-and-shows', labelKey: 'originalSeriesAndShows' },
+  { id: 'kidztoonz-channel-original', staticLabel: 'KidzToonz Channel Original' },
+  { id: 'youth-cinema', staticLabel: 'سينما الشباب' },
+  { id: 'viva-original', labelKey: 'vivaOriginal' },
+  { id: 'pepin-original', staticLabel: 'Pepin Original' },
+];

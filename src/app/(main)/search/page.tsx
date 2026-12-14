@@ -15,6 +15,7 @@ import { cn } from "@/lib/utils";
 import AdvertBanner from "@/components/advert-banner";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Separator } from "@/components/ui/separator";
+import { SEARCH_PAGE_CHIPS } from "@/lib/navigation-categories";
 
 const ADULT_CONTENT_KEY = 'hide_adult_content';
 const FAVORITE_CHANNELS_KEY = 'favorite_channels';
@@ -68,9 +69,10 @@ export default function SearchPage() {
   const allChannelsChip = t('allChannels');
 
   const chips = useMemo(() => {
-    const base = [t('all'), allChannelsChip, t('allMovies'), t('allSeries'), virginsOneChip, joyt1Chip, youthClassicsChip, docStoryChip, familyContentChip];
-    return hideAdult ? base : [...base, adultContentChip];
-  }, [t, hideAdult, allChannelsChip, docStoryChip, familyContentChip, virginsOneChip, joyt1Chip, youthClassicsChip]);
+    return SEARCH_PAGE_CHIPS
+      .filter((chip) => !chip.adultOnly || !hideAdult)
+      .map((chip) => chip.staticLabel ?? (chip.labelKey ? t(chip.labelKey) : chip.id));
+  }, [t, hideAdult]);
   
   const BackIcon = direction === 'rtl' ? ArrowRight : ArrowLeft;
 
@@ -323,7 +325,7 @@ export default function SearchPage() {
     const moviesResults = results.filter(r => r.type === 'movie');
     const seriesResults = results.filter(r => r.type === 'series');
 
-    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home'];
+    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie'];
     const is4Ent = activeChip === virginsOneChip;
     const isJoyt1 = activeChip === joyt1Chip;
     const isYouthClassics = activeChip === youthClassicsChip;

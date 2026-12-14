@@ -10,6 +10,7 @@ import ContentCardSkeleton from '@/components/content-card-skeleton';
 import { useLanguage } from '@/contexts/language-context';
 import { cn } from '@/lib/utils';
 import type { Series } from '@/lib/types';
+import { SERIES_PAGE_CHIPS } from '@/lib/navigation-categories';
 
 const FAVORITES_KEY = 'favorite_series';
 const ADULT_CONTENT_KEY = 'hide_adult_content';
@@ -151,26 +152,14 @@ export default function SeriesPage() {
   const ramadanChip = `13. ${t('ramadan')}`;
 
   const chips = useMemo(() => {
-    const baseChips = [
-      `01. ${t('favorites')}`, 
-      `02. ${t('all')}`, 
-      entertainment4Chip, 
-      vertaChip,
-      virginsOneChip,
-      netflixChip,
-      mbcShahidChip,
-      youthClassicsChip,
-      animationCategoryChip, 
-      fantasySeriesChip,
-      comedySeriesChip,
-      dramaSeriesChip,
-      ramadanChip
-    ];
-    if (!hideAdult) {
-      baseChips.push(t('adultContent'));
-    }
-    return baseChips;
-  }, [t, hideAdult, mbcShahidChip, youthClassicsChip, animationCategoryChip, fantasySeriesChip, comedySeriesChip, dramaSeriesChip, ramadanChip]);
+    let index = 1;
+    return SERIES_PAGE_CHIPS
+      .filter((chip) => !chip.adultOnly || !hideAdult)
+      .map((chip) => {
+        const base = chip.staticLabel ?? (chip.labelKey ? t(chip.labelKey) : chip.id);
+        return chip.numbered ? `${String(index++).padStart(2, '0')}. ${base}` : base;
+      });
+  }, [t, hideAdult]);
 
   useEffect(() => {
     if (chips.length > 1 && !activeChip) {

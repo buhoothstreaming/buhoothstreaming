@@ -13,6 +13,14 @@ import { cn } from "@/lib/utils";
 import { Separator } from "@/components/ui/separator";
 
 import { getAppLogo } from '@/lib/app-logo';
+import { translations } from '@/lib/translations';
+import {
+  CHANNELS_PAGE_CHIPS,
+  MOVIES_PAGE_CHIPS,
+  SERIES_PAGE_CHIPS,
+  SEARCH_PAGE_CHIPS,
+  SEARCH_PAGE_SECTIONS,
+} from '@/lib/navigation-categories';
 
 export default function AboutPage() {
   const { t, direction } = useLanguage();
@@ -37,30 +45,24 @@ export default function AboutPage() {
       }, 0);
     }, 0);
     
-    // 1. Extract unique categories defined in data.ts
+    // 1. Extract unique categories and subcategories defined in data.ts
     const dataCategories = new Set([
       ...channels.map(c => c.category),
-      ...movies.map(m => m.category),
-      ...series.map(s => s.category)
+      ...movies.flatMap(m => [m.category, ...(m.subCategories || [])]),
+      ...series.flatMap(s => [s.category, ...(s.subCategories || [])]),
     ].filter(Boolean));
 
-    // 2. Count specific UI Navigation Chips / Functional Categories
+    // 2. Count all UI Navigation Chips & Sections across Channels, Movies, Series, and Search pages
     const uiNavigationCategories = new Set([
-      'favorites-nav', 'all-nav', 'other-nav', 'yiv-nav', 'c10sat-nav', // Channels page
-      'minescope-movies', '4ent-movies', 'docstory-movies', 'family-movies', 'romantic-movies', 'action-movies', 'egyptian-movies', 'russian-movies', 'horror-movies', 'drama-movies', 'comedy-movies', 'adult-movies', // Movies page chips
-      'favorites-series', 'all-series', '4ent-series', 'verta-series', 'virginsone-series', 'netflix-series', 'animation-series', 'ramadan-series', // Series page chips
-      'search-all', 'search-channels', 'search-movies', 'search-series', 'search-virginsone', 'search-joyt1', 'search-docstory', 'search-family', 'search-adult' // Search page chips
+      ...CHANNELS_PAGE_CHIPS.map(c => `channels-chip:${c.id}`),
+      ...MOVIES_PAGE_CHIPS.map(c => `movies-chip:${c.id}`),
+      ...SERIES_PAGE_CHIPS.map(c => `series-chip:${c.id}`),
+      ...SEARCH_PAGE_CHIPS.map(c => `search-chip:${c.id}`),
+      ...SEARCH_PAGE_SECTIONS.map(s => `search-section:${s.id}`),
     ]);
 
-    // 3. Thematic Categories from translations.ts
-    const thematicCategories = [
-      'thematicGeneral', 'thematicEntertainment', 'thematicMovie', 'thematicSeries',
-      'thematicChildren', 'thematicMusic', 'thematicKnowledge', 'thematicSports',
-      'thematicNews', 'thematicShopping', 'thematicReligious', 'thematicAdult',
-      'thematicYouth', 'thematicHumour', 'thematicFantasy', 'thematicAnime',
-      'thematicPatriotic', 'thematicCooking', 'thematicWomen', 'thematicMen',
-      'thematicInternational', 'thematicHD', 'thematicUHD'
-    ];
+    // 3. Thematic Categories dynamically extracted from translations.ts
+    const thematicCategories = Object.keys(translations.en).filter(key => key.startsWith('thematic'));
 
     const categoriesCount = dataCategories.size + uiNavigationCategories.size + thematicCategories.length;
     

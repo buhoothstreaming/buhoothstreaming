@@ -9,6 +9,7 @@ import { Separator } from '@/components/ui/separator';
 import ContentCardSkeleton from '@/components/content-card-skeleton';
 import { useLanguage } from '@/contexts/language-context';
 import { cn } from '@/lib/utils';
+import { CHANNELS_PAGE_CHIPS } from '@/lib/navigation-categories';
 
 const FAVORITES_KEY = 'favorite_channels';
 const CONTEXT_KEY = 'browsing_category_context';
@@ -17,14 +18,16 @@ const C10_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
 export default function ChannelsPage() {
   const { t } = useLanguage();
   
-  const categories = useMemo(() => [
-    { label: t('ourChannels'), id: 'our-channels' },
-    { label: `01. ${t('favorites')}`, id: 'favorites' },
-    { label: `02. ${t('all')}`, id: 'all' },
-    { label: `03. ${t('other')}`, id: 'other' },
-    { label: '04. Yiv', id: 'yiv' },
-    { label: '05. C10SAT', id: 'c10sat' }
-  ], [t]);
+  const categories = useMemo(() => {
+    let index = 1;
+    return CHANNELS_PAGE_CHIPS.map((chip) => {
+      const base = chip.staticLabel ?? (chip.labelKey ? t(chip.labelKey) : chip.id);
+      return {
+        id: chip.id,
+        label: chip.numbered ? `${String(index++).padStart(2, '0')}. ${base}` : base,
+      };
+    });
+  }, [t]);
 
   const [activeCategoryId, setActiveCategoryId] = useState('all'); 
   const [loading, setLoading] = useState(true);
