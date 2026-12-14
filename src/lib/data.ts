@@ -8124,6 +8124,35 @@ export const series: Series[] = [
           { episodeNumber: 24, title: 'Episode 24', streamUrl: 'https://vipserver.liiivideo.com/embed-zosxdfxf1x45.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
           { episodeNumber: 25, title: 'Episode 25', streamUrl: 'https://vipserver.liiivideo.com/embed-7ipssy9eclr7.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 }
         ]
+      },
+      {
+        seasonNumber: 7,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://vipserver.liiivideo.com/embed-6o6phovhbv8l.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://vipserver.liiivideo.com/embed-lfyqe586kdlt.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://vipserver.liiivideo.com/embed-0capndbw05ts.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://vipserver.liiivideo.com/embed-ivfgf4d8plwb.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://vipserver.liiivideo.com/embed-r5ifdru928ak.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://vipserver.liiivideo.com/embed-u6zub7eujn59.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://vipserver.liiivideo.com/embed-ndgo60ha3wdh.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://vipserver.liiivideo.com/embed-karyukv3efmf.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://vipserver.liiivideo.com/embed-df18ckfgjrpl.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://vipserver.liiivideo.com/embed-24mtrvtbxk9i.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://vipserver.liiivideo.com/embed-6aunk9gbh6d4.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://vipserver.liiivideo.com/embed-oajelekv10an.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://vipserver.liiivideo.com/embed-n5507vjx1iny.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 14, title: 'Episode 14', streamUrl: 'https://vipserver.liiivideo.com/embed-s1euw8f6jkkf.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 15, title: 'Episode 15', streamUrl: 'https://vipserver.liiivideo.com/embed-hz0oh50rn1aj.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 16, title: 'Episode 16', streamUrl: 'https://vipserver.liiivideo.com/embed-si8yjlhewejz.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 17, title: 'Episode 17', streamUrl: 'https://vipserver.liiivideo.com/embed-vqkl0n1hi5sz.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 18, title: 'Episode 18', streamUrl: 'https://vipserver.liiivideo.com/embed-q23rz8clhwzf.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 19, title: 'Episode 19', streamUrl: 'https://vipserver.liiivideo.com/embed-x9ghwfie8k2w.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 20, title: 'Episode 20', streamUrl: 'https://vipserver.liiivideo.com/embed-2d0lemfwllcz.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 21, title: 'Episode 21', streamUrl: 'https://vipserver.liiivideo.com/embed-vzjbgkl5ry6h.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 22, title: 'Episode 22', streamUrl: 'https://vipserver.liiivideo.com/embed-ugx8yetpzkx4.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 23, title: 'Episode 23', streamUrl: 'https://vipserver.liiivideo.com/embed-75v28jtd5cqt.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 },
+          { episodeNumber: 24, title: 'Episode 24', streamUrl: 'https://vipserver.liiivideo.com/embed-xdgzvgnnydig.html', thumbnailUrl: 'https://up6.cc/2026/12/179692760712061.jpg', ageRating: 12 }
+        ]
       }
     ]
   },
