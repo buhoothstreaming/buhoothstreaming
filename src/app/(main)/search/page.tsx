@@ -198,7 +198,10 @@ export default function SearchPage() {
               s.category === 'Verta' || 
               s.category === 'VIVA' || 
               s.category === 'VirginsOne' ||
-              ['yomyat-daaboul-wa-alishko', 'd4', 'ahmad-hero', 'yomyat-hamody-saif', 'kaido-moon-craft', 'sharara-show', 'deviantart-arabic', 'dont-mess-with-the-angel', 'love-island-minescope', 'mystery-lies', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint', 'garteam', 'big-brother-minescope'].includes(s.id)
+              s.category === 'R+' ||
+              s.subCategories?.includes('4Entertainment') ||
+              s.subCategories?.includes('R+') ||
+              ['valeria-and-erick', 'yomyat-daaboul-wa-alishko', 'd4', 'ahmad-hero', 'yomyat-hamody-saif', 'kaido-moon-craft', 'sharara-show', 'deviantart-arabic', 'dont-mess-with-the-angel', 'love-island-minescope', 'mystery-lies', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint', 'garteam', 'big-brother-minescope'].includes(s.id)
             );
             allContent.push(...getFiltered(mineScopeSeries).map(s => ({...s, type: 'series' as const})));
         } else if (activeChip === joyt1Chip) {
@@ -342,6 +345,10 @@ export default function SearchPage() {
 
     const vivaOriginalResults = is4Ent
       ? results.filter(r => (r.category === 'Verta' || r.category === 'VIVA') && r.id !== 'love-island-minescope')
+      : [];
+
+    const rPlusResults = is4Ent
+      ? seriesResults.filter(s => s.category === 'R+' || s.subCategories?.includes('R+') || s.id === 'valeria-and-erick')
       : [];
 
     const kidzToonzIds = ['d4', 'yomyat-daaboul-wa-alishko', 'ahmad-hero'];
@@ -549,6 +556,35 @@ export default function SearchPage() {
                 </>
             )}
           </>
+        )}
+
+        {rPlusResults.length > 0 && (
+          <div>
+            <h2 className="text-base font-black text-white mb-4">R+</h2>
+            <div className={containerClass}>
+              {rPlusResults.map((item) => {
+                const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
+                const subtitleText = isFuture 
+                    ? t('startingIn').replace('{{date}}', formatPremiereDate(item.premiereDate!))
+                    : t(String(item.year));
+
+                return (
+                    <div key={`${item.type}-${item.id}-rplus`} className={itemClass}>
+                      <ContentCard
+                        id={item.id}
+                        title={t(item.title)}
+                        subtitle={subtitleText}
+                        imageUrl={item.posterUrl}
+                        type="series"
+                        ageRating={item.ageRating}
+                        isFavorite={getIsFavorite(item.id, 'series')}
+                        onFavoriteToggle={(id) => handleFavoriteToggle(id, 'series')}
+                      />
+                    </div>
+                );
+              })}
+            </div>
+          </div>
         )}
 
         {kidzToonzResults.length > 0 && (

@@ -33,7 +33,7 @@ const nextConfig: NextConfig = {
     if (!isServer) {
       config.output.chunkLoadTimeout = 300000;
       if (dev) {
-        config.devtool = 'eval';
+        config.devtool = false;
       }
     }
     return config;

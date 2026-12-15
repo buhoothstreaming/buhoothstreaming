@@ -1685,7 +1685,15 @@ export const translations: Record<Language, Record<string, string>> = {
         "sonicTheHedgehog3Title": "القنفذ سونيك 3",
         "sonicTheHedgehog3Plot": "يجتمع سونيك وتيلز وناكلز في مواجهة خصم غامض شديد الخطورة يُدعى شادو، يمتلك قوى خارقة لم يواجهوا مثلها من قبل، مما يجبر فريق سونيك على تكوين تحالف غير متوقع لإيقاف التهديد وحماية كوكب الأرض.",
         "sonicUnleashedTheMovieTitle": "سونيك أنليشد: الفيلم",
-        "sonicUnleashedTheMoviePlot": "بعد أن يطلق الدكتور إيغمان العنان لقوة ظلامية من قلب الأرض تمزق الكوكب إلى قارات منفصلة وتحول سونيك ليلًا إلى «ويرهوغ»، ينطلق سونيك برفقة صديقه الجديد تشيب في مغامرة حول العالم لاستعادة زمردات الفوضى وإصلاح الكوكب."
+        "sonicUnleashedTheMoviePlot": "بعد أن يطلق الدكتور إيغمان العنان لقوة ظلامية من قلب الأرض تمزق الكوكب إلى قارات منفصلة وتحول سونيك ليلًا إلى «ويرهوغ»، ينطلق سونيك برفقة صديقه الجديد تشيب في مغامرة حول العالم لاستعادة زمردات الفوضى وإصلاح الكوكب.",
+        "xoKittyTitle": "إكس أو، كيتي",
+        "xoKittyPlot": "تعتقد كيتي سونغ كوفي، صانعة قصص الحب الشابة، أنها تعرف كل شيء عن الحب. ولكن عندما تسافر إلى النصف الآخر من العالم للالتحاق بمدرسة داخلية مرموقة في سيول والاجتماع بحبيبها، تكتشف سريعًا أن العلاقات أكثر تعقيدًا بكثير عندما يكون قلبها هي على المحك.",
+        "spanish": "الإسبانية",
+        "Spanish": "الإسبانية",
+        "soap opera": "أوبرا الصابون",
+        "Soap opera": "أوبرا الصابون",
+        "valeriaAndErickTitle": "فاليريا وإريك",
+        "valeriaAndErickPlot": "في مملكة خيالية منقسمة، تقع شابة تخفي قوة مظلمة محظورة في حب حارس ملكي مُقسَم بالولاء، مما يشعل خيانات عائلية ومنافسين حسودين وحبًا يهدد عالميهما معًا."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3373,6 +3381,14 @@ export const translations: Record<Language, Record<string, string>> = {
         "sonicTheHedgehog3Title": "Sonic the Hedgehog 3",
         "sonicTheHedgehog3Plot": "Sonic, Knuckles, and Tails reunite against a powerful new adversary, Shadow, a mysterious villain with powers unlike anything they have faced before. With their abilities outmatched, Team Sonic must seek out an unlikely alliance to stop Shadow and protect the planet.",
         "sonicUnleashedTheMovieTitle": "Sonic Unleashed: The Movie",
-        "sonicUnleashedTheMoviePlot": "When Dr. Eggman shatters the planet and unleashes Dark Gaia, transforming Sonic into the monstrous Werehog at night, Sonic teams up with a mysterious amnesiac creature named Chip on an epic journey across the globe to restore the Chaos Emeralds and piece the world back together."
+        "sonicUnleashedTheMoviePlot": "When Dr. Eggman shatters the planet and unleashes Dark Gaia, transforming Sonic into the monstrous Werehog at night, Sonic teams up with a mysterious amnesiac creature named Chip on an epic journey across the globe to restore the Chaos Emeralds and piece the world back together.",
+        "xoKittyTitle": "XO, Kitty",
+        "xoKittyPlot": "Teen matchmaker Kitty Song Covey thinks she knows everything there is to know about love. But when she moves halfway across the world to reunite with her long-distance boyfriend at a prestigious boarding school in Seoul, she quickly realizes that relationships are far more complicated when it's her own heart on the line.",
+        "spanish": "Spanish",
+        "Spanish": "Spanish",
+        "soap opera": "Soap Opera",
+        "Soap opera": "Soap Opera",
+        "valeriaAndErickTitle": "Valeria & Erick",
+        "valeriaAndErickPlot": "In a divided fantasy kingdom, a young woman hiding a forbidden dark power falls for a sworn royal guardian, sparking family betrayals, jealous rivals, and a love that threatens both their worlds."
     }
 };

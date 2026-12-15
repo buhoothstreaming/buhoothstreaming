@@ -1494,6 +1494,10 @@ video {
 .border-t-transparent {
   border-top-color: transparent;
 }
+.bg-\[\#002473\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 36 115 / var(--tw-bg-opacity, 1));
+}
 .bg-\[\#008cff\] {
   --tw-bg-opacity: 1;
   background-color: rgb(0 140 255 / var(--tw-bg-opacity, 1));
@@ -1504,6 +1508,10 @@ video {
 .bg-\[\#182343\] {
   --tw-bg-opacity: 1;
   background-color: rgb(24 35 67 / var(--tw-bg-opacity, 1));
+}
+.bg-\[\#212121\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(33 33 33 / var(--tw-bg-opacity, 1));
 }
 .bg-\[\#752EE5\] {
   --tw-bg-opacity: 1;
@@ -1539,6 +1547,10 @@ video {
 .bg-\[\#ff4529\] {
   --tw-bg-opacity: 1;
   background-color: rgb(255 69 41 / var(--tw-bg-opacity, 1));
+}
+.bg-\[\#ffb700\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 183 0 / var(--tw-bg-opacity, 1));
 }
 .bg-\[--color-bg\] {
   background-color: var(--color-bg);
@@ -1744,6 +1756,11 @@ video {
   --tw-gradient-to: rgb(186 3 252 / 0) var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
+.from-\[\#bf17a3\] {
+  --tw-gradient-from: #bf17a3 var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(191 23 163 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
 .from-\[\#cf2929\] {
   --tw-gradient-from: #cf2929 var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(207 41 41 / 0) var(--tw-gradient-to-position);
@@ -1825,6 +1842,9 @@ video {
 }
 .to-\[\#878787\] {
   --tw-gradient-to: #878787 var(--tw-gradient-to-position);
+}
+.to-\[\#a317bf\] {
+  --tw-gradient-to: #a317bf var(--tw-gradient-to-position);
 }
 .to-\[\#e62429\] {
   --tw-gradient-to: #e62429 var(--tw-gradient-to-position);
@@ -2127,6 +2147,10 @@ video {
 .tracking-widest {
   letter-spacing: 0.1em;
 }
+.text-\[\#0088ff\] {
+  --tw-text-opacity: 1;
+  color: rgb(0 136 255 / var(--tw-text-opacity, 1));
+}
 .text-\[\#FF5500\] {
   --tw-text-opacity: 1;
   color: rgb(255 85 0 / var(--tw-text-opacity, 1));
@@ -2134,6 +2158,10 @@ video {
 .text-\[\#a37000\] {
   --tw-text-opacity: 1;
   color: rgb(163 112 0 / var(--tw-text-opacity, 1));
+}
+.text-\[\#ff0000\] {
+  --tw-text-opacity: 1;
+  color: rgb(255 0 0 / var(--tw-text-opacity, 1));
 }
 .text-\[\#ffe58f\] {
   --tw-text-opacity: 1;
@@ -2545,8 +2573,16 @@ video {
   z-index: 20;
 }
 
+.hover\:bg-\[\#002473\]\/90:hover {
+  background-color: rgb(0 36 115 / 0.9);
+}
+
 .hover\:bg-\[\#008cff\]\/90:hover {
   background-color: rgb(0 140 255 / 0.9);
+}
+
+.hover\:bg-\[\#212121\]\/90:hover {
+  background-color: rgb(33 33 33 / 0.9);
 }
 
 .hover\:bg-\[\#25305a\]:hover {
@@ -2585,6 +2621,10 @@ video {
 
 .hover\:bg-\[\#ff4529\]\/90:hover {
   background-color: rgb(255 69 41 / 0.9);
+}
+
+.hover\:bg-\[\#ffb700\]\/90:hover {
+  background-color: rgb(255 183 0 / 0.9);
 }
 
 .hover\:bg-accent:hover {
