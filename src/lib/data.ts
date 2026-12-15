@@ -2839,6 +2839,36 @@ export const movies: Movie[] = [
     audioTracks: ['English'],
     subtitleTracks: [],
   },
+  {
+    id: 'bad-santa',
+    title: 'badSantaTitle',
+    year: 2003,
+    posterUrl: 'https://up6.cc/2026/12/179736006190071.jpg',
+    ageRating: 18,
+    rating: 7.0,
+    genres: ['Comedy', 'Crime', 'Drama'],
+    description: 'badSantaPlot',
+    category: 'أفلام الكريسمس',
+    subCategories: ['أفلام الكريسمس', 'Christmas Movies', 'Adult Content'],
+    streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2003',
+    audioTracks: ['English'],
+    subtitleTracks: [],
+  },
+  {
+    id: 'bad-santa-2',
+    title: 'badSanta2Title',
+    year: 2016,
+    posterUrl: 'https://up6.cc/2026/12/179736006192252.jpg',
+    ageRating: 18,
+    rating: 5.6,
+    genres: ['Comedy', 'Crime', 'Drama'],
+    description: 'badSanta2Plot',
+    category: 'أفلام الكريسمس',
+    subCategories: ['أفلام الكريسمس', 'Christmas Movies', 'Adult Content'],
+    streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2-2016',
+    audioTracks: ['English'],
+    subtitleTracks: [],
+  },
 ];
 
 export const series: Series[] = [
@@ -8507,6 +8537,80 @@ export const series: Series[] = [
           { episodeNumber: 107, title: 'Episode 107', streamUrl: 'https://www.youtube.com/embed/POlYy_T5Qvk?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/POlYy_T5Qvk/0.jpg', ageRating: 12 },
           { episodeNumber: 108, title: 'Episode 108', streamUrl: 'https://www.youtube.com/embed/FbiDeofBPBs?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/FbiDeofBPBs/0.jpg', ageRating: 12 },
           { episodeNumber: 109, title: 'Episode 109', streamUrl: 'https://www.youtube.com/embed/uZFcspXR0hI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/uZFcspXR0hI/0.jpg', ageRating: 12 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'acapulco-heat',
+    title: 'acapulcoHeatTitle',
+    year: '1993-1999',
+    posterUrl: 'https://up6.cc/2026/12/179735415374641.jpg',
+    ageRating: 12,
+    rating: 6.4,
+    genres: ['Action', 'Adventure', 'Crime', 'Thriller'],
+    description: 'acapulcoHeatPlot',
+    category: 'Action Series',
+    subCategories: ['مسلسلات الأكشن'],
+    audioTracks: ['English'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/1?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/2?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/3?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/4?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/5?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/6?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/7?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/8?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/9?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/10?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/11?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/12?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/13?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 14, title: 'Episode 14', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/14?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 15, title: 'Episode 15', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/15?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 16, title: 'Episode 16', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/16?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 17, title: 'Episode 17', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/17?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 18, title: 'Episode 18', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/18?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 19, title: 'Episode 19', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/19?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 20, title: 'Episode 20', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/20?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 21, title: 'Episode 21', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/21?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 22, title: 'Episode 22', streamUrl: 'https://vidsrc.sh/embed/tv/739/1/22?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 }
+        ]
+      },
+      {
+        seasonNumber: 2,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/1?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/2?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/3?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/4?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/5?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/6?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/7?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/8?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/9?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/10?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 11, title: 'Episode 11', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/11?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/12?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/13?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 14, title: 'Episode 14', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/14?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 15, title: 'Episode 15', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/15?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 16, title: 'Episode 16', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/16?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 17, title: 'Episode 17', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/17?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 18, title: 'Episode 18', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/18?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 19, title: 'Episode 19', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/19?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 20, title: 'Episode 20', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/20?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 21, title: 'Episode 21', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/21?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 22, title: 'Episode 22', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/22?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 23, title: 'Episode 23', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/23?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 24, title: 'Episode 24', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/24?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 25, title: 'Episode 25', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/25?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 },
+          { episodeNumber: 26, title: 'Episode 26', streamUrl: 'https://vidsrc.sh/embed/tv/739/2/26?ds_lang=ar,en', thumbnailUrl: 'https://up6.cc/2026/12/179735415374641.jpg', ageRating: 12 }
         ]
       }
     ]

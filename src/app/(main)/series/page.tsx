@@ -239,6 +239,8 @@ export default function SeriesPage() {
         filteredSeries = shuffledSeries.filter(item => !COMEDY_EXCLUDED_IDS.has(item.id) && (item.category === 'Comedy Series' || item.id === 'abousi-al-jameel' || item.id === 'yomyat-saleh-yasser' || item.id === 'blades-magic' || item.genres.includes('Comedy')));
     } else if (activeCategory === 'drama') {
         filteredSeries = shuffledSeries.filter(item => !DRAMA_EXCLUDED_IDS.has(item.id) && (item.category === 'Drama Series' || item.genres.includes('Drama')));
+    } else if (activeCategory === 'action') {
+        filteredSeries = shuffledSeries.filter(item => item.category === 'Action Series' || item.category === 'مسلسلات الأكشن' || item.subCategories?.includes('Action Series') || item.subCategories?.includes('مسلسلات الأكشن'));
     } else if (activeCategory === 'ramadan') {
       filteredSeries = shuffledSeries.filter(item => item.category === 'Ramadan' || item.id === 'tango' || item.id === 'cello' || item.id === 'julia' || item.id === 'abousi-al-jameel' || item.id === 'yomyat-fawazeer');
     } else if (activeCategory === 'adult-toggle') {
@@ -294,6 +296,7 @@ export default function SeriesPage() {
                 activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent",
+                activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent",
                 activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"
               )}
               onClick={() => handleChipClick(chip.label)}

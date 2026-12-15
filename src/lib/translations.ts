@@ -1693,7 +1693,15 @@ export const translations: Record<Language, Record<string, string>> = {
         "soap opera": "أوبرا الصابون",
         "Soap opera": "أوبرا الصابون",
         "valeriaAndErickTitle": "فاليريا وإريك",
-        "valeriaAndErickPlot": "في مملكة خيالية منقسمة، تقع شابة تخفي قوة مظلمة محظورة في حب حارس ملكي مُقسَم بالولاء، مما يشعل خيانات عائلية ومنافسين حسودين وحبًا يهدد عالميهما معًا."
+        "valeriaAndErickPlot": "في مملكة خيالية منقسمة، تقع شابة تخفي قوة مظلمة محظورة في حب حارس ملكي مُقسَم بالولاء، مما يشعل خيانات عائلية ومنافسين حسودين وحبًا يهدد عالميهما معًا.",
+        "actionSeries": "مسلسلات الأكشن",
+        "acapulcoHeatTitle": "أكابولكو هيت",
+        "acapulcoHeatPlot": "وحدة دولية سرية لمكافحة الإرهاب تتخذ من وكالة أزياء ساحلية فاخرة في أكابولكو غطاءً لها، حيث يخوض أفرادها مهمات خطيرة حول العالم لمواجهة الجريمة المنظمة والتجسس والمرتزقة.",
+        "christmasMovies": "أفلام الكريسمس",
+        "badSantaTitle": "سانتا السيئ",
+        "badSantaPlot": "لص ساخر ومدمن على الكحول يتنكر كل عام في هيئة سانتا كلوز برفقة شريكه لسرقة المتاجر الكبرى عشية عيد الميلاد، لكن خطته تنحرف عندما يلتقي بطفل وحيد يغيّر نظرته للحياة.",
+        "badSanta2Title": "سانتا السيئ 2",
+        "badSanta2Plot": "بدافع الجشع والكراهية، يعود ويلي سوك في موسم الأعياد مجددًا بالتعاون مع شريكه السابق ماركوس ووالدته القاسية لتنفيذ عملية سرقة جريئة لمؤسسة خيرية في شيكاغو عشية عيد الميلاد."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3389,6 +3397,14 @@ export const translations: Record<Language, Record<string, string>> = {
         "soap opera": "Soap Opera",
         "Soap opera": "Soap Opera",
         "valeriaAndErickTitle": "Valeria & Erick",
-        "valeriaAndErickPlot": "In a divided fantasy kingdom, a young woman hiding a forbidden dark power falls for a sworn royal guardian, sparking family betrayals, jealous rivals, and a love that threatens both their worlds."
+        "valeriaAndErickPlot": "In a divided fantasy kingdom, a young woman hiding a forbidden dark power falls for a sworn royal guardian, sparking family betrayals, jealous rivals, and a love that threatens both their worlds.",
+        "actionSeries": "Action Series",
+        "acapulcoHeatTitle": "Acapulco H.E.A.T.",
+        "acapulcoHeatPlot": "A top-secret international anti-terrorist unit operates out of Acapulco under the cover of a glamorous beachwear modeling agency, taking on high-stakes missions around the world against global crime, espionage, and dangerous mercenaries.",
+        "christmasMovies": "Christmas Movies",
+        "badSantaTitle": "Bad Santa",
+        "badSantaPlot": "A miserable conman and his partner pose as Santa and his Little Helper to rob department stores on Christmas Eve. But they run into problems when the conman befriends a troubled kid, and the security boss discovers the plot.",
+        "badSanta2Title": "Bad Santa 2",
+        "badSanta2Plot": "Fueled by cheap whiskey, greed, and hatred, Willie Soke teams up once again with his angry little sidekick, Marcus, and his ruthless mother to knock off a Chicago charity on Christmas Eve."
     }
 };

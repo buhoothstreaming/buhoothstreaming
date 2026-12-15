@@ -44,6 +44,7 @@ export const MOVIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'comedy', labelKey: 'comedyMovies', numbered: true },
   { id: 'fantasy', labelKey: 'fantasyMovies', numbered: true },
   { id: 'classic', labelKey: 'classicMovies', numbered: true },
+  { id: 'christmas', labelKey: 'christmasMovies', numbered: true },
   { id: 'pepin', staticLabel: 'Pepin Original', numbered: true, adultOnly: true },
   { id: 'adult-toggle', labelKey: 'adultContent', numbered: false, adultOnly: true },
 ];
@@ -64,6 +65,7 @@ export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'telenovelas', staticLabel: 'Telenovelas', numbered: true },
   { id: 'comedy', labelKey: 'comedySeries', numbered: true },
   { id: 'drama', labelKey: 'dramaSeries', numbered: true },
+  { id: 'action', labelKey: 'actionSeries', numbered: true },
   { id: 'ramadan', labelKey: 'ramadan', numbered: true },
   { id: 'adult-toggle', labelKey: 'adultContent', numbered: false, adultOnly: true },
 ];

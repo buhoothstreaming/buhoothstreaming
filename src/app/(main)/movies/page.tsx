@@ -74,6 +74,8 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'aphmaus-first-movie',
   'master-x-home',
   'part-duke',
+  'bad-santa',
+  'bad-santa-2',
 ]);
 
 const COMEDY_EXCLUDED_IDS = new Set([
@@ -129,6 +131,8 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'sonic-the-hedgehog',
   'sonic-the-hedgehog-2',
   'sonic-the-hedgehog-3',
+  'bad-santa',
+  'bad-santa-2',
 ]);
 
 const FANTASY_EXCLUDED_IDS = new Set([
@@ -375,6 +379,14 @@ export default function MoviesPage() {
           movie.id === 'moody-and-troublemaker-friends'
         );
         break;
+      case 'christmas':
+        filteredMovies = shuffledMovies.filter(movie => 
+          movie.category === 'أفلام الكريسمس' || 
+          movie.category === 'Christmas Movies' || 
+          movie.subCategories?.includes('أفلام الكريسمس') || 
+          movie.subCategories?.includes('Christmas Movies')
+        );
+        break;
       case 'adult-toggle':
         filteredMovies = shuffledMovies.filter(movie => movie.ageRating >= 18);
         break;
@@ -433,7 +445,8 @@ export default function MoviesPage() {
                 activeChip === chip.label && chip.id === 'documentary' && "bg-gradient-to-r from-[#313d39] to-[#313a3d] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent",
-                activeChip === chip.label && chip.id === 'classic' && "bg-gradient-to-r from-[#4a4a4a] to-[#878787] text-white border-transparent"
+                activeChip === chip.label && chip.id === 'classic' && "bg-gradient-to-r from-[#4a4a4a] to-[#878787] text-white border-transparent",
+                activeChip === chip.label && chip.id === 'christmas' && "bg-[#ffffff] hover:bg-[#ffffff]/90 text-[#ff0000] border-transparent"
               )}
               onClick={() => handleChipClick(chip.label)}
             >

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///app/applet/src/instrumentation.ts"],"sourcesContent":["export function register() {\n  if (typeof process !== 'undefined') {\n    process.env.NODE_TLS_REJECT_UNAUTHORIZED = '0';\n  }\n}\n"],"names":[],"mappings":";;;;AAAO,SAAS;IACd,IAAI,OAAO,YAAY,aAAa;QAClC,QAAQ,GAAG,CAAC,4BAA4B,GAAG;IAC7C;AACF","debugId":null}}]
+}
