@@ -189,7 +189,7 @@ export default function SearchPage() {
               m.category === 'VIVA' ||
               m.category === 'VirginsOne' ||
               m.category === 'سينما الشباب' ||
-              ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers'].includes(m.id)
+              ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'ms-playgirl-fell-in-love-with-mr-romantic'].includes(m.id)
             );
             allContent.push(...getFiltered(mineScopeMovies).map(m => ({...m, type: 'movie' as const})));
             const mineScopeSeries = allSeriesPool.filter(s => 
@@ -262,7 +262,7 @@ export default function SearchPage() {
             const familySeriesIds = [
                 'lola-mila', 'miraculous', 'yomyat-daaboul-wa-alishko', 'poor-snake-troll',
                 'poor-snake-find-home', 'troll-pencil', 'leo-and-merae', 'troll-robber',
-                'ahmad-hero', 'd4', 'dude-thats-my-ghost'
+                'ahmad-hero', 'd4', 'dude-thats-my-ghost', 'kuu-kuu-harajuku'
             ];
             const familyMovies = allMoviesPool.filter(m => familyMovieIds.includes(m.id));
             allContent.push(...getFiltered(familyMovies).map(m => ({...m, type: 'movie' as const})));
@@ -328,7 +328,7 @@ export default function SearchPage() {
     const moviesResults = results.filter(r => r.type === 'movie');
     const seriesResults = results.filter(r => r.type === 'series');
 
-    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie'];
+    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic'];
     const is4Ent = activeChip === virginsOneChip;
     const isJoyt1 = activeChip === joyt1Chip;
     const isYouthClassics = activeChip === youthClassicsChip;

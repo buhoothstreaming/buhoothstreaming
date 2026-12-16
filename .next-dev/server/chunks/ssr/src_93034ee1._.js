@@ -21910,6 +21910,225 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'yeralti',
+        title: 'yeraltiTitle',
+        year: '2026-',
+        posterUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+        ageRating: 16,
+        rating: 7.8,
+        genres: [
+            'Drama',
+            'Crime',
+            'Thriller',
+            'Action'
+        ],
+        description: 'yeraltiPlot',
+        category: 'Turkish Series',
+        subCategories: [
+            'مسلسلات تركية',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'Turkish'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://arabhd.onl/embed-ysauua3vw8g1.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://arabhd.onl/embed-znwozpdyzg2c.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://arabhd.onl/embed-zz77ayfihr94.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://arabhd.onl/embed-qhsbbcw3jbkp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://arabhd.onl/embed-gb6nn2dsv3pl.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://arabhd.onl/embed-ypgeeoyilbx4.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://arabhd.onl/embed-ty1pmgiplf8e.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://arabhd.onl/embed-5ss1jf18csdd.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://arabhd.onl/embed-drln3coutd70.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://arabhd.onl/embed-hlziawd5drw5.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'Episode 11',
+                        streamUrl: 'https://arabhd.onl/embed-jgq2h4yxinlk.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'Episode 12',
+                        streamUrl: 'https://arabhd.onl/embed-t2nfgpwmjfsd.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'Episode 13',
+                        streamUrl: 'https://arabhd.onl/embed-zgrv4akdux3d.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 14,
+                        title: 'Episode 14',
+                        streamUrl: 'https://arabhd.onl/embed-gqm4xpqedtee.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'Episode 15',
+                        streamUrl: 'https://arabhd.onl/embed-jn1wcf1nubkv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 16,
+                        title: 'Episode 16',
+                        streamUrl: 'https://arabhd.onl/embed-84t6ht4hrkwk.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    }
+                ]
+            },
+            {
+                seasonNumber: 2,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://arabhd.onl/embed-pzzjmcelj3vy.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://arabhd.onl/embed-rgrg8k97elqn.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://arabhd.onl/embed-v3t6nvpl9y74.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://arabhd.onl/embed-ydl9mz1vqxiq.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://arabhd.onl/embed-kq3n2qbqefta.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://arabhd.onl/embed-63yqqibqlk16.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://arabhd.onl/embed-ketw5ei4ijjg.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://arabhd.onl/embed-mt85ps0f0ijh.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://arabhd.onl/embed-1edov4pm9pzu.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://arabhd.onl/embed-aoique92ni36.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -22334,11 +22553,6 @@ const SERIES_PAGE_CHIPS = [
         numbered: true
     },
     {
-        id: 'telenovelas',
-        staticLabel: 'Telenovelas',
-        numbered: true
-    },
-    {
         id: 'comedy',
         labelKey: 'comedySeries',
         numbered: true
@@ -22351,6 +22565,16 @@ const SERIES_PAGE_CHIPS = [
     {
         id: 'action',
         labelKey: 'actionSeries',
+        numbered: true
+    },
+    {
+        id: 'turkish',
+        labelKey: 'turkishSeries',
+        numbered: true
+    },
+    {
+        id: 'telenovelas',
+        staticLabel: 'Telenovelas',
         numbered: true
     },
     {
@@ -22692,6 +22916,8 @@ function SeriesPage() {
             filteredSeries = shuffledSeries.filter((item)=>!DRAMA_EXCLUDED_IDS.has(item.id) && (item.category === 'Drama Series' || item.genres.includes('Drama')));
         } else if (activeCategory === 'action') {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'Action Series' || item.category === 'مسلسلات الأكشن' || item.subCategories?.includes('Action Series') || item.subCategories?.includes('مسلسلات الأكشن'));
+        } else if (activeCategory === 'turkish') {
+            filteredSeries = shuffledSeries.filter((item)=>item.category === 'Turkish Series' || item.category === 'مسلسلات تركية' || item.subCategories?.includes('Turkish Series') || item.subCategories?.includes('مسلسلات تركية') || item.audioTracks?.includes('Turkish'));
         } else if (activeCategory === 'ramadan') {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'Ramadan' || item.id === 'tango' || item.id === 'cello' || item.id === 'julia' || item.id === 'abousi-al-jameel' || item.id === 'yomyat-fawazeer');
         } else if (activeCategory === 'adult-toggle') {
@@ -22727,7 +22953,7 @@ function SeriesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 272,
+                lineNumber: 274,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -22743,28 +22969,28 @@ function SeriesPage() {
                                     color: 'white',
                                     border: 'none'
                                 } : {},
-                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
+                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
                                 onClick: ()=>handleChipClick(chip.label),
                                 children: chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                                lineNumber: 276,
+                                lineNumber: 278,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 274,
+                        lineNumber: 276,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 308,
+                        lineNumber: 311,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 273,
+                lineNumber: 275,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -22775,7 +23001,7 @@ function SeriesPage() {
                         type: "series"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 313,
+                        lineNumber: 316,
                         columnNumber: 15
                     }, this)) : displayedSeries.map((item)=>{
                     const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
@@ -22791,13 +23017,13 @@ function SeriesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, item.id, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 322,
+                        lineNumber: 325,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 310,
+                lineNumber: 313,
                 columnNumber: 7
             }, this),
             !loading && displayedSeries.length === 0 && chips.find((c)=>c.label === activeChip)?.id === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -22807,26 +23033,26 @@ function SeriesPage() {
                         children: t('noFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 338,
+                        lineNumber: 341,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 339,
+                        lineNumber: 342,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 337,
+                lineNumber: 340,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/page.tsx",
-        lineNumber: 271,
+        lineNumber: 273,
         columnNumber: 5
     }, this);
 }

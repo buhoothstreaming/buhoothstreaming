@@ -62,10 +62,11 @@ export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'youth-classics', labelKey: 'youthClassics', numbered: true },
   { id: 'animation', labelKey: 'animationCategory', numbered: true },
   { id: 'fantasy', labelKey: 'fantasySeries', numbered: true },
-  { id: 'telenovelas', staticLabel: 'Telenovelas', numbered: true },
   { id: 'comedy', labelKey: 'comedySeries', numbered: true },
   { id: 'drama', labelKey: 'dramaSeries', numbered: true },
   { id: 'action', labelKey: 'actionSeries', numbered: true },
+  { id: 'turkish', labelKey: 'turkishSeries', numbered: true },
+  { id: 'telenovelas', staticLabel: 'Telenovelas', numbered: true },
   { id: 'ramadan', labelKey: 'ramadan', numbered: true },
   { id: 'adult-toggle', labelKey: 'adultContent', numbered: false, adultOnly: true },
 ];

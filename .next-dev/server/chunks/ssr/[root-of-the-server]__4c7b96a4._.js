@@ -2194,7 +2194,14 @@ const translations = {
         "badSantaTitle": "سانتا السيئ",
         "badSantaPlot": "لص ساخر ومدمن على الكحول يتنكر كل عام في هيئة سانتا كلوز برفقة شريكه لسرقة المتاجر الكبرى عشية عيد الميلاد، لكن خطته تنحرف عندما يلتقي بطفل وحيد يغيّر نظرته للحياة.",
         "badSanta2Title": "سانتا السيئ 2",
-        "badSanta2Plot": "بدافع الجشع والكراهية، يعود ويلي سوك في موسم الأعياد مجددًا بالتعاون مع شريكه السابق ماركوس ووالدته القاسية لتنفيذ عملية سرقة جريئة لمؤسسة خيرية في شيكاغو عشية عيد الميلاد."
+        "badSanta2Plot": "بدافع الجشع والكراهية، يعود ويلي سوك في موسم الأعياد مجددًا بالتعاون مع شريكه السابق ماركوس ووالدته القاسية لتنفيذ عملية سرقة جريئة لمؤسسة خيرية في شيكاغو عشية عيد الميلاد.",
+        "turkishSeries": "مسلسلات تركية",
+        "turkish": "التركية",
+        "Turkish": "التركية",
+        "yeraltiTitle": "تحت الأرض",
+        "yeraltiPlot": "عميل سري يتسلل إلى داخل نقابة إجرامية خطيرة في العالم السفلي، ليواجه خيانات قاتلة وولاءات خفية وصراعات نفوذ محتدمة حيث يعني الخطأ الواحد الموت المحقق.",
+        "msPlaygirlTitle": "الآنسة لعوب وقعت في حب السيد رومانسي",
+        "msPlaygirlPlot": "عند انتقالها إلى مدرسة ثانوية جديدة بسمعة جريئة، لا تبحث مايا هوكس عن علاقات جادة. لكن كل شيء يتغير عندما تلفت انتباه ليفي، شاب رومانسي لطيف ومثابر يرفض الاستسلام رغم رفضها المتكرر له لأنه ليس من نوعها المعتاد، إلى أن تجبرها حادثة كادت أن تودي بها أمام سيارة مسرعة على رؤية ليفي بنظرة جديدة تمامًا."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3898,7 +3905,14 @@ const translations = {
         "badSantaTitle": "Bad Santa",
         "badSantaPlot": "A miserable conman and his partner pose as Santa and his Little Helper to rob department stores on Christmas Eve. But they run into problems when the conman befriends a troubled kid, and the security boss discovers the plot.",
         "badSanta2Title": "Bad Santa 2",
-        "badSanta2Plot": "Fueled by cheap whiskey, greed, and hatred, Willie Soke teams up once again with his angry little sidekick, Marcus, and his ruthless mother to knock off a Chicago charity on Christmas Eve."
+        "badSanta2Plot": "Fueled by cheap whiskey, greed, and hatred, Willie Soke teams up once again with his angry little sidekick, Marcus, and his ruthless mother to knock off a Chicago charity on Christmas Eve.",
+        "turkishSeries": "Turkish Series",
+        "turkish": "Turkish",
+        "Turkish": "Turkish",
+        "yeraltiTitle": "Yeraltı",
+        "yeraltiPlot": "An undercover operative infiltrates a powerful criminal underworld syndicate, navigating deadly betrayals, hidden loyalties, and high-stakes power struggles where one mistake means certain death.",
+        "msPlaygirlTitle": "Ms. Playgirl Fell In Love With Mr. Romantic",
+        "msPlaygirlPlot": "Arriving at a new high school with a bold reputation, Maya Hawkes isn't looking for serious relationships. That changes when she catches the eye of Levi, a sweet and persistent romantic who refuses to give up on her. Though Maya repeatedly turns him down because he isn't her usual type, a sudden near-miss with a speeding car forces her to see Levi in a whole new light."
     }
 };
 }),

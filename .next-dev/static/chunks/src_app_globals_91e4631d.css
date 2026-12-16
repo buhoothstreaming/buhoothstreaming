@@ -1660,6 +1660,11 @@ body {
   background-color: rgba(227, 0, 0, var(--tw-bg-opacity, 1));
 }
 
+.bg-\[\#fc0303\] {
+  --tw-bg-opacity: 1;
+  background-color: rgba(252, 3, 3, var(--tw-bg-opacity, 1));
+}
+
 .bg-\[\#ff0000\] {
   --tw-bg-opacity: 1;
   background-color: rgba(255, 0, 0, var(--tw-bg-opacity, 1));
@@ -3031,6 +3036,10 @@ body {
 
 .hover\:bg-\[\#e30000\]\/90:hover {
   background-color: rgba(227, 0, 0, .9);
+}
+
+.hover\:bg-\[\#fc0303\]\/90:hover {
+  background-color: rgba(252, 3, 3, .9);
 }
 
 .hover\:bg-\[\#ff0000\]\/90:hover {
