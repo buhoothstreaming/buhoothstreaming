@@ -76,6 +76,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'part-duke',
   'bad-santa',
   'bad-santa-2',
+  'tendencia',
 ]);
 
 const COMEDY_EXCLUDED_IDS = new Set([
@@ -259,6 +260,12 @@ export default function MoviesPage() {
           ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic'].includes(movie.id)
         );
         break;
+      case 'hits-originals':
+        filteredMovies = shuffledMovies.filter(movie =>
+          movie.category === 'HITS Originals' ||
+          movie.subCategories?.includes('HITS Originals')
+        );
+        break;
       case 'docstory':
         filteredMovies = shuffledMovies.filter(movie => movie.category === 'DocStory');
         break;
@@ -286,13 +293,15 @@ export default function MoviesPage() {
         break;
       case 'musical':
         filteredMovies = shuffledMovies.filter(movie => 
-          movie.category === 'Musical' || 
-          movie.category === 'أفلام موسيقية' || 
-          movie.subCategories?.includes('أفلام موسيقية') || 
-          movie.subCategories?.includes('Musical') || 
-          movie.genres.includes('Musical') || 
-          movie.genres.includes('Music') || 
-          ['kpop-demon-hunters', 'blackpink-the-movie', 'always-lalisa', 'ladybug-cat-noir-the-movie'].includes(movie.id)
+          movie.id !== 'tendencia' && (
+            movie.category === 'Musical' || 
+            movie.category === 'أفلام موسيقية' || 
+            movie.subCategories?.includes('أفلام موسيقية') || 
+            movie.subCategories?.includes('Musical') || 
+            movie.genres.includes('Musical') || 
+            movie.genres.includes('Music') || 
+            ['kpop-demon-hunters', 'blackpink-the-movie', 'always-lalisa', 'ladybug-cat-noir-the-movie'].includes(movie.id)
+          )
         );
         break;
       case 'documentary':
@@ -330,7 +339,7 @@ export default function MoviesPage() {
         );
         break;
       case 'romantic':
-        filteredMovies = shuffledMovies.filter(movie => movie.category === 'أفلام رومانسية' || movie.id === 'qessat-hob');
+        filteredMovies = shuffledMovies.filter(movie => movie.category === 'أفلام رومانسية' || movie.subCategories?.includes('أفلام رومانسية') || movie.id === 'qessat-hob' || movie.id === 'tendencia');
         break;
       case 'action':
         filteredMovies = shuffledMovies.filter(movie => 
@@ -428,6 +437,7 @@ export default function MoviesPage() {
                 activeChip === chip.label && chip.id === 'minescope' && "bg-[#ff0000] hover:bg-[#ff0000]/90 text-white",
                 activeChip === chip.label && chip.id === 'four-ent' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'youth-cinema' && "bg-gradient-to-r from-[#0022ff] to-[#00aeff] text-white border-transparent",
+                activeChip === chip.label && chip.id === 'hits-originals' && "bg-black text-white hover:bg-black/90",
                 activeChip === chip.label && chip.id === 'docstory' && "bg-black text-white hover:bg-black/90",
                 activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent",
                 activeChip === chip.label && chip.id === 'marvel' && "bg-[#e21b22] hover:bg-[#c4151b] text-white border-transparent shadow-sm",

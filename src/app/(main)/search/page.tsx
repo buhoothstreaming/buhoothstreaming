@@ -189,7 +189,8 @@ export default function SearchPage() {
               m.category === 'VIVA' ||
               m.category === 'VirginsOne' ||
               m.category === 'سينما الشباب' ||
-              ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'ms-playgirl-fell-in-love-with-mr-romantic'].includes(m.id)
+              m.category === 'HITS Originals' ||
+              ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'ms-playgirl-fell-in-love-with-mr-romantic', 'tendencia'].includes(m.id)
             );
             allContent.push(...getFiltered(mineScopeMovies).map(m => ({...m, type: 'movie' as const})));
             const mineScopeSeries = allSeriesPool.filter(s => 
@@ -354,6 +355,10 @@ export default function SearchPage() {
     const kidzToonzIds = ['d4', 'yomyat-daaboul-wa-alishko', 'ahmad-hero'];
     const kidzToonzResults = is4Ent
       ? seriesResults.filter(s => kidzToonzIds.includes(s.id))
+      : [];
+
+    const hitsOriginalsResults = is4Ent
+      ? moviesResults.filter(m => m.category === 'HITS Originals' || m.subCategories?.includes('HITS Originals') || m.id === 'tendencia')
       : [];
 
     const showExclusive = (activeChip === t('all') || activeChip === allChannelsChip);
@@ -608,6 +613,35 @@ export default function SearchPage() {
                         ageRating={item.ageRating}
                         isFavorite={getIsFavorite(item.id, 'series')}
                         onFavoriteToggle={(id) => handleFavoriteToggle(id, 'series')}
+                      />
+                    </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
+        {hitsOriginalsResults.length > 0 && (
+          <div>
+            <h2 className="text-base font-black text-white mb-4">HITS Originals</h2>
+            <div className={containerClass}>
+              {hitsOriginalsResults.map((item) => {
+                const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
+                const subtitleText = isFuture 
+                    ? t('startingIn').replace('{{date}}', formatPremiereDate(item.premiereDate!))
+                    : t(String(item.year));
+
+                return (
+                    <div key={`${item.type}-${item.id}-hits`} className={itemClass}>
+                      <ContentCard
+                        id={item.id}
+                        title={t(item.title)}
+                        subtitle={subtitleText}
+                        imageUrl={item.posterUrl}
+                        type="movie"
+                        ageRating={item.ageRating}
+                        isFavorite={getIsFavorite(item.id, 'movie')}
+                        onFavoriteToggle={(id) => handleFavoriteToggle(id, 'movie')}
                       />
                     </div>
                 );

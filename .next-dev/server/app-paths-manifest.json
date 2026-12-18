@@ -1,3 +1,8 @@
 {
+  "/(main)/movies/[id]/page": "app/(main)/movies/[id]/page.js",
+  "/(main)/movies/[id]/play/page": "app/(main)/movies/[id]/play/page.js",
+  "/(main)/movies/page": "app/(main)/movies/page.js",
+  "/(main)/search/page": "app/(main)/search/page.js",
+  "/api/image-proxy/route": "app/api/image-proxy/route.js",
   "/page": "app/page.js"
 }

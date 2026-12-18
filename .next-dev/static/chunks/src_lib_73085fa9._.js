@@ -3712,6 +3712,33 @@ const movies = [
             'English'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'ms-playgirl-fell-in-love-with-mr-romantic',
+        title: 'msPlaygirlTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179744471894761.jpg',
+        ageRating: 12,
+        rating: 7.4,
+        genres: [
+            'Romance',
+            'Teen drama',
+            'Animation',
+            'Youth'
+        ],
+        description: 'msPlaygirlPlot',
+        category: 'سينما الشباب',
+        subCategories: [
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/qfuBQgXefz0?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -21474,6 +21501,244 @@ const series = [
                         streamUrl: 'https://arabhd.onl/embed-aoique92ni36.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179744215032091.jpg',
                         ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'sevdigim-sensin',
+        title: 'sevdigimSensinTitle',
+        year: '2026-',
+        posterUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+        ageRating: 14,
+        rating: 7.7,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'sevdigimSensinPlot',
+        category: 'Turkish Series',
+        subCategories: [
+            'مسلسلات تركية',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'Turkish'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://arabhd.onl/embed-spi1uyf3wl9n.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://arabhd.onl/embed-hxj9bfr2y65a.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://arabhd.onl/embed-we47z84b4ohg.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://arabhd.onl/embed-p1i1s6ems4zk.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://arabhd.onl/embed-eg9v0fq7dmvn.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://arabhd.onl/embed-m8ota5pwd52d.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://arabhd.onl/embed-5yobzjit0rdw.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://arabhd.onl/embed-joenfo5qc1nn.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://arabhd.onl/embed-beu3mie4bn6k.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://arabhd.onl/embed-tks2xi8c3c4n.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'Episode 11',
+                        streamUrl: 'https://arabhd.onl/embed-nn4yj23gz9gv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'Episode 12',
+                        streamUrl: 'https://arabhd.onl/embed-uifyexxourh2.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'Episode 13',
+                        streamUrl: 'https://arabhd.onl/embed-ijuixu2e5rvz.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 14,
+                        title: 'Episode 14',
+                        streamUrl: 'https://arabhd.onl/embed-inbl5sxyfo6w.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'Episode 15',
+                        streamUrl: 'https://arabhd.onl/embed-dop84mmag57w.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    }
+                ]
+            },
+            {
+                seasonNumber: 2,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://arabhd.onl/embed-pf4atzy64dd7.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://arabhd.onl/embed-pepiks1skbcf.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://arabhd.onl/embed-v2iovc2v6qxb.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://arabhd.onl/embed-poslsj5wlfon.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://arabhd.onl/embed-082i44b6j4y1.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://arabhd.onl/embed-m1cyx99qpr1h.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://arabhd.onl/embed-4i35la29ju4t.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://arabhd.onl/embed-qkd3s1jel5gd.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://arabhd.onl/embed-od57wfivg9tu.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://arabhd.onl/embed-h8rfrym598vp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'Episode 11',
+                        streamUrl: 'https://arabhd.onl/embed-xtcxpb658ua1.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'Episode 12',
+                        streamUrl: 'https://arabhd.onl/embed-8tddcosvv3d7.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'Episode 13',
+                        streamUrl: 'https://arabhd.onl/embed-972lut988z47.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 14,
+                        title: 'Episode 14',
+                        streamUrl: 'https://arabhd.onl/embed-56zpj70bq798.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
                     }
                 ]
             }

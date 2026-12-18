@@ -2276,7 +2276,11 @@ const translations = {
         "yeraltiTitle": "تحت الأرض",
         "yeraltiPlot": "عميل سري يتسلل إلى داخل نقابة إجرامية خطيرة في العالم السفلي، ليواجه خيانات قاتلة وولاءات خفية وصراعات نفوذ محتدمة حيث يعني الخطأ الواحد الموت المحقق.",
         "msPlaygirlTitle": "الآنسة لعوب وقعت في حب السيد رومانسي",
-        "msPlaygirlPlot": "عند انتقالها إلى مدرسة ثانوية جديدة بسمعة جريئة، لا تبحث مايا هوكس عن علاقات جادة. لكن كل شيء يتغير عندما تلفت انتباه ليفي، شاب رومانسي لطيف ومثابر يرفض الاستسلام رغم رفضها المتكرر له لأنه ليس من نوعها المعتاد، إلى أن تجبرها حادثة كادت أن تودي بها أمام سيارة مسرعة على رؤية ليفي بنظرة جديدة تمامًا."
+        "msPlaygirlPlot": "عند انتقالها إلى مدرسة ثانوية جديدة بسمعة جريئة، لا تبحث مايا هوكس عن علاقات جادة. لكن كل شيء يتغير عندما تلفت انتباه ليفي، شاب رومانسي لطيف ومثابر يرفض الاستسلام رغم رفضها المتكرر له لأنه ليس من نوعها المعتاد، إلى أن تجبرها حادثة كادت أن تودي بها أمام سيارة مسرعة على رؤية ليفي بنظرة جديدة تمامًا.",
+        "sevdigimSensinTitle": "أنت من أحببت",
+        "sevdigimSensinPlot": "عندما يجمع القدر بين روحين من عالمين مختلفين تمامًا، تزدهر بينهما رابطة غير متوقعة وسط أسرار عائلية وفوارق اجتماعية وتحديات قاسية من الماضي، ليجدا نفسيهما مضطرين للنضال من أجل حبهما في مواجهة كل العقبات.",
+        "tendenciaTitle": "الميول",
+        "tendenciaPlot": "تجد مارلينا أماردوس، راقصة الصالات الطموحة والمنضبطة بشدة، حياتها المنظمة تنقلب رأسًا على عقب عندما تُقرن مع ماكسيمو لينوار، عبقري التانغو الأرجنتيني المتألق وغير المتوقع. في عالم مسابقات الرقص العالمية المثير، تبدأ شراكتهما بتصادم حاد يهدد فرصتهما في البطولة، لكن مع البروفات الليلية المكثفة يتحول التوتر إلى كيمياء رومانسية جارفة تجبرهما على مواجهة مشاعرهما على حلبة التانغو."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3987,7 +3991,11 @@ const translations = {
         "yeraltiTitle": "Yeraltı",
         "yeraltiPlot": "An undercover operative infiltrates a powerful criminal underworld syndicate, navigating deadly betrayals, hidden loyalties, and high-stakes power struggles where one mistake means certain death.",
         "msPlaygirlTitle": "Ms. Playgirl Fell In Love With Mr. Romantic",
-        "msPlaygirlPlot": "Arriving at a new high school with a bold reputation, Maya Hawkes isn't looking for serious relationships. That changes when she catches the eye of Levi, a sweet and persistent romantic who refuses to give up on her. Though Maya repeatedly turns him down because he isn't her usual type, a sudden near-miss with a speeding car forces her to see Levi in a whole new light."
+        "msPlaygirlPlot": "Arriving at a new high school with a bold reputation, Maya Hawkes isn't looking for serious relationships. That changes when she catches the eye of Levi, a sweet and persistent romantic who refuses to give up on her. Though Maya repeatedly turns him down because he isn't her usual type, a sudden near-miss with a speeding car forces her to see Levi in a whole new light.",
+        "sevdigimSensinTitle": "Sevdiğim Sensin",
+        "sevdigimSensinPlot": "When two souls from vastly different worlds are brought together by fate, an unexpected bond blossoms amidst family secrets, social divides, and painful trials from the past. Together, they must fight for their love against every obstacle standing in their way.",
+        "tendenciaTitle": "Tendência",
+        "tendenciaPlot": "Marlená Amardós, a fiercely disciplined and ambitious ballroom dancer, has her carefully structured life upended when she is paired with Maximó Lenóir, a brilliant yet unpredictable Argentine Tango virtuoso. Set against the sultry, high-stakes world of international dance competitions, their partnership begins in friction as their clashing styles threaten to derail their shot at the championship.\nAs late-night rehearsals push them to their physical and emotional limits, personal tension gives way to magnetic romantic chemistry. Through the intimate and precise choreography of the Argentine Tango, every dance floor performance becomes an emotional battlefield—forcing Marlená and Maximó to confront their vulnerabilities and decide whether their passion will elevate them to victory or tear them apart."
     }
 };
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
