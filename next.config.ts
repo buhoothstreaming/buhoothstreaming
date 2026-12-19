@@ -14,6 +14,10 @@ const nextConfig: NextConfig = {
     ignoreDuringBuilds: true,
   },
   experimental: {
+    cpus: 1,
+    webpackBuildWorker: false,
+    webpackMemoryOptimizations: true,
+    staticGenerationMaxConcurrency: 1,
     optimizePackageImports: [
       'lucide-react',
       '@radix-ui/react-select',
@@ -27,9 +31,8 @@ const nextConfig: NextConfig = {
     ],
   },
   webpack: (config, { dev, isServer }) => {
-    if (dev) {
-      config.cache = false;
-    }
+    config.cache = false;
+    config.parallelism = 1;
     if (!isServer) {
       config.output.chunkLoadTimeout = 300000;
       if (dev) {

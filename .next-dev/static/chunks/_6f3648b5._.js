@@ -3928,6 +3928,31 @@ const movies = [
             'English'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'tendencia',
+        title: 'tendenciaTitle',
+        year: 2010,
+        posterUrl: 'https://up6.cc/2026/12/179755869908511.jpg',
+        ageRating: 14,
+        rating: 7.5,
+        genres: [
+            'Romance',
+            'Drama',
+            'Musical'
+        ],
+        description: 'tendenciaPlot',
+        category: 'HITS Originals',
+        subCategories: [
+            'HITS Originals',
+            'أفلام رومانسية',
+            'Romantic Movies',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://canva.link/uq0wuox7rqygcus',
+        audioTracks: [],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -21927,6 +21952,108 @@ const series = [
                         title: 'Episode 14',
                         streamUrl: 'https://arabhd.onl/embed-56zpj70bq798.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'boyfriend-on-demand',
+        title: 'boyfriendOnDemandTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+        ageRating: 14,
+        rating: 7.9,
+        genres: [
+            'Romance',
+            'Comedy',
+            'Sci-Fi',
+            'Drama'
+        ],
+        description: 'boyfriendOnDemandPlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Korean Series',
+            'مسلسلات كورية'
+        ],
+        audioTracks: [
+            'Korean'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-799sjgdy9bfz-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-2jc73ccu5e9r-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-fteb59enwjnv-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-w8bcauvpxz09-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-px18miktpn5b-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-1g93tkqn7ovw-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-rmnoeacifphz-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-dsodxsnsyt68-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-ctxj77n2of7o-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-hmd2o8rpwnpq-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
                         ageRating: 14
                     }
                 ]

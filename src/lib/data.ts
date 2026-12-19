@@ -2411,6 +2411,7 @@ export const movies: Movie[] = [
     genres: ['Animation', 'Adventure', 'Comedy', 'Family'],
     description: 'spongebobMovie1Plot',
     category: 'أفلام عائلية',
+    subCategories: ['Paramount'],
     streamUrl: 'https://vidcore.net/movie/11836',
     audioTracks: ['English'],
     subtitleTracks: [],
@@ -2425,6 +2426,7 @@ export const movies: Movie[] = [
     genres: ['Animation', 'Adventure', 'Comedy', 'Family'],
     description: 'spongebobMovie2Plot',
     category: 'أفلام عائلية',
+    subCategories: ['Paramount'],
     streamUrl: 'https://wwa.liiivideo.com/embed-7k46ln2wmcaf.html',
     audioTracks: ['English'],
     subtitleTracks: [],
@@ -2439,6 +2441,7 @@ export const movies: Movie[] = [
     genres: ['Animation', 'Adventure', 'Comedy', 'Family'],
     description: 'spongebobMovie3Plot',
     category: 'أفلام عائلية',
+    subCategories: ['Paramount'],
     streamUrl: 'https://upbom.cam/watch-365e87b132bcd1c6.html',
     audioTracks: ['English'],
     subtitleTracks: [],
@@ -2453,6 +2456,7 @@ export const movies: Movie[] = [
     genres: ['Animation', 'Adventure', 'Comedy', 'Family'],
     description: 'spongebobMovie4Plot',
     category: 'أفلام عائلية',
+    subCategories: ['Paramount'],
     streamUrl: 'https://vipserver.liiivideo.com/embed-cc3fd9plx0uu.html',
     audioTracks: ['English'],
     subtitleTracks: [],
@@ -4948,6 +4952,7 @@ export const series: Series[] = [
     genres: ["Animation", "Drama", "Romance", "Fantasy", "Adventure", "Comedy", "Action"],
     description: "yeniSunucuDescription",
     category: '4Entertainment',
+    subCategories: ['Turkish Series', 'مسلسلات تركية'],
     audioTracks: ['Arabic'],
     subtitleTracks: [],
     seasons: [
@@ -8748,6 +8753,37 @@ export const series: Series[] = [
           { episodeNumber: 12, title: 'Episode 12', streamUrl: 'https://arabhd.onl/embed-8tddcosvv3d7.html', thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg', ageRating: 14 },
           { episodeNumber: 13, title: 'Episode 13', streamUrl: 'https://arabhd.onl/embed-972lut988z47.html', thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg', ageRating: 14 },
           { episodeNumber: 14, title: 'Episode 14', streamUrl: 'https://arabhd.onl/embed-56zpj70bq798.html', thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg', ageRating: 14 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'boyfriend-on-demand',
+    title: 'boyfriendOnDemandTitle',
+    year: '2026',
+    posterUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+    ageRating: 14,
+    rating: 7.9,
+    genres: ['Romance', 'Comedy', 'Sci-Fi', 'Drama'],
+    description: 'boyfriendOnDemandPlot',
+    category: 'Netflix',
+    subCategories: ['Netflix', 'Korean Series', 'مسلسلات كورية'],
+    audioTracks: ['Korean'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://updown.cam/embed-799sjgdy9bfz-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://updown.cam/embed-2jc73ccu5e9r-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://updown.cam/embed-fteb59enwjnv-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://updown.cam/embed-w8bcauvpxz09-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://updown.cam/embed-px18miktpn5b-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://updown.cam/embed-1g93tkqn7ovw-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://updown.cam/embed-rmnoeacifphz-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://updown.cam/embed-dsodxsnsyt68-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://updown.cam/embed-ctxj77n2of7o-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 },
+          { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://updown.cam/embed-hmd2o8rpwnpq-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg', ageRating: 14 }
         ]
       }
     ]

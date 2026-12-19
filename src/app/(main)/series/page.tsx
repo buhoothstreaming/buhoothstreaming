@@ -70,6 +70,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'criminart',
   'kuu-kuu-harajuku',
   'xo-kitty',
+  'boyfriend-on-demand',
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
@@ -94,6 +95,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'musical-tendencies',
   'xo-kitty',
   'valeria-and-erick',
+  'boyfriend-on-demand',
 ]);
 
 export default function SeriesPage() {
@@ -243,6 +245,8 @@ export default function SeriesPage() {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Action Series' || item.category === 'مسلسلات الأكشن' || item.subCategories?.includes('Action Series') || item.subCategories?.includes('مسلسلات الأكشن'));
     } else if (activeCategory === 'turkish') {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Turkish Series' || item.category === 'مسلسلات تركية' || item.subCategories?.includes('Turkish Series') || item.subCategories?.includes('مسلسلات تركية') || item.audioTracks?.includes('Turkish'));
+    } else if (activeCategory === 'korean') {
+        filteredSeries = shuffledSeries.filter(item => item.category === 'Korean Series' || item.category === 'مسلسلات كورية' || item.subCategories?.includes('Korean Series') || item.subCategories?.includes('مسلسلات كورية') || item.audioTracks?.includes('Korean'));
     } else if (activeCategory === 'ramadan') {
       filteredSeries = shuffledSeries.filter(item => item.category === 'Ramadan' || item.id === 'tango' || item.id === 'cello' || item.id === 'julia' || item.id === 'abousi-al-jameel' || item.id === 'yomyat-fawazeer');
     } else if (activeCategory === 'adult-toggle') {
@@ -300,11 +304,25 @@ export default function SeriesPage() {
                 activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent",
                 activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent",
+                activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent",
                 activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"
               )}
               onClick={() => handleChipClick(chip.label)}
             >
-              {chip.label}
+              {activeChip === chip.label && chip.id === 'korean' ? (
+                <span
+                  style={{
+                    backgroundImage: 'linear-gradient(to right, #00042b, #e81010)',
+                    WebkitBackgroundClip: 'text',
+                    backgroundClip: 'text',
+                    color: 'transparent',
+                  }}
+                >
+                  {chip.label}
+                </span>
+              ) : (
+                chip.label
+              )}
             </Button>
           ))}
         </div>

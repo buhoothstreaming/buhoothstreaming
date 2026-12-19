@@ -3593,6 +3593,9 @@ const movies = [
         ],
         description: 'spongebobMovie1Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://vidcore.net/movie/11836',
         audioTracks: [
             'English'
@@ -3614,6 +3617,9 @@ const movies = [
         ],
         description: 'spongebobMovie2Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://wwa.liiivideo.com/embed-7k46ln2wmcaf.html',
         audioTracks: [
             'English'
@@ -3635,6 +3641,9 @@ const movies = [
         ],
         description: 'spongebobMovie3Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://upbom.cam/watch-365e87b132bcd1c6.html',
         audioTracks: [
             'English'
@@ -3656,6 +3665,9 @@ const movies = [
         ],
         description: 'spongebobMovie4Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-cc3fd9plx0uu.html',
         audioTracks: [
             'English'
@@ -4389,6 +4401,31 @@ const movies = [
         audioTracks: [
             'English'
         ],
+        subtitleTracks: []
+    },
+    {
+        id: 'tendencia',
+        title: 'tendenciaTitle',
+        year: 2010,
+        posterUrl: 'https://up6.cc/2026/12/179755869908511.jpg',
+        ageRating: 14,
+        rating: 7.5,
+        genres: [
+            'Romance',
+            'Drama',
+            'Musical'
+        ],
+        description: 'tendenciaPlot',
+        category: 'HITS Originals',
+        subCategories: [
+            'HITS Originals',
+            'أفلام رومانسية',
+            'Romantic Movies',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://canva.link/uq0wuox7rqygcus',
+        audioTracks: [],
         subtitleTracks: []
     }
 ];
@@ -8297,6 +8334,10 @@ const series = [
         ],
         description: "yeniSunucuDescription",
         category: '4Entertainment',
+        subCategories: [
+            'Turkish Series',
+            'مسلسلات تركية'
+        ],
         audioTracks: [
             'Arabic'
         ],
@@ -22394,6 +22435,108 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'boyfriend-on-demand',
+        title: 'boyfriendOnDemandTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+        ageRating: 14,
+        rating: 7.9,
+        genres: [
+            'Romance',
+            'Comedy',
+            'Sci-Fi',
+            'Drama'
+        ],
+        description: 'boyfriendOnDemandPlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Korean Series',
+            'مسلسلات كورية'
+        ],
+        audioTracks: [
+            'Korean'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-799sjgdy9bfz-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-2jc73ccu5e9r-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-fteb59enwjnv-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-w8bcauvpxz09-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-px18miktpn5b-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-1g93tkqn7ovw-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-rmnoeacifphz-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-dsodxsnsyt68-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-ctxj77n2of7o-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-hmd2o8rpwnpq-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -22654,6 +22797,11 @@ const MOVIES_PAGE_CHIPS = [
         numbered: true
     },
     {
+        id: 'hits-originals',
+        staticLabel: 'HITS Originals',
+        numbered: true
+    },
+    {
         id: 'docstory',
         staticLabel: 'DocStory',
         numbered: true
@@ -22838,6 +22986,11 @@ const SERIES_PAGE_CHIPS = [
         numbered: true
     },
     {
+        id: 'korean',
+        labelKey: 'koreanSeries',
+        numbered: true
+    },
+    {
         id: 'telenovelas',
         staticLabel: 'Telenovelas',
         numbered: true
@@ -22925,6 +23078,10 @@ const SEARCH_PAGE_SECTIONS = [
     {
         id: 'kidztoonz-channel-original',
         staticLabel: 'KidzToonz Channel Original'
+    },
+    {
+        id: 'hits-originals',
+        staticLabel: 'HITS Originals'
     },
     {
         id: 'youth-cinema',
@@ -23025,7 +23182,8 @@ const COMEDY_EXCLUDED_IDS = new Set([
     'in-your-arms',
     'criminart',
     'kuu-kuu-harajuku',
-    'xo-kitty'
+    'xo-kitty',
+    'boyfriend-on-demand'
 ]);
 const DRAMA_EXCLUDED_IDS = new Set([
     'yeni-sunucu',
@@ -23048,7 +23206,8 @@ const DRAMA_EXCLUDED_IDS = new Set([
     'criminart',
     'musical-tendencies',
     'xo-kitty',
-    'valeria-and-erick'
+    'valeria-and-erick',
+    'boyfriend-on-demand'
 ]);
 function SeriesPage() {
     const { t, language } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$contexts$2f$language$2d$context$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLanguage"])();
@@ -23183,6 +23342,8 @@ function SeriesPage() {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'Action Series' || item.category === 'مسلسلات الأكشن' || item.subCategories?.includes('Action Series') || item.subCategories?.includes('مسلسلات الأكشن'));
         } else if (activeCategory === 'turkish') {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'Turkish Series' || item.category === 'مسلسلات تركية' || item.subCategories?.includes('Turkish Series') || item.subCategories?.includes('مسلسلات تركية') || item.audioTracks?.includes('Turkish'));
+        } else if (activeCategory === 'korean') {
+            filteredSeries = shuffledSeries.filter((item)=>item.category === 'Korean Series' || item.category === 'مسلسلات كورية' || item.subCategories?.includes('Korean Series') || item.subCategories?.includes('مسلسلات كورية') || item.audioTracks?.includes('Korean'));
         } else if (activeCategory === 'ramadan') {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'Ramadan' || item.id === 'tango' || item.id === 'cello' || item.id === 'julia' || item.id === 'abousi-al-jameel' || item.id === 'yomyat-fawazeer');
         } else if (activeCategory === 'adult-toggle') {
@@ -23218,7 +23379,7 @@ function SeriesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 274,
+                lineNumber: 278,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23234,28 +23395,40 @@ function SeriesPage() {
                                     color: 'white',
                                     border: 'none'
                                 } : {},
-                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
+                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
                                 onClick: ()=>handleChipClick(chip.label),
-                                children: chip.label
+                                children: activeChip === chip.label && chip.id === 'korean' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    style: {
+                                        backgroundImage: 'linear-gradient(to right, #00042b, #e81010)',
+                                        WebkitBackgroundClip: 'text',
+                                        backgroundClip: 'text',
+                                        color: 'transparent'
+                                    },
+                                    children: chip.label
+                                }, void 0, false, {
+                                    fileName: "[project]/src/app/(main)/series/page.tsx",
+                                    lineNumber: 313,
+                                    columnNumber: 17
+                                }, this) : chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                                lineNumber: 278,
+                                lineNumber: 282,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 276,
+                        lineNumber: 280,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 311,
+                        lineNumber: 329,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 275,
+                lineNumber: 279,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23266,7 +23439,7 @@ function SeriesPage() {
                         type: "series"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 316,
+                        lineNumber: 334,
                         columnNumber: 15
                     }, this)) : displayedSeries.map((item)=>{
                     const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
@@ -23282,13 +23455,13 @@ function SeriesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, item.id, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 325,
+                        lineNumber: 343,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 313,
+                lineNumber: 331,
                 columnNumber: 7
             }, this),
             !loading && displayedSeries.length === 0 && chips.find((c)=>c.label === activeChip)?.id === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23298,26 +23471,26 @@ function SeriesPage() {
                         children: t('noFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 341,
+                        lineNumber: 359,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 342,
+                        lineNumber: 360,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 340,
+                lineNumber: 358,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/page.tsx",
-        lineNumber: 273,
+        lineNumber: 277,
         columnNumber: 5
     }, this);
 }
