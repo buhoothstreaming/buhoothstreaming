@@ -66,6 +66,7 @@ export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'comedy', labelKey: 'comedySeries', numbered: true },
   { id: 'drama', labelKey: 'dramaSeries', numbered: true },
   { id: 'action', labelKey: 'actionSeries', numbered: true },
+  { id: 'crime', labelKey: 'crimeSeries', numbered: true },
   { id: 'turkish', labelKey: 'turkishSeries', numbered: true },
   { id: 'korean', labelKey: 'koreanSeries', numbered: true },
   { id: 'telenovelas', staticLabel: 'Telenovelas', numbered: true },

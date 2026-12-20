@@ -96,6 +96,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'xo-kitty',
   'valeria-and-erick',
   'boyfriend-on-demand',
+  'chasing-shadows',
 ]);
 
 export default function SeriesPage() {
@@ -243,6 +244,8 @@ export default function SeriesPage() {
         filteredSeries = shuffledSeries.filter(item => !DRAMA_EXCLUDED_IDS.has(item.id) && (item.category === 'Drama Series' || item.genres.includes('Drama')));
     } else if (activeCategory === 'action') {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Action Series' || item.category === 'مسلسلات الأكشن' || item.subCategories?.includes('Action Series') || item.subCategories?.includes('مسلسلات الأكشن'));
+    } else if (activeCategory === 'crime') {
+        filteredSeries = shuffledSeries.filter(item => item.category === 'Crime Series' || item.category === 'مسلسلات جريمة' || item.subCategories?.includes('Crime Series') || item.subCategories?.includes('مسلسلات جريمة'));
     } else if (activeCategory === 'turkish') {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Turkish Series' || item.category === 'مسلسلات تركية' || item.subCategories?.includes('Turkish Series') || item.subCategories?.includes('مسلسلات تركية') || item.audioTracks?.includes('Turkish'));
     } else if (activeCategory === 'korean') {
@@ -303,6 +306,7 @@ export default function SeriesPage() {
                 activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent",
+                activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent",
                 activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"

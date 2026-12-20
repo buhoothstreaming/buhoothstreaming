@@ -1859,6 +1859,11 @@ body {
   background-color: rgba(234, 179, 8, .7);
 }
 
+.bg-\[\#2a5242\] {
+  --tw-bg-opacity: 1;
+  background-color: rgba(42, 82, 66, var(--tw-bg-opacity, 1));
+}
+
 .bg-\[linear-gradient\(to_right\,\#001e4a\,\#000000\,\#630000\,\#e30000\)\] {
   background-image: linear-gradient(to right, #001e4a, #000, #630000, #e30000);
 }
@@ -3154,6 +3159,10 @@ body {
 
 .hover\:bg-yellow-400\/90:hover {
   background-color: rgba(250, 204, 21, .9);
+}
+
+.hover\:bg-\[\#2a5242\]\/90:hover {
+  background-color: rgba(42, 82, 66, .9);
 }
 
 .hover\:text-accent-foreground:hover {

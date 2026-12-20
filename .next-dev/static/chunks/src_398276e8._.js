@@ -2280,7 +2280,15 @@ const translations = {
         "sevdigimSensinTitle": "أنت من أحببت",
         "sevdigimSensinPlot": "عندما يجمع القدر بين روحين من عالمين مختلفين تمامًا، تزدهر بينهما رابطة غير متوقعة وسط أسرار عائلية وفوارق اجتماعية وتحديات قاسية من الماضي، ليجدا نفسيهما مضطرين للنضال من أجل حبهما في مواجهة كل العقبات.",
         "tendenciaTitle": "الميول",
-        "tendenciaPlot": "تجد مارلينا أماردوس، راقصة الصالات الطموحة والمنضبطة بشدة، حياتها المنظمة تنقلب رأسًا على عقب عندما تُقرن مع ماكسيمو لينوار، عبقري التانغو الأرجنتيني المتألق وغير المتوقع. في عالم مسابقات الرقص العالمية المثير، تبدأ شراكتهما بتصادم حاد يهدد فرصتهما في البطولة، لكن مع البروفات الليلية المكثفة يتحول التوتر إلى كيمياء رومانسية جارفة تجبرهما على مواجهة مشاعرهما على حلبة التانغو."
+        "tendenciaPlot": "تجد مارلينا أماردوس، راقصة الصالات الطموحة والمنضبطة بشدة، حياتها المنظمة تنقلب رأسًا على عقب عندما تُقرن مع ماكسيمو لينوار، عبقري التانغو الأرجنتيني المتألق وغير المتوقع. في عالم مسابقات الرقص العالمية المثير، تبدأ شراكتهما بتصادم حاد يهدد فرصتهما في البطولة، لكن مع البروفات الليلية المكثفة يتحول التوتر إلى كيمياء رومانسية جارفة تجبرهما على مواجهة مشاعرهما على حلبة التانغو.",
+        "koreanSeries": "مسلسلات كورية",
+        "korean": "الكورية",
+        "Korean": "الكورية",
+        "boyfriendOnDemandTitle": "حبيب عند الطلب",
+        "boyfriendOnDemandPlot": "سيو مي راي، منتجة ويب تون منهكة من ضغوط العمل والحياة اليومية في سيول، تقرر الابتعاد عن عناء المواعدة الواقعية. تتغير حياتها عندما تجرّب خدمة اشتراك بالواقع الافتراضي تُدعى «حبيب عند الطلب» تتيح لها خوض قصص رومانسية مثالية مصممة حسب ذوقها. وبينما تهرب إلى هذه المغامرات الرقمية الساحرة، تجد نفسها في الواقع تواجه مشاعر حقيقية وغير متوقعة تجاه زميلها ومنافسها البارد بارك كيونغ نام.",
+        "crimeSeries": "مسلسلات جريمة",
+        "chasingShadowsTitle": "النصاب",
+        "chasingShadowsPlot": "مستوحى من قصة محتال كويتي حقيقي، يتتبع المسلسل حبيب (عبدالله السيف)، المحتال المخضرم الذي يختبئ وراء هويات مزيفة متعددة ويستهدف النخبة الثرية في الكويت. يطارده المحقق المهووس جاسر (علي كاكولي) وشريكه الملازم سامي (أحمد النجار) في لعبة قط وفأر عالية المخاطر لكشف شبكته، بينما تبقى نيللي (شيرين رضا)، معلمة حبيب، شخصية محورية في عملياته."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3995,7 +4003,15 @@ const translations = {
         "sevdigimSensinTitle": "Sevdiğim Sensin",
         "sevdigimSensinPlot": "When two souls from vastly different worlds are brought together by fate, an unexpected bond blossoms amidst family secrets, social divides, and painful trials from the past. Together, they must fight for their love against every obstacle standing in their way.",
         "tendenciaTitle": "Tendência",
-        "tendenciaPlot": "Marlená Amardós, a fiercely disciplined and ambitious ballroom dancer, has her carefully structured life upended when she is paired with Maximó Lenóir, a brilliant yet unpredictable Argentine Tango virtuoso. Set against the sultry, high-stakes world of international dance competitions, their partnership begins in friction as their clashing styles threaten to derail their shot at the championship.\nAs late-night rehearsals push them to their physical and emotional limits, personal tension gives way to magnetic romantic chemistry. Through the intimate and precise choreography of the Argentine Tango, every dance floor performance becomes an emotional battlefield—forcing Marlená and Maximó to confront their vulnerabilities and decide whether their passion will elevate them to victory or tear them apart."
+        "tendenciaPlot": "Marlená Amardós, a fiercely disciplined and ambitious ballroom dancer, has her carefully structured life upended when she is paired with Maximó Lenóir, a brilliant yet unpredictable Argentine Tango virtuoso. Set against the sultry, high-stakes world of international dance competitions, their partnership begins in friction as their clashing styles threaten to derail their shot at the championship.\nAs late-night rehearsals push them to their physical and emotional limits, personal tension gives way to magnetic romantic chemistry. Through the intimate and precise choreography of the Argentine Tango, every dance floor performance becomes an emotional battlefield—forcing Marlená and Maximó to confront their vulnerabilities and decide whether their passion will elevate them to victory or tear them apart.",
+        "koreanSeries": "Korean Series",
+        "korean": "Korean",
+        "Korean": "Korean",
+        "boyfriendOnDemandTitle": "Boyfriend on Demand",
+        "boyfriendOnDemandPlot": "Burned out by the relentless grind of her career in Seoul, webtoon producer Seo Mi-rae has given up on dating—until she subscribes to Boyfriend on Demand, a virtual reality service that crafts custom-made romantic scenarios. As she escapes into swoon-worthy digital fantasies, her real world grows complicated when her aloof and sharp workplace rival, Park Kyeong-nam, begins stirring genuine feelings she never planned for.",
+        "crimeSeries": "Crime Series",
+        "chasingShadowsTitle": "Chasing Shadows",
+        "chasingShadowsPlot": "Inspired by a real-life Kuwaiti con artist, the series follows Habib (Abdullah Al-Saif), a lifelong hustler who hides behind multiple fake identities and targets Kuwait's wealthy elite. Obsessive investigator Detective Jasser (Ali Kakooli) and his partner Lieutenant Sami (Ahmad AlNajjar) pursue a high-stakes cat-and-mouse chase to unmask Habib's network, while Nelly (Shereen Reda), Habib's mentor, remains a key figure in his operations."
     }
 };
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {

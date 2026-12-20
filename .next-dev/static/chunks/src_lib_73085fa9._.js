@@ -2942,6 +2942,9 @@ const movies = [
         ],
         description: 'spongebobMovie1Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://vidcore.net/movie/11836',
         audioTracks: [
             'English'
@@ -2963,6 +2966,9 @@ const movies = [
         ],
         description: 'spongebobMovie2Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://wwa.liiivideo.com/embed-7k46ln2wmcaf.html',
         audioTracks: [
             'English'
@@ -2984,6 +2990,9 @@ const movies = [
         ],
         description: 'spongebobMovie3Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://upbom.cam/watch-365e87b132bcd1c6.html',
         audioTracks: [
             'English'
@@ -3005,6 +3014,9 @@ const movies = [
         ],
         description: 'spongebobMovie4Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-cc3fd9plx0uu.html',
         audioTracks: [
             'English'
@@ -7671,6 +7683,10 @@ const series = [
         ],
         description: "yeniSunucuDescription",
         category: '4Entertainment',
+        subCategories: [
+            'Turkish Series',
+            'مسلسلات تركية'
+        ],
         audioTracks: [
             'Arabic'
         ],
@@ -21865,6 +21881,87 @@ const series = [
                         title: 'Episode 10',
                         streamUrl: 'https://updown.cam/embed-hmd2o8rpwnpq-1280x640.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'chasing-shadows',
+        title: 'chasingShadowsTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+        ageRating: 14,
+        rating: 7.8,
+        genres: [
+            'Crime',
+            'Drama',
+            'Thriller',
+            'Mystery'
+        ],
+        description: 'chasingShadowsPlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Crime Series',
+            'مسلسلات جريمة'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://vidoba.org/embed-e8v0gned2xqr.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://vidoba.org/embed-bqxr264e9ub2.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://vidoba.org/embed-2qwcex8r8tvp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://vidoba.org/embed-5j3sq97u5hpv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://vidoba.org/embed-45u5cghacz82.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://vidoba.org/embed-v71rw4rhmy0f.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://vidoba.org/embed-25sc4myd8oj0.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
                         ageRating: 14
                     }
                 ]
