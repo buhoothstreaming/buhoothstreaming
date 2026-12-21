@@ -1647,6 +1647,11 @@ const movies = [
         ],
         description: 'healingTheBadBoyPlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Violence',
+            'Profanity',
+            'Hardness'
+        ],
         streamUrl: 'https://canva.link/v80h96hn77zy5rs',
         audioTracks: [
             'English'
@@ -3041,6 +3046,11 @@ const movies = [
         ],
         description: 'howHighPlot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://www.fasel-hd.com/embed/27673/',
         audioTracks: [
             'English'
@@ -3059,6 +3069,11 @@ const movies = [
         ],
         description: 'howHigh2Plot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://erwru.vid872.top/embed/v/6d4cc320bd957a576aab71eec5ca0fd10cd82b8612',
         audioTracks: [
             'English'
@@ -3214,6 +3229,12 @@ const movies = [
             'Thriller'
         ],
         description: 'verityPlot',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'Violence',
+            'Profanity'
+        ],
         streamUrl: 'https://www.ok.ru/videoembed/16585051015897',
         audioTracks: [
             'English'
@@ -3359,7 +3380,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-6r1jwqxn14wf.html',
         audioTracks: [
@@ -3384,7 +3408,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://hglink.to/e/f5t15rr0cn4c',
         audioTracks: [
@@ -3409,7 +3436,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-pneg0dg2e8tt.html',
         audioTracks: [
@@ -3433,7 +3463,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-vwcy424gmso0.html',
         audioTracks: [
@@ -3658,6 +3691,14 @@ const movies = [
         ],
         description: 'americanPsychoPlot',
         category: 'Horror',
+        subCategories: [
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity',
+            'Drugs'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-b3nrujha7h20.html',
         audioTracks: [
             'English'
@@ -3737,6 +3778,13 @@ const movies = [
         ],
         description: 'partDukePlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'LGBTQ+',
+            'Profanity',
+            'Violence'
+        ],
         streamUrl: 'https://canva.link/gf95alwoshg5wuo',
         audioTracks: [
             'Arabic'
@@ -3850,7 +3898,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2003',
         audioTracks: [
@@ -3875,7 +3927,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2-2016',
         audioTracks: [
@@ -3932,6 +3988,70 @@ const movies = [
             'Original Movies'
         ],
         streamUrl: 'https://canva.link/uq0wuox7rqygcus',
+        audioTracks: [],
+        subtitleTracks: []
+    },
+    {
+        id: 'last-night-in-soho',
+        title: 'lastNightInSohoTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179780603669811.jpg',
+        ageRating: 18,
+        rating: 7.0,
+        genres: [
+            'Horror',
+            'Drama',
+            'Mystery',
+            'Thriller'
+        ],
+        description: 'lastNightInSohoPlot',
+        category: 'Horror',
+        subCategories: [
+            'أفلام الرعب',
+            'Horror',
+            'Drama',
+            'أفلام درامية',
+            'Adult Content',
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity'
+        ],
+        streamUrl: 'https://vipserver.liiivideo.com/embed-6yxk25p3cpbu.html',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'booty-heroes',
+        title: 'bootyHeroesTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179780992611521.jpg',
+        ageRating: 18,
+        rating: 7.3,
+        genres: [
+            'Fantasy',
+            'Action',
+            'Romance',
+            'Comedy',
+            'Anime',
+            'Pornographic'
+        ],
+        description: 'bootyHeroesPlot',
+        category: 'Pepin Original',
+        subCategories: [
+            'Pepin Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content',
+            'Sex',
+            'Nudity'
+        ],
+        streamUrl: 'https://canva.link/lzioj896zpqervc',
         audioTracks: [],
         subtitleTracks: []
     }
@@ -5104,6 +5224,14 @@ const series = [
                         streamUrl: 'https://files.catbox.moe/ouk4wy.mp4',
                         thumbnailUrl: 'https://up6.cc/2026/12/179722065905091.jpeg',
                         description: 'voices_s1e17_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 18,
+                        title: 'voices_s1e18_title',
+                        streamUrl: 'https://files.catbox.moe/0h9ca0.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787016467561.jpeg',
+                        description: 'voices_s1e18_desc',
                         ageRating: 12
                     }
                 ]
@@ -8162,6 +8290,11 @@ const series = [
         ],
         description: "cimatorDescription",
         category: 'Verta',
+        subCategories: [
+            "Profanity",
+            "Violence",
+            "Sex"
+        ],
         seasons: [
             {
                 seasonNumber: 1,
@@ -11609,6 +11742,10 @@ const series = [
         ],
         description: 'tangoPlot',
         category: 'Drama Series',
+        subCategories: [
+            'Romantic Series',
+            'مسلسلات رومانسية'
+        ],
         audioTracks: [
             'Arabic'
         ],
@@ -12553,6 +12690,12 @@ const series = [
             'Animation'
         ],
         description: 'thePurgePlot',
+        subCategories: [
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity"
+        ],
         audioTracks: [
             'English'
         ],
@@ -16196,9 +16339,12 @@ const series = [
         "description": "squidGamePlot",
         "category": "Netflix",
         "subCategories": [
-            "Netflix",
-            "Thriller",
-            "Adult Content"
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity",
+            "Nudity",
+            "Sex"
         ],
         "audioTracks": [
             "Korean"
@@ -21721,7 +21867,9 @@ const series = [
         subCategories: [
             'مسلسلات تركية',
             'Drama Series',
-            'مسلسلات درامية'
+            'مسلسلات درامية',
+            'Romantic Series',
+            'مسلسلات رومانسية'
         ],
         audioTracks: [
             'Turkish'
@@ -22121,6 +22269,231 @@ const series = [
                         streamUrl: 'https://vidoba.org/embed-25sc4myd8oj0.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
                         ageRating: 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'haysiyet',
+        title: 'haysiyetTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+        ageRating: 12,
+        rating: 7.6,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'haysiyetPlot',
+        category: 'Turkish Series',
+        subCategories: [
+            'مسلسلات تركية',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'Turkish'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e01/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e02/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e03/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e04/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e05/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e06/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e07/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e08/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e09/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e10/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'Episode 11',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e11/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'Episode 12',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e12/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'Episode 13',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e13/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'the-remarried-empress',
+        title: 'theRemarriedEmpressTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179787078428371.png',
+        ageRating: 16,
+        rating: 8.2,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Drama'
+        ],
+        description: 'theRemarriedEmpressPlot',
+        category: 'Korean Series',
+        subCategories: [
+            'Fantasy Series',
+            'مسلسلات خيالية',
+            'Romantic Series',
+            'مسلسلات رومانسية',
+            'Korean Series',
+            'مسلسلات كورية'
+        ],
+        audioTracks: [
+            'Korean'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-lrsijvbhlpeh-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-86fb7v1c15gj-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-yikpgogi1xij-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-4r7md3jatdxr-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-q5z2tr6v09z0-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-z3dpptnj494n-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-garid7rwt1jt-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-8cr4wajger0t-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-g7nvvumv04op-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-om7chr2hiq71-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
                     }
                 ]
             }
@@ -23075,6 +23448,17 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$view$2d$counts
 ;
 ;
 const FAVORITES_KEY = 'favorite_series';
+const ADULT_SUB_GENRES = new Set([
+    'blood',
+    'violence',
+    'nudity',
+    'sex',
+    'profanity',
+    'gunshots',
+    'hardness',
+    'drugs',
+    'lgbtq+'
+]);
 function SeriesInfoPage() {
     const params = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useParams"])();
     const router = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRouter"])();
@@ -23215,12 +23599,12 @@ function SeriesInfoPage() {
                                         className: "rounded-lg w-full aspect-video object-cover"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 197,
+                                        lineNumber: 198,
                                         columnNumber: 21
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                    lineNumber: 196,
+                                    lineNumber: 197,
                                     columnNumber: 19
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23230,7 +23614,7 @@ function SeriesInfoPage() {
                                             className: "h-10 w-3/4"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 200,
+                                            lineNumber: 201,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23240,69 +23624,69 @@ function SeriesInfoPage() {
                                                     className: "h-6 w-16"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 202,
-                                                    columnNumber: 25
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-2 w-2 rounded-full"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 203,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-6 w-12"
+                                                    className: "h-2 w-2 rounded-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 204,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-2 w-2 rounded-full"
+                                                    className: "h-6 w-12"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 205,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-6 w-20"
+                                                    className: "h-2 w-2 rounded-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 206,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-2 w-2 rounded-full"
+                                                    className: "h-6 w-20"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 207,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-6 w-24"
+                                                    className: "h-2 w-2 rounded-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 208,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-2 w-2 rounded-full"
+                                                    className: "h-6 w-24"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 209,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
-                                                    className: "h-6 w-24"
+                                                    className: "h-2 w-2 rounded-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                     lineNumber: 210,
+                                                    columnNumber: 25
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
+                                                    className: "h-6 w-24"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
+                                                    lineNumber: 211,
                                                     columnNumber: 25
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 201,
+                                            lineNumber: 202,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23312,27 +23696,27 @@ function SeriesInfoPage() {
                                                     className: "h-4 w-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 213,
+                                                    lineNumber: 214,
                                                     columnNumber: 23
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
                                                     className: "h-4 w-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 214,
+                                                    lineNumber: 215,
                                                     columnNumber: 23
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
                                                     className: "h-4 w-5/6"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 215,
+                                                    lineNumber: 216,
                                                     columnNumber: 23
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 212,
+                                            lineNumber: 213,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23342,20 +23726,20 @@ function SeriesInfoPage() {
                                                     className: "h-6 w-20"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 218,
+                                                    lineNumber: 219,
                                                     columnNumber: 23
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
                                                     className: "h-6 w-24"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 219,
+                                                    lineNumber: 220,
                                                     columnNumber: 23
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 217,
+                                            lineNumber: 218,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23365,39 +23749,39 @@ function SeriesInfoPage() {
                                                     className: "h-11 w-full sm:w-40"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 222,
+                                                    lineNumber: 223,
                                                     columnNumber: 23
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
                                                     className: "h-11 w-full sm:w-44"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 223,
+                                                    lineNumber: 224,
                                                     columnNumber: 23
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
                                                     className: "h-11 w-11 rounded-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 224,
+                                                    lineNumber: 225,
                                                     columnNumber: 23
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 221,
+                                            lineNumber: 222,
                                             columnNumber: 21
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                    lineNumber: 199,
+                                    lineNumber: 200,
                                     columnNumber: 19
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                            lineNumber: 195,
+                            lineNumber: 196,
                             columnNumber: 16
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23410,20 +23794,20 @@ function SeriesInfoPage() {
                                             className: "h-8 w-32"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 231,
+                                            lineNumber: 232,
                                             columnNumber: 19
                                         }, this),
                                         s && s.seasons.length > 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
                                             className: "h-10 w-44"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 232,
+                                            lineNumber: 233,
                                             columnNumber: 49
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                    lineNumber: 230,
+                                    lineNumber: 231,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23437,7 +23821,7 @@ function SeriesInfoPage() {
                                                     className: "w-1/3 aspect-video rounded-md flex-shrink-0"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 237,
+                                                    lineNumber: 238,
                                                     columnNumber: 25
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23447,58 +23831,62 @@ function SeriesInfoPage() {
                                                             className: "h-4 w-1/4"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 239,
+                                                            lineNumber: 240,
                                                             columnNumber: 27
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Skeleton"], {
                                                             className: "h-4 w-3/4"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 240,
+                                                            lineNumber: 241,
                                                             columnNumber: 27
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 238,
+                                                    lineNumber: 239,
                                                     columnNumber: 25
                                                 }, this)
                                             ]
                                         }, i, true, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 236,
+                                            lineNumber: 237,
                                             columnNumber: 23
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                    lineNumber: 234,
+                                    lineNumber: 235,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                            lineNumber: 229,
+                            lineNumber: 230,
                             columnNumber: 15
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                    lineNumber: 194,
+                    lineNumber: 195,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                lineNumber: 193,
+                lineNumber: 194,
                 columnNumber: 11
             }, this)
         }, void 0, false, {
             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-            lineNumber: 192,
+            lineNumber: 193,
             columnNumber: 9
         }, this);
     }
     const totalSeasons = s.seasons.length;
     const totalEpisodes = s.seasons.reduce((acc, season)=>acc + season.episodes.length, 0);
+    const ageRatings = Array.from(new Set([
+        s.ageRating,
+        ...s.seasons.flatMap((season)=>season.episodes.map((ep)=>ep.ageRating).filter((rating)=>typeof rating === 'number'))
+    ])).sort((a, b)=>a - b);
     const isFuture = s.premiereDate && new Date(s.premiereDate) > new Date();
     const yearDisplay = isFuture ? t('startingIn').replace('{{date}}', formatPremiereDate(s.premiereDate)) : t(String(s.year));
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23514,17 +23902,17 @@ function SeriesInfoPage() {
                         className: "h-6 w-6"
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                        lineNumber: 264,
+                        lineNumber: 275,
                         columnNumber: 17
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                    lineNumber: 263,
+                    lineNumber: 274,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                lineNumber: 262,
+                lineNumber: 273,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23548,7 +23936,7 @@ function SeriesInfoPage() {
                                                         className: "w-12 h-12 text-primary/70 mb-3"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 275,
+                                                        lineNumber: 286,
                                                         columnNumber: 37
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -23556,13 +23944,13 @@ function SeriesInfoPage() {
                                                         children: t(s.title)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 276,
+                                                        lineNumber: 287,
                                                         columnNumber: 37
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 274,
+                                                lineNumber: 285,
                                                 columnNumber: 33
                                             }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$image$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                                                 src: posterSrc,
@@ -23580,17 +23968,17 @@ function SeriesInfoPage() {
                                                 "data-ai-hint": "series poster"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 279,
+                                                lineNumber: 290,
                                                 columnNumber: 33
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 272,
+                                            lineNumber: 283,
                                             columnNumber: 25
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 271,
+                                        lineNumber: 282,
                                         columnNumber: 21
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23601,7 +23989,7 @@ function SeriesInfoPage() {
                                                 children: t(s.title)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 298,
+                                                lineNumber: 309,
                                                 columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23611,72 +23999,35 @@ function SeriesInfoPage() {
                                                         children: yearDisplay
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 300,
+                                                        lineNumber: 311,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "•"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 301,
+                                                        lineNumber: 312,
                                                         columnNumber: 29
                                                     }, this),
-                                                    s.id === 'demo-series' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "flex items-center gap-1",
-                                                        children: [
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                                rating: 16
-                                                            }, void 0, false, {
+                                                        children: ageRatings.map((rating)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                                                rating: rating
+                                                            }, rating, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 304,
+                                                                lineNumber: 315,
                                                                 columnNumber: 37
-                                                            }, this),
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                                rating: 18
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 305,
-                                                                columnNumber: 37
-                                                            }, this)
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 303,
-                                                        columnNumber: 33
-                                                    }, this) : s.id === 'chloe-the-butterfly-girl' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "flex items-center gap-1",
-                                                        children: [
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                                rating: 12
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 309,
-                                                                columnNumber: 37
-                                                            }, this),
-                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                                rating: 16
-                                                            }, void 0, false, {
-                                                                fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 310,
-                                                                columnNumber: 37
-                                                            }, this)
-                                                        ]
-                                                    }, void 0, true, {
-                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 308,
-                                                        columnNumber: 33
-                                                    }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
-                                                        rating: s.ageRating
+                                                            }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                         lineNumber: 313,
-                                                        columnNumber: 33
+                                                        columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "•"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 315,
+                                                        lineNumber: 318,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23686,55 +24037,55 @@ function SeriesInfoPage() {
                                                                 className: "w-4 h-4 text-yellow-400 fill-yellow-400"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 317,
+                                                                lineNumber: 320,
                                                                 columnNumber: 29
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: s.rating
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 318,
+                                                                lineNumber: 321,
                                                                 columnNumber: 29
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 316,
+                                                        lineNumber: 319,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                         children: "•"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 320,
-                                                        columnNumber: 29
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        children: `${totalSeasons} ${t('seasons')}`
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 321,
-                                                        columnNumber: 29
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        children: "•"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 322,
-                                                        columnNumber: 29
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        children: `${totalEpisodes} ${t('episodes')}`
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                         lineNumber: 323,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        children: "•"
+                                                        children: `${totalSeasons} ${t('seasons')}`
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
                                                         lineNumber: 324,
+                                                        columnNumber: 29
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        children: "•"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
+                                                        lineNumber: 325,
+                                                        columnNumber: 29
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        children: `${totalEpisodes} ${t('episodes')}`
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
+                                                        lineNumber: 326,
+                                                        columnNumber: 29
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                        children: "•"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
+                                                        lineNumber: 327,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23744,7 +24095,7 @@ function SeriesInfoPage() {
                                                                 className: "w-4 h-4 text-primary"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 326,
+                                                                lineNumber: 329,
                                                                 columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -23755,7 +24106,7 @@ function SeriesInfoPage() {
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 327,
+                                                                lineNumber: 330,
                                                                 columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -23763,19 +24114,19 @@ function SeriesInfoPage() {
                                                                 children: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$view$2d$counts$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["formatViewCount"])(seriesViewsCount, language)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 328,
+                                                                lineNumber: 331,
                                                                 columnNumber: 33
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 325,
+                                                        lineNumber: 328,
                                                         columnNumber: 29
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 299,
+                                                lineNumber: 310,
                                                 columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -23783,7 +24134,7 @@ function SeriesInfoPage() {
                                                 children: t(s.description || 'seriesDescription')
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 331,
+                                                lineNumber: 334,
                                                 columnNumber: 25
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23793,30 +24144,34 @@ function SeriesInfoPage() {
                                                         children: t(genre.toLowerCase())
                                                     }, genre, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 335,
+                                                        lineNumber: 338,
                                                         columnNumber: 52
                                                     }, this))
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 334,
+                                                lineNumber: 337,
                                                 columnNumber: 25
                                             }, this),
-                                            s.ageRating >= 18 && s.subCategories && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "flex flex-wrap items-center gap-2 pt-2",
-                                                children: s.subCategories.map((subCategory)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Badge"], {
-                                                        variant: "outline",
-                                                        className: "border-destructive/50 text-destructive",
-                                                        children: t(subCategory.toLowerCase().replace('-', ''))
-                                                    }, subCategory, false, {
-                                                        fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 341,
-                                                        columnNumber: 33
-                                                    }, this))
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 339,
-                                                columnNumber: 29
-                                            }, this),
+                                            s.ageRating >= 18 && s.subCategories && (()=>{
+                                                const adultSubCategories = s.subCategories.filter((subCategory)=>ADULT_SUB_GENRES.has(subCategory.toLowerCase().replace('-', '')));
+                                                if (adultSubCategories.length === 0) return null;
+                                                return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                    className: "flex flex-wrap items-center gap-2 pt-2",
+                                                    children: adultSubCategories.map((subCategory)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Badge"], {
+                                                            variant: "outline",
+                                                            className: "border-destructive/50 text-destructive",
+                                                            children: t(subCategory.toLowerCase().replace('-', ''))
+                                                        }, subCategory, false, {
+                                                            fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
+                                                            lineNumber: 349,
+                                                            columnNumber: 41
+                                                        }, this))
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
+                                                    lineNumber: 347,
+                                                    columnNumber: 33
+                                                }, this);
+                                            })(),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                 className: "flex flex-col sm:flex-row gap-4 pt-4",
                                                 children: [
@@ -23832,7 +24187,7 @@ function SeriesInfoPage() {
                                                                             className: "rtl:ml-2 ltr:mr-2"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                            lineNumber: 353,
+                                                                            lineNumber: 362,
                                                                             columnNumber: 37
                                                                         }, this),
                                                                         " ",
@@ -23840,12 +24195,12 @@ function SeriesInfoPage() {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                    lineNumber: 352,
+                                                                    lineNumber: 361,
                                                                     columnNumber: 33
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 351,
+                                                                lineNumber: 360,
                                                                 columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$alert$2d$dialog$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AlertDialogContent"], {
@@ -23856,20 +24211,20 @@ function SeriesInfoPage() {
                                                                                 children: t('adultContentTitle')
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                                lineNumber: 358,
+                                                                                lineNumber: 367,
                                                                                 columnNumber: 37
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$alert$2d$dialog$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AlertDialogDescription"], {
                                                                                 children: t('adultContentMessage')
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                                lineNumber: 359,
+                                                                                lineNumber: 368,
                                                                                 columnNumber: 37
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 357,
+                                                                        lineNumber: 366,
                                                                         columnNumber: 33
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$alert$2d$dialog$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AlertDialogFooter"], {
@@ -23879,7 +24234,7 @@ function SeriesInfoPage() {
                                                                                 children: t('cancel')
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                                lineNumber: 364,
+                                                                                lineNumber: 373,
                                                                                 columnNumber: 37
                                                                             }, this),
                                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$alert$2d$dialog$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["AlertDialogAction"], {
@@ -23888,25 +24243,25 @@ function SeriesInfoPage() {
                                                                                 children: t('yes')
                                                                             }, void 0, false, {
                                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                                lineNumber: 365,
+                                                                                lineNumber: 374,
                                                                                 columnNumber: 37
                                                                             }, this)
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 363,
+                                                                        lineNumber: 372,
                                                                         columnNumber: 33
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 356,
+                                                                lineNumber: 365,
                                                                 columnNumber: 33
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 350,
+                                                        lineNumber: 359,
                                                         columnNumber: 29
                                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
                                                         className: "bg-watch-red hover:bg-watch-red/90 text-white w-full sm:w-auto",
@@ -23919,7 +24274,7 @@ function SeriesInfoPage() {
                                                                     className: "rtl:ml-2 ltr:mr-2"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                    lineNumber: 376,
+                                                                    lineNumber: 385,
                                                                     columnNumber: 55
                                                                 }, this),
                                                                 " ",
@@ -23927,12 +24282,12 @@ function SeriesInfoPage() {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 376,
+                                                            lineNumber: 385,
                                                             columnNumber: 33
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 375,
+                                                        lineNumber: 384,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
@@ -23947,7 +24302,7 @@ function SeriesInfoPage() {
                                                                     className: "rtl:ml-2 ltr:mr-2"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                    lineNumber: 387,
+                                                                    lineNumber: 396,
                                                                     columnNumber: 33
                                                                 }, this),
                                                                 " ",
@@ -23955,12 +24310,12 @@ function SeriesInfoPage() {
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 386,
+                                                            lineNumber: 395,
                                                             columnNumber: 31
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 380,
+                                                        lineNumber: 389,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
@@ -23971,18 +24326,18 @@ function SeriesInfoPage() {
                                                             className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("h-6 w-6", isFavorite && "fill-red-500 text-red-500")
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 392,
+                                                            lineNumber: 401,
                                                             columnNumber: 31
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 391,
+                                                        lineNumber: 400,
                                                         columnNumber: 29
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 348,
+                                                lineNumber: 357,
                                                 columnNumber: 25
                                             }, this),
                                             !isPremiered && timeLeft && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23995,20 +24350,20 @@ function SeriesInfoPage() {
                                                                 className: "w-5 h-5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 399,
+                                                                lineNumber: 408,
                                                                 columnNumber: 37
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                                 children: t('premiereIn')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 400,
+                                                                lineNumber: 409,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 398,
+                                                        lineNumber: 407,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24021,7 +24376,7 @@ function SeriesInfoPage() {
                                                                         children: timeLeft.days
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 404,
+                                                                        lineNumber: 413,
                                                                         columnNumber: 41
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24029,13 +24384,13 @@ function SeriesInfoPage() {
                                                                         children: t('days')
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 405,
+                                                                        lineNumber: 414,
                                                                         columnNumber: 41
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 403,
+                                                                lineNumber: 412,
                                                                 columnNumber: 37
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24045,7 +24400,7 @@ function SeriesInfoPage() {
                                                                         children: timeLeft.hours
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 408,
+                                                                        lineNumber: 417,
                                                                         columnNumber: 41
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24053,13 +24408,13 @@ function SeriesInfoPage() {
                                                                         children: t('hours')
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 409,
+                                                                        lineNumber: 418,
                                                                         columnNumber: 41
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 407,
+                                                                lineNumber: 416,
                                                                 columnNumber: 37
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24069,7 +24424,7 @@ function SeriesInfoPage() {
                                                                         children: timeLeft.minutes
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 412,
+                                                                        lineNumber: 421,
                                                                         columnNumber: 41
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24077,13 +24432,13 @@ function SeriesInfoPage() {
                                                                         children: t('minutes')
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 413,
+                                                                        lineNumber: 422,
                                                                         columnNumber: 41
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 411,
+                                                                lineNumber: 420,
                                                                 columnNumber: 37
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24093,7 +24448,7 @@ function SeriesInfoPage() {
                                                                         children: timeLeft.seconds
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 416,
+                                                                        lineNumber: 425,
                                                                         columnNumber: 41
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24101,19 +24456,19 @@ function SeriesInfoPage() {
                                                                         children: t('seconds')
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 417,
+                                                                        lineNumber: 426,
                                                                         columnNumber: 41
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 415,
+                                                                lineNumber: 424,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 402,
+                                                        lineNumber: 411,
                                                         columnNumber: 33
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24125,25 +24480,25 @@ function SeriesInfoPage() {
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 420,
+                                                        lineNumber: 429,
                                                         columnNumber: 33
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 397,
+                                                lineNumber: 406,
                                                 columnNumber: 29
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 297,
+                                        lineNumber: 308,
                                         columnNumber: 21
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                lineNumber: 270,
+                                lineNumber: 281,
                                 columnNumber: 17
                             }, this),
                             continueWatchingEpisodeData && continueWatching && isPremiered && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24154,7 +24509,7 @@ function SeriesInfoPage() {
                                         children: t('continueWatching')
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 428,
+                                        lineNumber: 437,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -24174,7 +24529,7 @@ function SeriesInfoPage() {
                                                             episodeNumber: continueWatching.episode
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 432,
+                                                            lineNumber: 441,
                                                             columnNumber: 37
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -24182,13 +24537,13 @@ function SeriesInfoPage() {
                                                             className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("absolute top-1 z-10", direction === 'rtl' ? 'left-1' : 'right-1')
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 439,
+                                                            lineNumber: 448,
                                                             columnNumber: 37
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 431,
+                                                    lineNumber: 440,
                                                     columnNumber: 33
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24199,7 +24554,7 @@ function SeriesInfoPage() {
                                                             children: `${t('season')} ${continueWatching.season} - ${t('episode')} ${continueWatching.episode}`
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 442,
+                                                            lineNumber: 451,
                                                             columnNumber: 37
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24207,7 +24562,7 @@ function SeriesInfoPage() {
                                                             children: continueWatchingEpisodeData.title ? t(continueWatchingEpisodeData.title) : continueWatchingEpisodeData.description ? t(continueWatchingEpisodeData.description) : `${t('episode')} ${continueWatching.episode}`
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 443,
+                                                            lineNumber: 452,
                                                             columnNumber: 37
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24217,7 +24572,7 @@ function SeriesInfoPage() {
                                                                     className: "w-3.5 h-3.5 shrink-0 text-primary/80"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                    lineNumber: 445,
+                                                                    lineNumber: 454,
                                                                     columnNumber: 41
                                                                 }, this),
                                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -24228,36 +24583,36 @@ function SeriesInfoPage() {
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                    lineNumber: 446,
+                                                                    lineNumber: 455,
                                                                     columnNumber: 41
                                                                 }, this)
                                                             ]
                                                         }, void 0, true, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 444,
+                                                            lineNumber: 453,
                                                             columnNumber: 37
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                    lineNumber: 441,
+                                                    lineNumber: 450,
                                                     columnNumber: 33
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 430,
+                                            lineNumber: 439,
                                             columnNumber: 29
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 429,
+                                        lineNumber: 438,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                lineNumber: 427,
+                                lineNumber: 436,
                                 columnNumber: 21
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24271,7 +24626,7 @@ function SeriesInfoPage() {
                                                 children: t('episodes')
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 456,
+                                                lineNumber: 465,
                                                 columnNumber: 21
                                             }, this),
                                             s.seasons.length > 1 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$select$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Select"], {
@@ -24284,12 +24639,12 @@ function SeriesInfoPage() {
                                                             placeholder: t('season')
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                            lineNumber: 460,
+                                                            lineNumber: 469,
                                                             columnNumber: 33
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 459,
+                                                        lineNumber: 468,
                                                         columnNumber: 29
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$select$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["SelectContent"], {
@@ -24302,24 +24657,24 @@ function SeriesInfoPage() {
                                                                 ]
                                                             }, season.seasonNumber, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 464,
+                                                                lineNumber: 473,
                                                                 columnNumber: 37
                                                             }, this))
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 462,
+                                                        lineNumber: 471,
                                                         columnNumber: 29
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 458,
+                                                lineNumber: 467,
                                                 columnNumber: 26
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 455,
+                                        lineNumber: 464,
                                         columnNumber: 18
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24339,7 +24694,7 @@ function SeriesInfoPage() {
                                                                 episodeNumber: episode.episodeNumber
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 482,
+                                                                lineNumber: 491,
                                                                 columnNumber: 33
                                                             }, this),
                                                             episode.ageRating && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$age$2d$rating$2d$badge$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
@@ -24347,13 +24702,13 @@ function SeriesInfoPage() {
                                                                 className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("absolute top-1 z-10", direction === 'rtl' ? 'left-1' : 'right-1')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 489,
+                                                                lineNumber: 498,
                                                                 columnNumber: 55
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 481,
+                                                        lineNumber: 490,
                                                         columnNumber: 30
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24368,7 +24723,7 @@ function SeriesInfoPage() {
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 492,
+                                                                lineNumber: 501,
                                                                 columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24376,7 +24731,7 @@ function SeriesInfoPage() {
                                                                 children: episode.title ? t(episode.title) : episode.description ? t(episode.description) : `${t('episode')} ${episode.episodeNumber}`
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 493,
+                                                                lineNumber: 502,
                                                                 columnNumber: 33
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24386,7 +24741,7 @@ function SeriesInfoPage() {
                                                                         className: "w-3.5 h-3.5 shrink-0 text-primary/80"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 495,
+                                                                        lineNumber: 504,
                                                                         columnNumber: 37
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -24397,30 +24752,30 @@ function SeriesInfoPage() {
                                                                         ]
                                                                     }, void 0, true, {
                                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                        lineNumber: 496,
+                                                                        lineNumber: 505,
                                                                         columnNumber: 37
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                                lineNumber: 494,
+                                                                lineNumber: 503,
                                                                 columnNumber: 33
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 491,
+                                                        lineNumber: 500,
                                                         columnNumber: 29
                                                     }, this)
                                                 ]
                                             }, `${episode.episodeNumber}-${idx}`, true, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 474,
+                                                lineNumber: 483,
                                                 columnNumber: 25
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 472,
+                                        lineNumber: 481,
                                         columnNumber: 17
                                     }, this),
                                     hasMoreEpisodes && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24439,51 +24794,51 @@ function SeriesInfoPage() {
                                                         className: "ml-2 h-4 w-4 transition-transform group-hover:translate-x-1"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                        lineNumber: 506,
+                                                        lineNumber: 515,
                                                         columnNumber: 42
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                                lineNumber: 505,
+                                                lineNumber: 514,
                                                 columnNumber: 23
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                            lineNumber: 504,
+                                            lineNumber: 513,
                                             columnNumber: 21
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                        lineNumber: 503,
+                                        lineNumber: 512,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                                lineNumber: 454,
+                                lineNumber: 463,
                                 columnNumber: 15
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                        lineNumber: 269,
+                        lineNumber: 280,
                         columnNumber: 13
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                    lineNumber: 268,
+                    lineNumber: 279,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-                lineNumber: 267,
+                lineNumber: 278,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/[id]/page.tsx",
-        lineNumber: 261,
+        lineNumber: 272,
         columnNumber: 5
     }, this);
 }

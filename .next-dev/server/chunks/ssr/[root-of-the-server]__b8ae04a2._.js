@@ -1489,6 +1489,11 @@ const movies = [
         ],
         description: 'healingTheBadBoyPlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Violence',
+            'Profanity',
+            'Hardness'
+        ],
         streamUrl: 'https://canva.link/v80h96hn77zy5rs',
         audioTracks: [
             'English'
@@ -2883,6 +2888,11 @@ const movies = [
         ],
         description: 'howHighPlot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://www.fasel-hd.com/embed/27673/',
         audioTracks: [
             'English'
@@ -2901,6 +2911,11 @@ const movies = [
         ],
         description: 'howHigh2Plot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://erwru.vid872.top/embed/v/6d4cc320bd957a576aab71eec5ca0fd10cd82b8612',
         audioTracks: [
             'English'
@@ -2942,6 +2957,9 @@ const movies = [
         ],
         description: 'spongebobMovie1Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://vidcore.net/movie/11836',
         audioTracks: [
             'English'
@@ -2963,6 +2981,9 @@ const movies = [
         ],
         description: 'spongebobMovie2Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://wwa.liiivideo.com/embed-7k46ln2wmcaf.html',
         audioTracks: [
             'English'
@@ -2984,6 +3005,9 @@ const movies = [
         ],
         description: 'spongebobMovie3Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://upbom.cam/watch-365e87b132bcd1c6.html',
         audioTracks: [
             'English'
@@ -3005,6 +3029,9 @@ const movies = [
         ],
         description: 'spongebobMovie4Plot',
         category: 'أفلام عائلية',
+        subCategories: [
+            'Paramount'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-cc3fd9plx0uu.html',
         audioTracks: [
             'English'
@@ -3044,6 +3071,12 @@ const movies = [
             'Thriller'
         ],
         description: 'verityPlot',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'Violence',
+            'Profanity'
+        ],
         streamUrl: 'https://www.ok.ru/videoembed/16585051015897',
         audioTracks: [
             'English'
@@ -3189,7 +3222,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-6r1jwqxn14wf.html',
         audioTracks: [
@@ -3214,7 +3250,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://hglink.to/e/f5t15rr0cn4c',
         audioTracks: [
@@ -3239,7 +3278,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-pneg0dg2e8tt.html',
         audioTracks: [
@@ -3263,7 +3305,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-vwcy424gmso0.html',
         audioTracks: [
@@ -3488,6 +3533,14 @@ const movies = [
         ],
         description: 'americanPsychoPlot',
         category: 'Horror',
+        subCategories: [
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity',
+            'Drugs'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-b3nrujha7h20.html',
         audioTracks: [
             'English'
@@ -3567,6 +3620,13 @@ const movies = [
         ],
         description: 'partDukePlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'LGBTQ+',
+            'Profanity',
+            'Violence'
+        ],
         streamUrl: 'https://canva.link/gf95alwoshg5wuo',
         audioTracks: [
             'Arabic'
@@ -3680,7 +3740,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2003',
         audioTracks: [
@@ -3705,7 +3769,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2-2016',
         audioTracks: [
@@ -3762,6 +3830,70 @@ const movies = [
             'Original Movies'
         ],
         streamUrl: 'https://canva.link/uq0wuox7rqygcus',
+        audioTracks: [],
+        subtitleTracks: []
+    },
+    {
+        id: 'last-night-in-soho',
+        title: 'lastNightInSohoTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179780603669811.jpg',
+        ageRating: 18,
+        rating: 7.0,
+        genres: [
+            'Horror',
+            'Drama',
+            'Mystery',
+            'Thriller'
+        ],
+        description: 'lastNightInSohoPlot',
+        category: 'Horror',
+        subCategories: [
+            'أفلام الرعب',
+            'Horror',
+            'Drama',
+            'أفلام درامية',
+            'Adult Content',
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity'
+        ],
+        streamUrl: 'https://vipserver.liiivideo.com/embed-6yxk25p3cpbu.html',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'booty-heroes',
+        title: 'bootyHeroesTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179780992611521.jpg',
+        ageRating: 18,
+        rating: 7.3,
+        genres: [
+            'Fantasy',
+            'Action',
+            'Romance',
+            'Comedy',
+            'Anime',
+            'Pornographic'
+        ],
+        description: 'bootyHeroesPlot',
+        category: 'Pepin Original',
+        subCategories: [
+            'Pepin Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content',
+            'Sex',
+            'Nudity'
+        ],
+        streamUrl: 'https://canva.link/lzioj896zpqervc',
         audioTracks: [],
         subtitleTracks: []
     }
@@ -7671,6 +7803,10 @@ const series = [
         ],
         description: "yeniSunucuDescription",
         category: '4Entertainment',
+        subCategories: [
+            'Turkish Series',
+            'مسلسلات تركية'
+        ],
         audioTracks: [
             'Arabic'
         ],
@@ -7988,6 +8124,11 @@ const series = [
         ],
         description: "cimatorDescription",
         category: 'Verta',
+        subCategories: [
+            "Profanity",
+            "Violence",
+            "Sex"
+        ],
         seasons: [
             {
                 seasonNumber: 1,
@@ -12379,6 +12520,12 @@ const series = [
             'Animation'
         ],
         description: 'thePurgePlot',
+        subCategories: [
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity"
+        ],
         audioTracks: [
             'English'
         ],
@@ -16022,9 +16169,12 @@ const series = [
         "description": "squidGamePlot",
         "category": "Netflix",
         "subCategories": [
-            "Netflix",
-            "Thriller",
-            "Adult Content"
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity",
+            "Nudity",
+            "Sex"
         ],
         "audioTracks": [
             "Korean"
@@ -21764,6 +21914,310 @@ const series = [
                         streamUrl: 'https://arabhd.onl/embed-56zpj70bq798.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
                         ageRating: 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'boyfriend-on-demand',
+        title: 'boyfriendOnDemandTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+        ageRating: 14,
+        rating: 7.9,
+        genres: [
+            'Romance',
+            'Comedy',
+            'Sci-Fi',
+            'Drama'
+        ],
+        description: 'boyfriendOnDemandPlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Korean Series',
+            'مسلسلات كورية'
+        ],
+        audioTracks: [
+            'Korean'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-799sjgdy9bfz-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-2jc73ccu5e9r-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-fteb59enwjnv-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-w8bcauvpxz09-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-px18miktpn5b-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-1g93tkqn7ovw-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-rmnoeacifphz-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-dsodxsnsyt68-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-ctxj77n2of7o-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-hmd2o8rpwnpq-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179763648330681.jpg',
+                        ageRating: 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'chasing-shadows',
+        title: 'chasingShadowsTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+        ageRating: 14,
+        rating: 7.8,
+        genres: [
+            'Crime',
+            'Drama',
+            'Thriller',
+            'Mystery'
+        ],
+        description: 'chasingShadowsPlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Crime Series',
+            'مسلسلات جريمة'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://vidoba.org/embed-e8v0gned2xqr.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://vidoba.org/embed-bqxr264e9ub2.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://vidoba.org/embed-2qwcex8r8tvp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://vidoba.org/embed-5j3sq97u5hpv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://vidoba.org/embed-45u5cghacz82.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://vidoba.org/embed-v71rw4rhmy0f.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://vidoba.org/embed-25sc4myd8oj0.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'haysiyet',
+        title: 'haysiyetTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+        ageRating: 12,
+        rating: 7.6,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'haysiyetPlot',
+        category: 'Turkish Series',
+        subCategories: [
+            'مسلسلات تركية',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'Turkish'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e01/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e02/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e03/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e04/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e05/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e06/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e07/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e08/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e09/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e10/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'Episode 11',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e11/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'Episode 12',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e12/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'Episode 13',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e13/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
                     }
                 ]
             }

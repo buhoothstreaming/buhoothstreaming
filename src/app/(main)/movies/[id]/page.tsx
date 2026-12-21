@@ -27,6 +27,7 @@ import {
 } from "@/components/ui/alert-dialog";
 
 const FAVORITES_KEY = 'favorite_movies';
+const ADULT_SUB_GENRES = new Set(['blood', 'violence', 'nudity', 'sex', 'profanity', 'gunshots', 'hardness', 'drugs', 'lgbtq+']);
 
 export default function MovieInfoPage() {
   const params = useParams<{ id: string }>();
@@ -261,15 +262,21 @@ export default function MovieInfoPage() {
                 {movie.genres.map(genre => <Badge key={genre} variant="secondary">{t(genre.toLowerCase())}</Badge>)}
               </div>
 
-              {movie.ageRating >= 18 && movie.subCategories && (
-                <div className="flex flex-wrap items-center gap-2 pt-2">
-                  {movie.subCategories.map(subCategory => (
-                    <Badge key={subCategory} variant="outline" className="border-destructive/50 text-destructive">
-                      {t(subCategory.toLowerCase().replace('-', ''))}
-                    </Badge>
-                  ))}
-                </div>
-              )}
+              {movie.ageRating >= 18 && movie.subCategories && (() => {
+                const adultSubCategories = movie.subCategories.filter(subCategory =>
+                  ADULT_SUB_GENRES.has(subCategory.toLowerCase().replace('-', ''))
+                );
+                if (adultSubCategories.length === 0) return null;
+                return (
+                  <div className="flex flex-wrap items-center gap-2 pt-2">
+                    {adultSubCategories.map(subCategory => (
+                      <Badge key={subCategory} variant="outline" className="border-destructive/50 text-destructive">
+                        {t(subCategory.toLowerCase().replace('-', ''))}
+                      </Badge>
+                    ))}
+                  </div>
+                );
+              })()}
 
               <div className="flex flex-col sm:flex-row items-center gap-4 pt-4">
                 {movie.ageRating >= 18 ? (

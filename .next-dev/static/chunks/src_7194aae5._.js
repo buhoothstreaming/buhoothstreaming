@@ -2286,6 +2286,11 @@ const movies = [
         ],
         description: 'healingTheBadBoyPlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Violence',
+            'Profanity',
+            'Hardness'
+        ],
         streamUrl: 'https://canva.link/v80h96hn77zy5rs',
         audioTracks: [
             'English'
@@ -3680,6 +3685,11 @@ const movies = [
         ],
         description: 'howHighPlot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://www.fasel-hd.com/embed/27673/',
         audioTracks: [
             'English'
@@ -3698,6 +3708,11 @@ const movies = [
         ],
         description: 'howHigh2Plot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://erwru.vid872.top/embed/v/6d4cc320bd957a576aab71eec5ca0fd10cd82b8612',
         audioTracks: [
             'English'
@@ -3853,6 +3868,12 @@ const movies = [
             'Thriller'
         ],
         description: 'verityPlot',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'Violence',
+            'Profanity'
+        ],
         streamUrl: 'https://www.ok.ru/videoembed/16585051015897',
         audioTracks: [
             'English'
@@ -3998,7 +4019,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-6r1jwqxn14wf.html',
         audioTracks: [
@@ -4023,7 +4047,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://hglink.to/e/f5t15rr0cn4c',
         audioTracks: [
@@ -4048,7 +4075,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-pneg0dg2e8tt.html',
         audioTracks: [
@@ -4072,7 +4102,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-vwcy424gmso0.html',
         audioTracks: [
@@ -4297,6 +4330,14 @@ const movies = [
         ],
         description: 'americanPsychoPlot',
         category: 'Horror',
+        subCategories: [
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity',
+            'Drugs'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-b3nrujha7h20.html',
         audioTracks: [
             'English'
@@ -4376,6 +4417,13 @@ const movies = [
         ],
         description: 'partDukePlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'LGBTQ+',
+            'Profanity',
+            'Violence'
+        ],
         streamUrl: 'https://canva.link/gf95alwoshg5wuo',
         audioTracks: [
             'Arabic'
@@ -4489,7 +4537,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2003',
         audioTracks: [
@@ -4514,7 +4566,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2-2016',
         audioTracks: [
@@ -4571,6 +4627,70 @@ const movies = [
             'Original Movies'
         ],
         streamUrl: 'https://canva.link/uq0wuox7rqygcus',
+        audioTracks: [],
+        subtitleTracks: []
+    },
+    {
+        id: 'last-night-in-soho',
+        title: 'lastNightInSohoTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179780603669811.jpg',
+        ageRating: 18,
+        rating: 7.0,
+        genres: [
+            'Horror',
+            'Drama',
+            'Mystery',
+            'Thriller'
+        ],
+        description: 'lastNightInSohoPlot',
+        category: 'Horror',
+        subCategories: [
+            'أفلام الرعب',
+            'Horror',
+            'Drama',
+            'أفلام درامية',
+            'Adult Content',
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity'
+        ],
+        streamUrl: 'https://vipserver.liiivideo.com/embed-6yxk25p3cpbu.html',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'booty-heroes',
+        title: 'bootyHeroesTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179780992611521.jpg',
+        ageRating: 18,
+        rating: 7.3,
+        genres: [
+            'Fantasy',
+            'Action',
+            'Romance',
+            'Comedy',
+            'Anime',
+            'Pornographic'
+        ],
+        description: 'bootyHeroesPlot',
+        category: 'Pepin Original',
+        subCategories: [
+            'Pepin Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content',
+            'Sex',
+            'Nudity'
+        ],
+        streamUrl: 'https://canva.link/lzioj896zpqervc',
         audioTracks: [],
         subtitleTracks: []
     }
@@ -5743,6 +5863,14 @@ const series = [
                         streamUrl: 'https://files.catbox.moe/ouk4wy.mp4',
                         thumbnailUrl: 'https://up6.cc/2026/12/179722065905091.jpeg',
                         description: 'voices_s1e17_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 18,
+                        title: 'voices_s1e18_title',
+                        streamUrl: 'https://files.catbox.moe/0h9ca0.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787016467561.jpeg',
+                        description: 'voices_s1e18_desc',
                         ageRating: 12
                     }
                 ]
@@ -8801,6 +8929,11 @@ const series = [
         ],
         description: "cimatorDescription",
         category: 'Verta',
+        subCategories: [
+            "Profanity",
+            "Violence",
+            "Sex"
+        ],
         seasons: [
             {
                 seasonNumber: 1,
@@ -12248,6 +12381,10 @@ const series = [
         ],
         description: 'tangoPlot',
         category: 'Drama Series',
+        subCategories: [
+            'Romantic Series',
+            'مسلسلات رومانسية'
+        ],
         audioTracks: [
             'Arabic'
         ],
@@ -13192,6 +13329,12 @@ const series = [
             'Animation'
         ],
         description: 'thePurgePlot',
+        subCategories: [
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity"
+        ],
         audioTracks: [
             'English'
         ],
@@ -16835,9 +16978,12 @@ const series = [
         "description": "squidGamePlot",
         "category": "Netflix",
         "subCategories": [
-            "Netflix",
-            "Thriller",
-            "Adult Content"
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity",
+            "Nudity",
+            "Sex"
         ],
         "audioTracks": [
             "Korean"
@@ -22360,7 +22506,9 @@ const series = [
         subCategories: [
             'مسلسلات تركية',
             'Drama Series',
-            'مسلسلات درامية'
+            'مسلسلات درامية',
+            'Romantic Series',
+            'مسلسلات رومانسية'
         ],
         audioTracks: [
             'Turkish'
@@ -22764,6 +22912,231 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'haysiyet',
+        title: 'haysiyetTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+        ageRating: 12,
+        rating: 7.6,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'haysiyetPlot',
+        category: 'Turkish Series',
+        subCategories: [
+            'مسلسلات تركية',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'Turkish'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e01/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e02/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e03/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e04/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e05/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e06/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e07/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e08/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e09/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e10/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'Episode 11',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e11/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'Episode 12',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e12/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'Episode 13',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e13/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'the-remarried-empress',
+        title: 'theRemarriedEmpressTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179787078428371.png',
+        ageRating: 16,
+        rating: 8.2,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Drama'
+        ],
+        description: 'theRemarriedEmpressPlot',
+        category: 'Korean Series',
+        subCategories: [
+            'Fantasy Series',
+            'مسلسلات خيالية',
+            'Romantic Series',
+            'مسلسلات رومانسية',
+            'Korean Series',
+            'مسلسلات كورية'
+        ],
+        audioTracks: [
+            'Korean'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-lrsijvbhlpeh-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-86fb7v1c15gj-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-yikpgogi1xij-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-4r7md3jatdxr-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-q5z2tr6v09z0-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-z3dpptnj494n-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-garid7rwt1jt-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-8cr4wajger0t-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-g7nvvumv04op-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-om7chr2hiq71-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -23076,6 +23449,12 @@ const MOVIES_PAGE_CHIPS = [
         numbered: true
     },
     {
+        id: 'pepin',
+        staticLabel: 'Pepin Original',
+        numbered: true,
+        adultOnly: true
+    },
+    {
         id: 'family',
         labelKey: 'familyMovies',
         numbered: true
@@ -23146,12 +23525,6 @@ const MOVIES_PAGE_CHIPS = [
         numbered: true
     },
     {
-        id: 'pepin',
-        staticLabel: 'Pepin Original',
-        numbered: true,
-        adultOnly: true
-    },
-    {
         id: 'adult-toggle',
         labelKey: 'adultContent',
         numbered: false,
@@ -23167,6 +23540,11 @@ const SERIES_PAGE_CHIPS = [
     {
         id: 'all',
         labelKey: 'all',
+        numbered: true
+    },
+    {
+        id: 'd-television',
+        staticLabel: 'D Television',
         numbered: true
     },
     {
@@ -23227,6 +23605,11 @@ const SERIES_PAGE_CHIPS = [
     {
         id: 'drama',
         labelKey: 'dramaSeries',
+        numbered: true
+    },
+    {
+        id: 'romantic',
+        labelKey: 'romanticSeries',
         numbered: true
     },
     {
@@ -23329,6 +23712,10 @@ const SEARCH_PAGE_SECTIONS = [
     {
         id: 'original-series-and-shows',
         labelKey: 'originalSeriesAndShows'
+    },
+    {
+        id: 'd-television',
+        staticLabel: 'D Television'
     },
     {
         id: 'r-plus',
@@ -23471,7 +23858,8 @@ const DRAMA_EXCLUDED_IDS = new Set([
     'xo-kitty',
     'valeria-and-erick',
     'boyfriend-on-demand',
-    'chasing-shadows'
+    'chasing-shadows',
+    'the-remarried-empress'
 ]);
 function SeriesPage() {
     var _chips_find;
@@ -23584,7 +23972,18 @@ function SeriesPage() {
             }["SeriesPage.useMemo[displayedSeries]"])) === null || _chips_find === void 0 ? void 0 : _chips_find.id;
             if (!activeCategory) return [];
             let filteredSeries = shuffledSeries;
-            if (activeCategory === '4entertainment') {
+            if (activeCategory === 'd-television') {
+                filteredSeries = shuffledSeries.filter({
+                    "SeriesPage.useMemo[displayedSeries]": (item)=>[
+                            'yomyat-cn-johnny-al-jameel',
+                            'yomyat-daaboul-wa-alishko',
+                            'yomyat-d-television-x-al-jameel',
+                            'yomyat-hamody-saif',
+                            'garteam',
+                            'ace-food-anime-kitchen'
+                        ].includes(item.id)
+                }["SeriesPage.useMemo[displayedSeries]"]);
+            } else if (activeCategory === '4entertainment') {
                 filteredSeries = shuffledSeries.filter({
                     "SeriesPage.useMemo[displayedSeries]": (item)=>{
                         var _item_subCategories;
@@ -23664,6 +24063,13 @@ function SeriesPage() {
                 filteredSeries = shuffledSeries.filter({
                     "SeriesPage.useMemo[displayedSeries]": (item)=>!DRAMA_EXCLUDED_IDS.has(item.id) && (item.category === 'Drama Series' || item.genres.includes('Drama'))
                 }["SeriesPage.useMemo[displayedSeries]"]);
+            } else if (activeCategory === 'romantic') {
+                filteredSeries = shuffledSeries.filter({
+                    "SeriesPage.useMemo[displayedSeries]": (item)=>{
+                        var _item_subCategories, _item_subCategories1;
+                        return item.category === 'Romantic Series' || item.category === 'مسلسلات رومانسية' || ((_item_subCategories = item.subCategories) === null || _item_subCategories === void 0 ? void 0 : _item_subCategories.includes('Romantic Series')) || ((_item_subCategories1 = item.subCategories) === null || _item_subCategories1 === void 0 ? void 0 : _item_subCategories1.includes('مسلسلات رومانسية'));
+                    }
+                }["SeriesPage.useMemo[displayedSeries]"]);
             } else if (activeCategory === 'action') {
                 filteredSeries = shuffledSeries.filter({
                     "SeriesPage.useMemo[displayedSeries]": (item)=>{
@@ -23736,7 +24142,7 @@ function SeriesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 281,
+                lineNumber: 288,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23752,7 +24158,7 @@ function SeriesPage() {
                                     color: 'white',
                                     border: 'none'
                                 } : {},
-                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
+                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === 'd-television' && "bg-[#AA00FF] hover:bg-[#AA00FF]/90 text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
                                 onClick: ()=>handleChipClick(chip.label),
                                 children: activeChip === chip.label && chip.id === 'korean' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     style: {
@@ -23764,28 +24170,28 @@ function SeriesPage() {
                                     children: chip.label
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/series/page.tsx",
-                                    lineNumber: 317,
+                                    lineNumber: 326,
                                     columnNumber: 17
                                 }, this) : chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                                lineNumber: 285,
+                                lineNumber: 292,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 283,
+                        lineNumber: 290,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 333,
+                        lineNumber: 342,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 282,
+                lineNumber: 289,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23796,7 +24202,7 @@ function SeriesPage() {
                         type: "series"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 338,
+                        lineNumber: 347,
                         columnNumber: 15
                     }, this)) : displayedSeries.map((item)=>{
                     const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
@@ -23812,13 +24218,13 @@ function SeriesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, item.id, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 347,
+                        lineNumber: 356,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 335,
+                lineNumber: 344,
                 columnNumber: 7
             }, this),
             !loading && displayedSeries.length === 0 && ((_chips_find = chips.find((c)=>c.label === activeChip)) === null || _chips_find === void 0 ? void 0 : _chips_find.id) === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23828,26 +24234,26 @@ function SeriesPage() {
                         children: t('noFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 363,
+                        lineNumber: 372,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 364,
+                        lineNumber: 373,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 362,
+                lineNumber: 371,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/page.tsx",
-        lineNumber: 280,
+        lineNumber: 287,
         columnNumber: 5
     }, this);
 }

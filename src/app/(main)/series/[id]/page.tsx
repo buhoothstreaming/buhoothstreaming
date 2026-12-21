@@ -42,6 +42,7 @@ import {
 } from "@/lib/view-counts";
 
 const FAVORITES_KEY = 'favorite_series';
+const ADULT_SUB_GENRES = new Set(['blood', 'violence', 'nudity', 'sex', 'profanity', 'gunshots', 'hardness', 'drugs', 'lgbtq+']);
 
 export default function SeriesInfoPage() {
     const params = useParams<{ id: string }>();
@@ -251,6 +252,16 @@ export default function SeriesInfoPage() {
 
   const totalSeasons = s.seasons.length;
   const totalEpisodes = s.seasons.reduce((acc, season) => acc + season.episodes.length, 0);
+  const ageRatings = Array.from(
+    new Set([
+      s.ageRating,
+      ...s.seasons.flatMap((season) =>
+        season.episodes
+          .map((ep) => ep.ageRating)
+          .filter((rating): rating is number => typeof rating === 'number')
+      ),
+    ])
+  ).sort((a, b) => a - b);
 
   const isFuture = s.premiereDate && new Date(s.premiereDate) > new Date();
   const yearDisplay = isFuture 
@@ -299,19 +310,11 @@ export default function SeriesInfoPage() {
                         <div className="flex items-center gap-2 text-muted-foreground flex-wrap">
                             <span>{yearDisplay}</span>
                             <span>&#8226;</span>
-                            {s.id === 'demo-series' ? (
-                                <div className="flex items-center gap-1">
-                                    <AgeRatingBadge rating={16} />
-                                    <AgeRatingBadge rating={18} />
-                                </div>
-                            ) : s.id === 'chloe-the-butterfly-girl' ? (
-                                <div className="flex items-center gap-1">
-                                    <AgeRatingBadge rating={12} />
-                                    <AgeRatingBadge rating={16} />
-                                </div>
-                            ) : (
-                                <AgeRatingBadge rating={s.ageRating} />
-                            )}
+                            <div className="flex items-center gap-1">
+                                {ageRatings.map((rating) => (
+                                    <AgeRatingBadge key={rating} rating={rating} />
+                                ))}
+                            </div>
                             <span>&#8226;</span>
                             <div className="flex items-center gap-1">
                             <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" />
@@ -335,15 +338,21 @@ export default function SeriesInfoPage() {
                             {s.genres.map(genre => <Badge key={genre} variant="secondary">{t(genre.toLowerCase())}</Badge>)}
                         </div>
 
-                        {s.ageRating >= 18 && s.subCategories && (
-                            <div className="flex flex-wrap items-center gap-2 pt-2">
-                            {s.subCategories.map(subCategory => (
-                                <Badge key={subCategory} variant="outline" className="border-destructive/50 text-destructive">
-                                {t(subCategory.toLowerCase().replace('-', ''))}
-                                </Badge>
-                            ))}
-                            </div>
-                        )}
+                        {s.ageRating >= 18 && s.subCategories && (() => {
+                            const adultSubCategories = s.subCategories.filter(subCategory =>
+                                ADULT_SUB_GENRES.has(subCategory.toLowerCase().replace('-', ''))
+                            );
+                            if (adultSubCategories.length === 0) return null;
+                            return (
+                                <div className="flex flex-wrap items-center gap-2 pt-2">
+                                    {adultSubCategories.map(subCategory => (
+                                        <Badge key={subCategory} variant="outline" className="border-destructive/50 text-destructive">
+                                            {t(subCategory.toLowerCase().replace('-', ''))}
+                                        </Badge>
+                                    ))}
+                                </div>
+                            );
+                        })()}
 
                         <div className="flex flex-col sm:flex-row gap-4 pt-4">
                             {s.ageRating >= 18 ? (

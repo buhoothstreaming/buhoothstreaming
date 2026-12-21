@@ -190,7 +190,7 @@ export default function SearchPage() {
               m.category === 'VirginsOne' ||
               m.category === 'سينما الشباب' ||
               m.category === 'HITS Originals' ||
-              ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'ms-playgirl-fell-in-love-with-mr-romantic', 'tendencia'].includes(m.id)
+              ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'ms-playgirl-fell-in-love-with-mr-romantic', 'tendencia', 'booty-heroes'].includes(m.id)
             );
             allContent.push(...getFiltered(mineScopeMovies).map(m => ({...m, type: 'movie' as const})));
             const mineScopeSeries = allSeriesPool.filter(s => 
@@ -329,7 +329,7 @@ export default function SearchPage() {
     const moviesResults = results.filter(r => r.type === 'movie');
     const seriesResults = results.filter(r => r.type === 'series');
 
-    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic'];
+    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes'];
     const is4Ent = activeChip === virginsOneChip;
     const isJoyt1 = activeChip === joyt1Chip;
     const isYouthClassics = activeChip === youthClassicsChip;
@@ -346,6 +346,11 @@ export default function SearchPage() {
 
     const vivaOriginalResults = is4Ent
       ? results.filter(r => (r.category === 'Verta' || r.category === 'VIVA') && r.id !== 'love-island-minescope')
+      : [];
+
+    const dTelevisionIds = ['yomyat-cn-johnny-al-jameel', 'yomyat-daaboul-wa-alishko', 'yomyat-d-television-x-al-jameel', 'yomyat-hamody-saif', 'garteam', 'ace-food-anime-kitchen'];
+    const dTelevisionResults = is4Ent
+      ? seriesResults.filter(s => dTelevisionIds.includes(s.id))
       : [];
 
     const rPlusResults = is4Ent
@@ -561,6 +566,35 @@ export default function SearchPage() {
                 </>
             )}
           </>
+        )}
+
+        {dTelevisionResults.length > 0 && (
+          <div>
+            <h2 className="text-base font-black text-white mb-4">D Television</h2>
+            <div className={containerClass}>
+              {dTelevisionResults.map((item) => {
+                const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
+                const subtitleText = isFuture 
+                    ? t('startingIn').replace('{{date}}', formatPremiereDate(item.premiereDate!))
+                    : t(String(item.year));
+
+                return (
+                    <div key={`${item.type}-${item.id}-dtelevision`} className={itemClass}>
+                      <ContentCard
+                        id={item.id}
+                        title={t(item.title)}
+                        subtitle={subtitleText}
+                        imageUrl={item.posterUrl}
+                        type="series"
+                        ageRating={item.ageRating}
+                        isFavorite={getIsFavorite(item.id, 'series')}
+                        onFavoriteToggle={(id) => handleFavoriteToggle(id, 'series')}
+                      />
+                    </div>
+                );
+              })}
+            </div>
+          </div>
         )}
 
         {rPlusResults.length > 0 && (

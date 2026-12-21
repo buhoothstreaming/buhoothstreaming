@@ -897,6 +897,7 @@ const translations = {
         "sex_letter": "ج",
         "drugs_letter": "خ",
         "nudity_letter": "ر",
+        "lgbtq+_letter": "م",
         "vulgarity_letter": "ب",
         "kiss_letter": "ق",
         "seasonLetter": "م",
@@ -1385,6 +1386,8 @@ const translations = {
         "voices_s1e16_desc": "الفوضى في المدرسة",
         "voices_s1e17_title": "نظرية المدرسة",
         "voices_s1e17_desc": "نظرية المدرسة",
+        "voices_s1e18_title": "نهارك سعيد",
+        "voices_s1e18_desc": "نهارك سعيد",
         "egyptianMovies": "أفلام مصرية",
         "sport": "رياضة",
         "alHareefa": "الحريفة",
@@ -2288,7 +2291,17 @@ const translations = {
         "boyfriendOnDemandPlot": "سيو مي راي، منتجة ويب تون منهكة من ضغوط العمل والحياة اليومية في سيول، تقرر الابتعاد عن عناء المواعدة الواقعية. تتغير حياتها عندما تجرّب خدمة اشتراك بالواقع الافتراضي تُدعى «حبيب عند الطلب» تتيح لها خوض قصص رومانسية مثالية مصممة حسب ذوقها. وبينما تهرب إلى هذه المغامرات الرقمية الساحرة، تجد نفسها في الواقع تواجه مشاعر حقيقية وغير متوقعة تجاه زميلها ومنافسها البارد بارك كيونغ نام.",
         "crimeSeries": "مسلسلات جريمة",
         "chasingShadowsTitle": "النصاب",
-        "chasingShadowsPlot": "مستوحى من قصة محتال كويتي حقيقي، يتتبع المسلسل حبيب (عبدالله السيف)، المحتال المخضرم الذي يختبئ وراء هويات مزيفة متعددة ويستهدف النخبة الثرية في الكويت. يطارده المحقق المهووس جاسر (علي كاكولي) وشريكه الملازم سامي (أحمد النجار) في لعبة قط وفأر عالية المخاطر لكشف شبكته، بينما تبقى نيللي (شيرين رضا)، معلمة حبيب، شخصية محورية في عملياته."
+        "chasingShadowsPlot": "مستوحى من قصة محتال كويتي حقيقي، يتتبع المسلسل حبيب (عبدالله السيف)، المحتال المخضرم الذي يختبئ وراء هويات مزيفة متعددة ويستهدف النخبة الثرية في الكويت. يطارده المحقق المهووس جاسر (علي كاكولي) وشريكه الملازم سامي (أحمد النجار) في لعبة قط وفأر عالية المخاطر لكشف شبكته، بينما تبقى نيللي (شيرين رضا)، معلمة حبيب، شخصية محورية في عملياته.",
+        "haysiyetTitle": "الكرامة",
+        "haysiyetPlot": "في إسطنبول، يتقاطع طريق عائلتين من عالمين متناقضين تمامًا: عائلة كارليوفا الكادحة والمتمسكة بقيمها وكرامتها في حي بلاط، وعائلة تارمان الثرية وذات النفوذ. وعندما يجمع الحب بين محمد كارليوفا وسيماي تارمان، تشتعل صراعات طبقية وعائلية حادة تضع الكرامة والولاء والحب أمام أصعب اختبار.",
+        "lastNightInSohoTitle": "الليلة الماضية في سوهو",
+        "lastNightInSohoPlot": "تنتقل إيلويز، مصممة أزياء شابة طموحة مهووسة بحقبة الستينيات، إلى لندن لدراسة الأزياء. بعد استئجار غرفة في حي سوهو، تبدأ في خوض رؤى ليلية حية تنقلها إلى لندن في الستينيات عبر عيني مغنية صاعدة تُدعى ساندي. لكن ما يبدأ كحلم ساحر سرعان ما يتحول إلى كابوس نفسي مرعب حين تنكشف أسرار مظلمة وجرائم دموية تهدد بابتلاع حاضرها وماضيها.",
+        "pornographic": "إباحي",
+        "bootyHeroesTitle": "أبطال الغنيمة",
+        "bootyHeroesPlot": "بعد استدعائه إلى عالم خيالي تمزقه الحروب مع واجهة سحرية تشبه ألعاب المواعدة، يتعين على مخطط استراتيجي حاد اللسان أن يخوض معارك مميتة ومنافسات رومانسية فوضوية لكسب قلوب فريق متقلب من البطلات الخارجات عن القانون—وإطلاق العنان لقواهن القصوى.",
+        "romanticSeries": "مسلسلات رومانسية",
+        "theRemarriedEmpressTitle": "الإمبراطورة المتزوجة مجددًا",
+        "theRemarriedEmpressPlot": "تكرّس الإمبراطورة نافيير إيلي تروفي حياتها لتكون الحاكمة المثالية للإمبراطورية الشرقية إلى جانب زوجها الإمبراطور سوفيشو، لكن عالمها ينقلب رأسًا على عقب حين يجلب عشيقة هاربة إلى القصر ويطالب بالطلاق للزواج بها. ترفض نافيير الانكسار، وتوافق على الطلاق بشرط واحد جريء: أن يُسمح لها بالزواج مجددًا من الأمير هاينري، ولي عهد المملكة الغربية الغامض، لتعيد رسم مصيرها وسط مؤامرات القصر والرومانسية الملكية."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -2619,6 +2632,7 @@ const translations = {
         "sex_letter": "S",
         "drugs_letter": "D",
         "nudity_letter": "N",
+        "lgbtq+_letter": "L",
         "vulgarity_letter": "U",
         "kiss_letter": "K",
         "seasonLetter": "S",
@@ -3107,6 +3121,8 @@ const translations = {
         "voices_s1e16_desc": "Chaos n School",
         "voices_s1e17_title": "School Theory",
         "voices_s1e17_desc": "School Theory",
+        "voices_s1e18_title": "Have a Nice Day",
+        "voices_s1e18_desc": "Have a Nice Day",
         "egyptianMovies": "Egyptian Movies",
         "sport": "Sport",
         "alHareefa": "Al Hareefa",
@@ -4011,7 +4027,17 @@ const translations = {
         "boyfriendOnDemandPlot": "Burned out by the relentless grind of her career in Seoul, webtoon producer Seo Mi-rae has given up on dating—until she subscribes to Boyfriend on Demand, a virtual reality service that crafts custom-made romantic scenarios. As she escapes into swoon-worthy digital fantasies, her real world grows complicated when her aloof and sharp workplace rival, Park Kyeong-nam, begins stirring genuine feelings she never planned for.",
         "crimeSeries": "Crime Series",
         "chasingShadowsTitle": "Chasing Shadows",
-        "chasingShadowsPlot": "Inspired by a real-life Kuwaiti con artist, the series follows Habib (Abdullah Al-Saif), a lifelong hustler who hides behind multiple fake identities and targets Kuwait's wealthy elite. Obsessive investigator Detective Jasser (Ali Kakooli) and his partner Lieutenant Sami (Ahmad AlNajjar) pursue a high-stakes cat-and-mouse chase to unmask Habib's network, while Nelly (Shereen Reda), Habib's mentor, remains a key figure in his operations."
+        "chasingShadowsPlot": "Inspired by a real-life Kuwaiti con artist, the series follows Habib (Abdullah Al-Saif), a lifelong hustler who hides behind multiple fake identities and targets Kuwait's wealthy elite. Obsessive investigator Detective Jasser (Ali Kakooli) and his partner Lieutenant Sami (Ahmad AlNajjar) pursue a high-stakes cat-and-mouse chase to unmask Habib's network, while Nelly (Shereen Reda), Habib's mentor, remains a key figure in his operations.",
+        "haysiyetTitle": "Haysiyet",
+        "haysiyetPlot": "In Istanbul, two families from drastically different worlds collide: the hardworking, principled Karlıova family of Balat and the wealthy, influential Tarman dynasty. When Mehmet Karlıova and Simay Tarman unexpectedly fall in love, their romance sparks a fierce clash of class, values, and family pride—pushing both households to the limits of dignity and loyalty.",
+        "lastNightInSohoTitle": "Last Night in Soho",
+        "lastNightInSohoPlot": "An aspiring young fashion designer with a nostalgic obsession for the 1960s moves to London to study fashion. After renting a room in Soho, Eloise begins experiencing vivid nightly visions that transport her back to 1960s London through the eyes of Sandie, a dazzling wannabe singer. But what begins as a glamorous fantasy spirals into a chilling psychological nightmare as dark secrets and deadly violence blur the line between past and present.",
+        "pornographic": "Pornographic",
+        "bootyHeroesTitle": "Booty Heroes",
+        "bootyHeroesPlot": "Summoned into a war-torn fantasy world with a magical dating-sim interface, a sharp-tongued strategist must navigate deadly battles and chaotic romantic rivalries to win the hearts—and unlock the ultimate powers—of a volatile squad of outlaw heroines.",
+        "romanticSeries": "Romantic Series",
+        "theRemarriedEmpressTitle": "The Remarried Empress",
+        "theRemarriedEmpressPlot": "Navier Ellie Trovi, the poised and devoted Empress of the Eastern Empire, sees her world shattered when her husband, Emperor Sovieshu, brings a runaway slave named Rashta to court as his mistress and demands a divorce to marry her. Refusing to fall apart under political betrayal, Navier agrees on one bold condition: formal permission to remarry Prince Heinrey, the charming and mysterious heir of the Western Kingdom, reclaiming her destiny amid royal intrigue and fantasy romance."
     }
 };
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {

@@ -97,6 +97,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'valeria-and-erick',
   'boyfriend-on-demand',
   'chasing-shadows',
+  'the-remarried-empress',
 ]);
 
 export default function SeriesPage() {
@@ -192,7 +193,11 @@ export default function SeriesPage() {
 
     let filteredSeries = shuffledSeries;
 
-    if (activeCategory === '4entertainment') {
+    if (activeCategory === 'd-television') {
+      filteredSeries = shuffledSeries.filter(item =>
+        ['yomyat-cn-johnny-al-jameel', 'yomyat-daaboul-wa-alishko', 'yomyat-d-television-x-al-jameel', 'yomyat-hamody-saif', 'garteam', 'ace-food-anime-kitchen'].includes(item.id)
+      );
+    } else if (activeCategory === '4entertainment') {
       filteredSeries = shuffledSeries.filter(item => 
         item.category === '4Entertainment' || 
         item.category === 'MineScope' || 
@@ -242,6 +247,8 @@ export default function SeriesPage() {
         filteredSeries = shuffledSeries.filter(item => !COMEDY_EXCLUDED_IDS.has(item.id) && (item.category === 'Comedy Series' || item.id === 'abousi-al-jameel' || item.id === 'yomyat-saleh-yasser' || item.id === 'blades-magic' || item.genres.includes('Comedy')));
     } else if (activeCategory === 'drama') {
         filteredSeries = shuffledSeries.filter(item => !DRAMA_EXCLUDED_IDS.has(item.id) && (item.category === 'Drama Series' || item.genres.includes('Drama')));
+    } else if (activeCategory === 'romantic') {
+        filteredSeries = shuffledSeries.filter(item => item.category === 'Romantic Series' || item.category === 'مسلسلات رومانسية' || item.subCategories?.includes('Romantic Series') || item.subCategories?.includes('مسلسلات رومانسية'));
     } else if (activeCategory === 'action') {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Action Series' || item.category === 'مسلسلات الأكشن' || item.subCategories?.includes('Action Series') || item.subCategories?.includes('مسلسلات الأكشن'));
     } else if (activeCategory === 'crime') {
@@ -293,6 +300,7 @@ export default function SeriesPage() {
               } : {}}
               className={cn("rounded-full h-7 px-3 shrink-0",
                 activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent",
+                activeChip === chip.label && chip.id === 'd-television' && "bg-[#AA00FF] hover:bg-[#AA00FF]/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent",
                 activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent",
@@ -305,6 +313,7 @@ export default function SeriesPage() {
                 activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent",
+                activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent",
                 activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent",

@@ -2140,6 +2140,11 @@ const movies = [
         ],
         description: 'healingTheBadBoyPlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Violence',
+            'Profanity',
+            'Hardness'
+        ],
         streamUrl: 'https://canva.link/v80h96hn77zy5rs',
         audioTracks: [
             'English'
@@ -3534,6 +3539,11 @@ const movies = [
         ],
         description: 'howHighPlot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://www.fasel-hd.com/embed/27673/',
         audioTracks: [
             'English'
@@ -3552,6 +3562,11 @@ const movies = [
         ],
         description: 'howHigh2Plot',
         category: 'أفلام كوميدية',
+        subCategories: [
+            'Drugs',
+            'Profanity',
+            'Sex'
+        ],
         streamUrl: 'https://erwru.vid872.top/embed/v/6d4cc320bd957a576aab71eec5ca0fd10cd82b8612',
         audioTracks: [
             'English'
@@ -3707,6 +3722,12 @@ const movies = [
             'Thriller'
         ],
         description: 'verityPlot',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'Violence',
+            'Profanity'
+        ],
         streamUrl: 'https://www.ok.ru/videoembed/16585051015897',
         audioTracks: [
             'English'
@@ -3852,7 +3873,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-6r1jwqxn14wf.html',
         audioTracks: [
@@ -3877,7 +3901,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://hglink.to/e/f5t15rr0cn4c',
         audioTracks: [
@@ -3902,7 +3929,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-pneg0dg2e8tt.html',
         audioTracks: [
@@ -3926,7 +3956,10 @@ const movies = [
         subCategories: [
             'أفلام الأكشن',
             'Action',
-            'Adult Content'
+            'Adult Content',
+            'Violence',
+            'Gunshots',
+            'Blood'
         ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-vwcy424gmso0.html',
         audioTracks: [
@@ -4151,6 +4184,14 @@ const movies = [
         ],
         description: 'americanPsychoPlot',
         category: 'Horror',
+        subCategories: [
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity',
+            'Drugs'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-b3nrujha7h20.html',
         audioTracks: [
             'English'
@@ -4230,6 +4271,13 @@ const movies = [
         ],
         description: 'partDukePlot',
         category: 'Pepin Original',
+        subCategories: [
+            'Sex',
+            'Nudity',
+            'LGBTQ+',
+            'Profanity',
+            'Violence'
+        ],
         streamUrl: 'https://canva.link/gf95alwoshg5wuo',
         audioTracks: [
             'Arabic'
@@ -4343,7 +4391,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2003',
         audioTracks: [
@@ -4368,7 +4420,11 @@ const movies = [
         subCategories: [
             'أفلام الكريسمس',
             'Christmas Movies',
-            'Adult Content'
+            'Adult Content',
+            'Profanity',
+            'Sex',
+            'Nudity',
+            'Violence'
         ],
         streamUrl: 'https://w.aflamy.pro/albaplayer/bad-santa-2-2016',
         audioTracks: [
@@ -4425,6 +4481,70 @@ const movies = [
             'Original Movies'
         ],
         streamUrl: 'https://canva.link/uq0wuox7rqygcus',
+        audioTracks: [],
+        subtitleTracks: []
+    },
+    {
+        id: 'last-night-in-soho',
+        title: 'lastNightInSohoTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179780603669811.jpg',
+        ageRating: 18,
+        rating: 7.0,
+        genres: [
+            'Horror',
+            'Drama',
+            'Mystery',
+            'Thriller'
+        ],
+        description: 'lastNightInSohoPlot',
+        category: 'Horror',
+        subCategories: [
+            'أفلام الرعب',
+            'Horror',
+            'Drama',
+            'أفلام درامية',
+            'Adult Content',
+            'Blood',
+            'Violence',
+            'Nudity',
+            'Sex',
+            'Profanity'
+        ],
+        streamUrl: 'https://vipserver.liiivideo.com/embed-6yxk25p3cpbu.html',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'booty-heroes',
+        title: 'bootyHeroesTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179780992611521.jpg',
+        ageRating: 18,
+        rating: 7.3,
+        genres: [
+            'Fantasy',
+            'Action',
+            'Romance',
+            'Comedy',
+            'Anime',
+            'Pornographic'
+        ],
+        description: 'bootyHeroesPlot',
+        category: 'Pepin Original',
+        subCategories: [
+            'Pepin Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content',
+            'Sex',
+            'Nudity'
+        ],
+        streamUrl: 'https://canva.link/lzioj896zpqervc',
         audioTracks: [],
         subtitleTracks: []
     }
@@ -8655,6 +8775,11 @@ const series = [
         ],
         description: "cimatorDescription",
         category: 'Verta',
+        subCategories: [
+            "Profanity",
+            "Violence",
+            "Sex"
+        ],
         seasons: [
             {
                 seasonNumber: 1,
@@ -13046,6 +13171,12 @@ const series = [
             'Animation'
         ],
         description: 'thePurgePlot',
+        subCategories: [
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity"
+        ],
         audioTracks: [
             'English'
         ],
@@ -16689,9 +16820,12 @@ const series = [
         "description": "squidGamePlot",
         "category": "Netflix",
         "subCategories": [
-            "Netflix",
-            "Thriller",
-            "Adult Content"
+            "Blood",
+            "Violence",
+            "Gunshots",
+            "Profanity",
+            "Nudity",
+            "Sex"
         ],
         "audioTracks": [
             "Korean"
@@ -22537,6 +22671,208 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'chasing-shadows',
+        title: 'chasingShadowsTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+        ageRating: 14,
+        rating: 7.8,
+        genres: [
+            'Crime',
+            'Drama',
+            'Thriller',
+            'Mystery'
+        ],
+        description: 'chasingShadowsPlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Crime Series',
+            'مسلسلات جريمة'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://vidoba.org/embed-e8v0gned2xqr.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://vidoba.org/embed-bqxr264e9ub2.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://vidoba.org/embed-2qwcex8r8tvp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://vidoba.org/embed-5j3sq97u5hpv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://vidoba.org/embed-45u5cghacz82.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://vidoba.org/embed-v71rw4rhmy0f.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://vidoba.org/embed-25sc4myd8oj0.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179773395070741.jpg',
+                        ageRating: 14
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'haysiyet',
+        title: 'haysiyetTitle',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+        ageRating: 12,
+        rating: 7.6,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'haysiyetPlot',
+        category: 'Turkish Series',
+        subCategories: [
+            'مسلسلات تركية',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'Turkish'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e01/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e02/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e03/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e04/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e05/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e06/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e07/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e08/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e09/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e10/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'Episode 11',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e11/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'Episode 12',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e12/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'Episode 13',
+                        streamUrl: 'https://w.anaplayer.online/albaplayer/haysiyet-2026-s01e13/',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179780220783681.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -22822,6 +23158,12 @@ const MOVIES_PAGE_CHIPS = [
         numbered: true
     },
     {
+        id: 'pepin',
+        staticLabel: 'Pepin Original',
+        numbered: true,
+        adultOnly: true
+    },
+    {
         id: 'family',
         labelKey: 'familyMovies',
         numbered: true
@@ -22892,12 +23234,6 @@ const MOVIES_PAGE_CHIPS = [
         numbered: true
     },
     {
-        id: 'pepin',
-        staticLabel: 'Pepin Original',
-        numbered: true,
-        adultOnly: true
-    },
-    {
         id: 'adult-toggle',
         labelKey: 'adultContent',
         numbered: false,
@@ -22913,6 +23249,11 @@ const SERIES_PAGE_CHIPS = [
     {
         id: 'all',
         labelKey: 'all',
+        numbered: true
+    },
+    {
+        id: 'd-television',
+        staticLabel: 'D Television',
         numbered: true
     },
     {
@@ -22978,6 +23319,11 @@ const SERIES_PAGE_CHIPS = [
     {
         id: 'action',
         labelKey: 'actionSeries',
+        numbered: true
+    },
+    {
+        id: 'crime',
+        labelKey: 'crimeSeries',
         numbered: true
     },
     {
@@ -23072,6 +23418,10 @@ const SEARCH_PAGE_SECTIONS = [
         labelKey: 'originalSeriesAndShows'
     },
     {
+        id: 'd-television',
+        staticLabel: 'D Television'
+    },
+    {
         id: 'r-plus',
         staticLabel: 'R+'
     },
@@ -23157,7 +23507,8 @@ const ACTION_EXCLUDED_IDS = new Set([
     'sonic-the-hedgehog',
     'sonic-the-hedgehog-2',
     'sonic-the-hedgehog-3',
-    'sonic-unleashed-the-movie'
+    'sonic-unleashed-the-movie',
+    'booty-heroes'
 ]);
 const HORROR_EXCLUDED_IDS = new Set([
     'last-modded-vs-mostafa-game-over'
@@ -23244,7 +23595,8 @@ const COMEDY_EXCLUDED_IDS = new Set([
     'sonic-the-hedgehog-2',
     'sonic-the-hedgehog-3',
     'bad-santa',
-    'bad-santa-2'
+    'bad-santa-2',
+    'booty-heroes'
 ]);
 const FANTASY_EXCLUDED_IDS = new Set([
     'demo-ahmed-the-disbeliever',
@@ -23267,7 +23619,8 @@ const FANTASY_EXCLUDED_IDS = new Set([
     'enemies-to-lovers',
     'mad-hound',
     'love-and-crime',
-    'sonic-unleashed-the-movie'
+    'sonic-unleashed-the-movie',
+    'booty-heroes'
 ]);
 function MoviesPage() {
     const { t, language } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$contexts$2f$language$2d$context$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLanguage"])();
@@ -23367,7 +23720,8 @@ function MoviesPage() {
                         'aphmaus-first-movie',
                         'master-x-home',
                         'sonic-unleashed-the-movie',
-                        'ms-playgirl-fell-in-love-with-mr-romantic'
+                        'ms-playgirl-fell-in-love-with-mr-romantic',
+                        'booty-heroes'
                     ].includes(movie.id));
                 break;
             case 'hits-originals':
@@ -23480,7 +23834,7 @@ function MoviesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 427,
+                lineNumber: 430,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23496,23 +23850,23 @@ function MoviesPage() {
                                 children: chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                                lineNumber: 431,
+                                lineNumber: 434,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 429,
+                        lineNumber: 432,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 467,
+                        lineNumber: 470,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 428,
+                lineNumber: 431,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23523,7 +23877,7 @@ function MoviesPage() {
                         type: "movie"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 472,
+                        lineNumber: 475,
                         columnNumber: 15
                     }, this)) : displayedMovies.map((movie)=>{
                     const isFuture = movie.premiereDate && new Date(movie.premiereDate) > new Date();
@@ -23539,13 +23893,13 @@ function MoviesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, movie.id, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 481,
+                        lineNumber: 484,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 469,
+                lineNumber: 472,
                 columnNumber: 7
             }, this),
             !loading && displayedMovies.length === 0 && chips.find((c)=>c.label === activeChip)?.id === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23555,26 +23909,26 @@ function MoviesPage() {
                         children: t('noFavoriteMovies')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 497,
+                        lineNumber: 500,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteMovies')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 498,
+                        lineNumber: 501,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 496,
+                lineNumber: 499,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/movies/page.tsx",
-        lineNumber: 426,
+        lineNumber: 429,
         columnNumber: 5
     }, this);
 }

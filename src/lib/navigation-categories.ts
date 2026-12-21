@@ -32,6 +32,7 @@ export const MOVIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'netflix', staticLabel: 'Netflix', numbered: true },
   { id: 'marvel', staticLabel: 'Marvel', numbered: true },
   { id: 'paramount', staticLabel: 'Paramount', numbered: true },
+  { id: 'pepin', staticLabel: 'Pepin Original', numbered: true, adultOnly: true },
   { id: 'family', labelKey: 'familyMovies', numbered: true },
   { id: 'romantic', labelKey: 'romanticMovies', numbered: true },
   { id: 'action', labelKey: 'actionMovies', numbered: true },
@@ -46,13 +47,13 @@ export const MOVIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'fantasy', labelKey: 'fantasyMovies', numbered: true },
   { id: 'classic', labelKey: 'classicMovies', numbered: true },
   { id: 'christmas', labelKey: 'christmasMovies', numbered: true },
-  { id: 'pepin', staticLabel: 'Pepin Original', numbered: true, adultOnly: true },
   { id: 'adult-toggle', labelKey: 'adultContent', numbered: false, adultOnly: true },
 ];
 
 export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'favorites', labelKey: 'favorites', numbered: true },
   { id: 'all', labelKey: 'all', numbered: true },
+  { id: 'd-television', staticLabel: 'D Television', numbered: true },
   { id: '4entertainment', staticLabel: '4Entertainment', numbered: true },
   { id: 'r-plus', staticLabel: 'R+', numbered: true },
   { id: 'verta', staticLabel: 'Verta', numbered: true },
@@ -65,6 +66,7 @@ export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'fantasy', labelKey: 'fantasySeries', numbered: true },
   { id: 'comedy', labelKey: 'comedySeries', numbered: true },
   { id: 'drama', labelKey: 'dramaSeries', numbered: true },
+  { id: 'romantic', labelKey: 'romanticSeries', numbered: true },
   { id: 'action', labelKey: 'actionSeries', numbered: true },
   { id: 'crime', labelKey: 'crimeSeries', numbered: true },
   { id: 'turkish', labelKey: 'turkishSeries', numbered: true },
@@ -93,6 +95,7 @@ export const SEARCH_PAGE_SECTIONS: PageSectionDef[] = [
   { id: 'original-movies', labelKey: 'originalMovies' },
   { id: 'documentary-films', labelKey: 'documentaryFilms' },
   { id: 'original-series-and-shows', labelKey: 'originalSeriesAndShows' },
+  { id: 'd-television', staticLabel: 'D Television' },
   { id: 'r-plus', staticLabel: 'R+' },
   { id: 'kidztoonz-channel-original', staticLabel: 'KidzToonz Channel Original' },
   { id: 'hits-originals', staticLabel: 'HITS Originals' },

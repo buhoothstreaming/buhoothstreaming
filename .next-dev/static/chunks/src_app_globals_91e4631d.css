@@ -1631,9 +1631,19 @@ body {
   background-color: rgba(33, 33, 33, var(--tw-bg-opacity, 1));
 }
 
+.bg-\[\#2a5242\] {
+  --tw-bg-opacity: 1;
+  background-color: rgba(42, 82, 66, var(--tw-bg-opacity, 1));
+}
+
 .bg-\[\#752EE5\] {
   --tw-bg-opacity: 1;
   background-color: rgba(117, 46, 229, var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#AA00FF\] {
+  --tw-bg-opacity: 1;
+  background-color: rgba(170, 0, 255, var(--tw-bg-opacity, 1));
 }
 
 .bg-\[\#E50914\] {
@@ -1857,11 +1867,6 @@ body {
 
 .bg-yellow-500\/70 {
   background-color: rgba(234, 179, 8, .7);
-}
-
-.bg-\[\#2a5242\] {
-  --tw-bg-opacity: 1;
-  background-color: rgba(42, 82, 66, var(--tw-bg-opacity, 1));
 }
 
 .bg-\[linear-gradient\(to_right\,\#001e4a\,\#000000\,\#630000\,\#e30000\)\] {
@@ -3022,8 +3027,16 @@ body {
   background-color: rgba(37, 48, 90, var(--tw-bg-opacity, 1));
 }
 
+.hover\:bg-\[\#2a5242\]\/90:hover {
+  background-color: rgba(42, 82, 66, .9);
+}
+
 .hover\:bg-\[\#752EE5\]\/90:hover {
   background-color: rgba(117, 46, 229, .9);
+}
+
+.hover\:bg-\[\#AA00FF\]\/90:hover {
+  background-color: rgba(170, 0, 255, .9);
 }
 
 .hover\:bg-\[\#E50914\]\/90:hover {
@@ -3159,10 +3172,6 @@ body {
 
 .hover\:bg-yellow-400\/90:hover {
   background-color: rgba(250, 204, 21, .9);
-}
-
-.hover\:bg-\[\#2a5242\]\/90:hover {
-  background-color: rgba(42, 82, 66, .9);
 }
 
 .hover\:text-accent-foreground:hover {
