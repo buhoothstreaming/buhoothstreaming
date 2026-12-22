@@ -260,7 +260,7 @@ export default function MoviesPage() {
       case 'youth-cinema':
         filteredMovies = shuffledMovies.filter(movie => 
           movie.category === 'سينما الشباب' || 
-          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes'].includes(movie.id)
+          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes', 'yomyat-oka-wal-iphone', 'yomyat-oka-wal-playstation'].includes(movie.id)
         );
         break;
       case 'hits-originals':

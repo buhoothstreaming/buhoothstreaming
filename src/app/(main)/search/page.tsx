@@ -167,10 +167,11 @@ export default function SearchPage() {
             allContent.push(...getFiltered(allSeriesPool).map(s => ({...s, type: 'series' as const})));
         } else if (activeChip === virginsOneChip) {
             const virginsOneChannelIds = [
-              'd-television', 'al-thania-iraq', 'r-plus-massia', 'kidztoonz-channel', 
-              'story-tv', 'rewind-tv', 'hits', 'ain-tv-hd', 'verta-channel', 
-              'kineko-tv-ms', 'mora-tv', 'star-rouge-tv', 'gizmo', 'cinema-al-shabab', 
-              '1-passion', 'tiava-hd', 'eva', 
+              'd-television', 'al-thania-iraq', 'kidztoonz-channel', 'story-tv',
+              'viva', 'hits', 'ain-tv-hd', 'kineko-tv-ms',
+              'mora-tv', 'star-rouge-tv', 'gizmo', 'cinema-al-shabab',
+              'verta-channel', 'rewind-tv', '1-passion', 'tiava-hd',
+              'eva', 'r-plus-massia',
               'bravo', 'bravo-duo', 'bravo-trio', 
               'serial-plus', 'kino-plus', 'humor-plus', 'veralt-plus', 'iris-tv',
               'youth-classics-channel'
@@ -329,7 +330,7 @@ export default function SearchPage() {
     const moviesResults = results.filter(r => r.type === 'movie');
     const seriesResults = results.filter(r => r.type === 'series');
 
-    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes'];
+    const youthCinemaIds = ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes', 'yomyat-oka-wal-iphone', 'yomyat-oka-wal-playstation'];
     const is4Ent = activeChip === virginsOneChip;
     const isJoyt1 = activeChip === joyt1Chip;
     const isYouthClassics = activeChip === youthClassicsChip;
@@ -401,10 +402,11 @@ export default function SearchPage() {
                 if (idx !== -1) displayNum = (idx + 1).toString().padStart(4, '0');
             } else if (activeChip === virginsOneChip) {
                 const v1Ids = [
-                  'd-television', 'al-thania-iraq', 'r-plus-massia', 'kidztoonz-channel', 
-                  'story-tv', 'rewind-tv', 'hits', 'ain-tv-hd', 'verta-channel', 
-                  'kineko-tv-ms', 'mora-tv', 'star-rouge-tv', 'gizmo', 'cinema-al-shabab', 
-                  '1-passion', 'tiava-hd', 'eva', 
+                  'd-television', 'al-thania-iraq', 'kidztoonz-channel', 'story-tv',
+                  'viva', 'hits', 'ain-tv-hd', 'kineko-tv-ms',
+                  'mora-tv', 'star-rouge-tv', 'gizmo', 'cinema-al-shabab',
+                  'verta-channel', 'rewind-tv', '1-passion', 'tiava-hd',
+                  'eva', 'r-plus-massia',
                   'bravo', 'bravo-duo', 'bravo-trio', 
                   'serial-plus', 'kino-plus', 'humor-plus', 'veralt-plus', 'iris-tv',
                   'youth-classics-channel'

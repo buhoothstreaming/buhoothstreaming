@@ -3,7 +3,7 @@
 import AdvertBanner from '@/components/advert-banner';
 import ContentCard from '@/components/content-card';
 import { Button } from '@/components/ui/button';
-import { channels, C10SAT_REMOVED_CHANNEL_IDS, getOtherChannels } from '@/lib/data';
+import { channels, getOtherChannels, getC10SatChannels } from '@/lib/data';
 import { useEffect, useState, useMemo } from 'react';
 import { Separator } from '@/components/ui/separator';
 import ContentCardSkeleton from '@/components/content-card-skeleton';
@@ -13,7 +13,6 @@ import { CHANNELS_PAGE_CHIPS } from '@/lib/navigation-categories';
 
 const FAVORITES_KEY = 'favorite_channels';
 const CONTEXT_KEY = 'browsing_category_context';
-const C10_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
 
 export default function ChannelsPage() {
   const { t } = useLanguage();
@@ -80,7 +79,7 @@ export default function ChannelsPage() {
         return channels.filter(channel => channel.category === 'C10SAT' || channel.category === 'Yiv');
     }
     if (activeCategoryId === 'c10sat') {
-        return channels.filter(channel => channel.category === 'C10SAT' && !C10_REMOVED_SET.has(channel.id));
+        return getC10SatChannels();
     }
     return channels.filter(channel => channel.category !== 'OUR_CHANNELS');
   }, [activeCategoryId, favorites]);
@@ -109,7 +108,7 @@ export default function ChannelsPage() {
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }
     if (activeCategoryId === 'c10sat' && channel.category === 'C10SAT') {
-        const c10Channels = channels.filter(c => c.category === 'C10SAT' && !C10_REMOVED_SET.has(c.id));
+        const c10Channels = getC10SatChannels();
         const index = c10Channels.findIndex(c => c.id === channel.id);
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }

@@ -9,6 +9,8 @@ __turbopack_context__.s([
     ()=>adVideos,
     "channels",
     ()=>channels,
+    "getC10SatChannels",
+    ()=>getC10SatChannels,
     "getOtherChannels",
     ()=>getOtherChannels,
     "movies",
@@ -197,27 +199,27 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'd-television',
+        name: 'D Television',
+        number: '0001',
+        logo: 'https://up6.cc/2026/12/17979528653481.jpg',
+        streamUrl: 'https://canva.link/8qxdmv7tgitgrb5',
+        category: 'C10SAT'
+    },
+    {
         id: 'al-thania-iraq',
         name: 'Al-Thania Iraq',
-        number: '0001',
-        logo: 'https://g.top4top.io/p_390446isv2.png',
+        number: '0002',
+        logo: 'https://up6.cc/2026/12/179795297839771.png',
         streamUrl: 'https://canva.link/yzbgsupppqr5zab',
         category: 'C10SAT'
     },
     {
         id: 'kidztoonz-channel',
         name: 'KidzToonz Channel',
-        number: '0002',
+        number: '0003',
         logo: 'https://d.top4top.io/p_3690t5qw33.jpg',
         streamUrl: 'https://canva.link/2yvei5zp4eba2ke',
-        category: 'C10SAT'
-    },
-    {
-        id: 'verta-channel',
-        name: 'Verta',
-        number: '0003',
-        logo: 'https://up6.cc/2026/12/179788872696911.png',
-        streamUrl: 'https://canva.link/nbyv16bampq52g3',
         category: 'C10SAT'
     },
     {
@@ -229,22 +231,22 @@ const channels = [
         category: 'C10SAT'
     },
     {
-        id: 'hits',
-        name: 'HITS',
-        number: '0005',
-        logo: 'https://b.top4top.io/p_3825717161.png',
-        streamUrl: 'https://canva.link/6u0eihcwbpkd1m7',
-        category: 'C10SAT'
-    },
-    {
         id: 'viva',
         name: 'Viva',
-        number: '0006',
+        number: '0005',
         logo: 'https://up6.cc/2026/12/179788840656061.png',
         streamUrl: [
             'https://canva.link/jk4ov3dxrmea2an',
             'https://canva.link/ulloxf8ty840fs5'
         ],
+        category: 'C10SAT'
+    },
+    {
+        id: 'hits',
+        name: 'HITS',
+        number: '0006',
+        logo: 'https://b.top4top.io/p_3825717161.png',
+        streamUrl: 'https://canva.link/6u0eihcwbpkd1m7',
         category: 'C10SAT'
     },
     {
@@ -256,17 +258,9 @@ const channels = [
         category: 'C10SAT'
     },
     {
-        id: 'd-television',
-        name: 'D Television',
-        number: '0008',
-        logo: 'https://f.top4top.io/p_39045kpcg1.jpeg',
-        streamUrl: 'https://canva.link/8qxdmv7tgitgrb5',
-        category: 'C10SAT'
-    },
-    {
         id: 'kineko-tv-ms',
         name: 'Kineko TV MS',
-        number: '0009',
+        number: '0008',
         logo: 'https://k.top4top.io/p_3692d1e1x2.jpg',
         streamUrl: 'https://drive.google.com/file/d/1-dsX5xcp2zl_e_eLcgMWMeXXt-m6XlBl/view?usp=drive_link',
         category: 'C10SAT'
@@ -274,7 +268,7 @@ const channels = [
     {
         id: 'mora-tv',
         name: 'Mora TV',
-        number: '0010',
+        number: '0009',
         logo: 'https://l.top4top.io/p_3692sw9w63.jpg',
         streamUrl: 'https://drive.google.com/file/d/1Cxzjc_66r_uucRrDNpEWjVzUXzJaaG01/view?usp=drive_link',
         category: 'C10SAT'
@@ -282,7 +276,7 @@ const channels = [
     {
         id: 'star-rouge-tv',
         name: 'Star Rouge TV',
-        number: '0011',
+        number: '0010',
         logo: 'https://i.top4top.io/p_3826d1yjn2.jpg',
         streamUrl: 'https://h.top4top.io/m_3826jrlk71.mp4',
         category: 'C10SAT'
@@ -290,7 +284,7 @@ const channels = [
     {
         id: 'gizmo',
         name: 'Gizmo',
-        number: '0012',
+        number: '0011',
         logo: 'https://j.top4top.io/p_3826i0xy31.jpg',
         streamUrl: 'https://l.top4top.io/m_3826f33n82.mp4',
         category: 'C10SAT'
@@ -298,13 +292,21 @@ const channels = [
     {
         id: 'cinema-al-shabab',
         name: 'Cinema Al-Shabab',
-        number: '0013',
+        number: '0012',
         logo: 'https://b.top4top.io/p_3826jgion1.png',
         streamUrl: [
             'https://canva.link/6z2rqkj4vlhbnx2',
             'https://canva.link/38jcyp0h0eot0vh',
             'https://canva.link/s57jrlq4j3v1qkg'
         ],
+        category: 'C10SAT'
+    },
+    {
+        id: 'verta-channel',
+        name: 'Verta',
+        number: '0013',
+        logo: 'https://up6.cc/2026/12/179795316023251.png',
+        streamUrl: 'https://canva.link/nbyv16bampq52g3',
         category: 'C10SAT'
     },
     {
@@ -343,7 +345,7 @@ const channels = [
         id: 'r-plus-massia',
         name: 'R+ Massia',
         number: '0018',
-        logo: 'https://up6.cc/2026/12/179788889192931.jpeg',
+        logo: 'https://up6.cc/2026/12/179795227688651.jpeg',
         streamUrl: 'https://canva.link/i0honbm8owa1r2q',
         category: 'C10SAT'
     },
@@ -5082,9 +5084,17 @@ const series = [
                     {
                         episodeNumber: 18,
                         title: 'voices_s1e18_title',
-                        streamUrl: 'https://files.catbox.moe/0h9ca0.mp4',
+                        streamUrl: 'https://files.catbox.moe/o605eq.mp4',
                         thumbnailUrl: 'https://up6.cc/2026/12/179787016467561.jpeg',
                         description: 'voices_s1e18_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 19,
+                        title: 'voices_s1e19_title',
+                        streamUrl: 'https://files.catbox.moe/dfz0g6.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179791069789641.jpeg',
+                        description: 'voices_s1e19_desc',
                         ageRating: 12
                     }
                 ]
@@ -22423,6 +22433,25 @@ function getOtherChannels() {
         ...baseOther.slice(18)
     ];
 }
+const C10SAT_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
+const C10SAT_VONIX_IDS = [
+    'vonix-1',
+    'vonix-2x2',
+    'vonix-7',
+    'vonix-comedy',
+    'vonix-drama'
+];
+const C10SAT_VONIX_SET = new Set(C10SAT_VONIX_IDS);
+function getC10SatChannels() {
+    const base = channels.filter((c)=>c.category === 'C10SAT' && !C10SAT_REMOVED_SET.has(c.id));
+    const vonix = C10SAT_VONIX_IDS.map((id)=>base.find((c)=>c.id === id)).filter((c)=>Boolean(c));
+    const rest = base.filter((c)=>!C10SAT_VONIX_SET.has(c.id));
+    return [
+        ...rest.slice(0, 43),
+        ...vonix,
+        ...rest.slice(43)
+    ];
+}
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
     __turbopack_context__.k.registerExports(__turbopack_context__.m, globalThis.$RefreshHelpers$);
 }
@@ -22742,7 +22771,6 @@ var _s = __turbopack_context__.k.signature();
 ;
 const FAVORITES_KEY = 'favorite_channels';
 const CONTEXT_KEY = 'browsing_category_context';
-const C10_REMOVED_SET = new Set(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["C10SAT_REMOVED_CHANNEL_IDS"]);
 const ChannelItemSkeleton = ()=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
         className: "flex items-center gap-3 p-3",
         children: [
@@ -22750,7 +22778,7 @@ const ChannelItemSkeleton = ()=>/*#__PURE__*/ (0, __TURBOPACK__imported__module_
                 className: "h-10 w-16 rounded-md flex-shrink-0"
             }, void 0, false, {
                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                lineNumber: 27,
+                lineNumber: 26,
                 columnNumber: 9
             }, ("TURBOPACK compile-time value", void 0)),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -22760,26 +22788,26 @@ const ChannelItemSkeleton = ()=>/*#__PURE__*/ (0, __TURBOPACK__imported__module_
                         className: "h-4 w-full"
                     }, void 0, false, {
                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                        lineNumber: 29,
+                        lineNumber: 28,
                         columnNumber: 13
                     }, ("TURBOPACK compile-time value", void 0)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$skeleton$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Skeleton"], {
                         className: "h-3 w-1/2"
                     }, void 0, false, {
                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                        lineNumber: 30,
+                        lineNumber: 29,
                         columnNumber: 13
                     }, ("TURBOPACK compile-time value", void 0))
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                lineNumber: 28,
+                lineNumber: 27,
                 columnNumber: 9
             }, ("TURBOPACK compile-time value", void 0))
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/channels-sidebar.tsx",
-        lineNumber: 26,
+        lineNumber: 25,
         columnNumber: 5
     }, ("TURBOPACK compile-time value", void 0));
 _c = ChannelItemSkeleton;
@@ -22860,7 +22888,9 @@ function ChannelsSidebar(param) {
                     initialCat = 'other';
                 } else if (context === 'yiv' && ((currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'C10SAT' || (currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'Yiv')) {
                     initialCat = 'yiv';
-                } else if (context === 'c10sat' && (currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'C10SAT' && !C10_REMOVED_SET.has(currentChannelId)) {
+                } else if (context === 'c10sat' && (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getC10SatChannels"])().some({
+                    "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
+                }["ChannelsSidebar.useEffect"])) {
                     initialCat = 'c10sat';
                 } else if (context === 'all') {
                     initialCat = 'all';
@@ -22869,7 +22899,9 @@ function ChannelsSidebar(param) {
                     if (favs.has(currentChannelId)) initialCat = 'favorites';
                     else if ((currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'OUR_CHANNELS') initialCat = 'our-channels';
                     else if ((currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'OTHER') initialCat = 'other';
-                    else if ((currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'C10SAT' && !C10_REMOVED_SET.has(currentChannelId)) initialCat = 'c10sat';
+                    else if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getC10SatChannels"])().some({
+                        "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
+                    }["ChannelsSidebar.useEffect"])) initialCat = 'c10sat';
                     else initialCat = 'all';
                 }
                 setSelectedCategory(initialCat);
@@ -22954,9 +22986,7 @@ function ChannelsSidebar(param) {
                 }["ChannelsSidebar.useMemo[filteredChannels]"]);
             }
             if (selectedCategory === 'c10sat') {
-                return __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["channels"].filter({
-                    "ChannelsSidebar.useMemo[filteredChannels]": (channel)=>channel.category === 'C10SAT' && !C10_REMOVED_SET.has(channel.id)
-                }["ChannelsSidebar.useMemo[filteredChannels]"]);
+                return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getC10SatChannels"])();
             }
             // "All" excludes specific internal categories if they shouldn't mix
             return __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["channels"].filter({
@@ -22995,7 +23025,7 @@ function ChannelsSidebar(param) {
             if (index !== -1) return (index + 1).toString().padStart(4, '0');
         }
         if (selectedCategory === 'c10sat' && channel.category === 'C10SAT') {
-            const c10Channels = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["channels"].filter((c)=>c.category === 'C10SAT' && !C10_REMOVED_SET.has(c.id));
+            const c10Channels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getC10SatChannels"])();
             const index = c10Channels.findIndex((c)=>c.id === channel.id);
             if (index !== -1) return (index + 1).toString().padStart(4, '0');
         }
@@ -23013,7 +23043,7 @@ function ChannelsSidebar(param) {
                     children: t('categories')
                 }, void 0, false, {
                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                    lineNumber: 188,
+                    lineNumber: 187,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23038,13 +23068,13 @@ function ChannelsSidebar(param) {
                                                         className: "h-5 w-5 text-red-500 fill-current"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 211,
+                                                        lineNumber: 210,
                                                         columnNumber: 41
                                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(category.icon, {
                                                         className: "h-5 w-5 text-primary"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 212,
+                                                        lineNumber: 211,
                                                         columnNumber: 41
                                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "relative w-full h-full p-1",
@@ -23055,17 +23085,17 @@ function ChannelsSidebar(param) {
                                                             className: "object-contain"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                            lineNumber: 215,
+                                                            lineNumber: 214,
                                                             columnNumber: 41
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 214,
+                                                        lineNumber: 213,
                                                         columnNumber: 37
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                    lineNumber: 208,
+                                                    lineNumber: 207,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23073,28 +23103,28 @@ function ChannelsSidebar(param) {
                                                     children: category.name
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                    lineNumber: 219,
+                                                    lineNumber: 218,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, category.id, true, {
                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                            lineNumber: 197,
+                                            lineNumber: 196,
                                             columnNumber: 25
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                    lineNumber: 195,
+                                    lineNumber: 194,
                                     columnNumber: 17
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                lineNumber: 194,
+                                lineNumber: 193,
                                 columnNumber: 16
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                            lineNumber: 193,
+                            lineNumber: 192,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23107,12 +23137,12 @@ function ChannelsSidebar(param) {
                                         length: 8
                                     }).map((_, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(ChannelItemSkeleton, {}, index, false, {
                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                            lineNumber: 236,
+                                            lineNumber: 235,
                                             columnNumber: 74
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                    lineNumber: 235,
+                                    lineNumber: 234,
                                     columnNumber: 25
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "flex flex-col py-2",
@@ -23132,12 +23162,12 @@ function ChannelsSidebar(param) {
                                                             className: "object-cover"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                            lineNumber: 252,
+                                                            lineNumber: 251,
                                                             columnNumber: 41
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 251,
+                                                        lineNumber: 250,
                                                         columnNumber: 37
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23148,7 +23178,7 @@ function ChannelsSidebar(param) {
                                                                 children: channel.name
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                                lineNumber: 258,
+                                                                lineNumber: 257,
                                                                 columnNumber: 41
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -23156,19 +23186,19 @@ function ChannelsSidebar(param) {
                                                                 children: getChannelSubtitle(channel)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                                lineNumber: 259,
+                                                                lineNumber: 258,
                                                                 columnNumber: 41
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 254,
+                                                        lineNumber: 253,
                                                         columnNumber: 37
                                                     }, this)
                                                 ]
                                             }, channel.id, true, {
                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                lineNumber: 241,
+                                                lineNumber: 240,
                                                 columnNumber: 33
                                             }, this)),
                                         !loadingCategory && filteredChannels.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23180,7 +23210,7 @@ function ChannelsSidebar(param) {
                                                         children: t('noFavoriteChannels')
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 269,
+                                                        lineNumber: 268,
                                                         columnNumber: 41
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -23188,7 +23218,7 @@ function ChannelsSidebar(param) {
                                                         children: t('addFavoriteChannels')
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 270,
+                                                        lineNumber: 269,
                                                         columnNumber: 41
                                                     }, this)
                                                 ]
@@ -23197,45 +23227,45 @@ function ChannelsSidebar(param) {
                                                 children: t('noResultsFound')
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                lineNumber: 273,
+                                                lineNumber: 272,
                                                 columnNumber: 41
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                            lineNumber: 266,
+                                            lineNumber: 265,
                                             columnNumber: 33
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                    lineNumber: 239,
+                                    lineNumber: 238,
                                     columnNumber: 25
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                lineNumber: 233,
+                                lineNumber: 232,
                                 columnNumber: 17
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                            lineNumber: 232,
+                            lineNumber: 231,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                    lineNumber: 190,
+                    lineNumber: 189,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/channels-sidebar.tsx",
-            lineNumber: 184,
+            lineNumber: 183,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/channels-sidebar.tsx",
-        lineNumber: 183,
+        lineNumber: 182,
         columnNumber: 5
     }, this);
 }
@@ -24058,7 +24088,6 @@ var _s = __turbopack_context__.k.signature();
 ;
 ;
 const CONTEXT_KEY = 'browsing_category_context';
-const C10_REMOVED_SET = new Set(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["C10SAT_REMOVED_CHANNEL_IDS"]);
 function ChannelPlayerPage() {
     _s();
     const params = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$navigation$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useParams"])();
@@ -24203,8 +24232,8 @@ function ChannelPlayerPage() {
             if (index !== -1) return (index + 1).toString().padStart(4, '0');
         }
         // 4. If browsing context was C10SAT, use C10SAT localized renumbering
-        if (context === 'c10sat' && channel.category === 'C10SAT' && !C10_REMOVED_SET.has(channel.id)) {
-            const c10Channels = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["channels"].filter((c)=>c.category === 'C10SAT' && !C10_REMOVED_SET.has(c.id));
+        if (context === 'c10sat' && channel.category === 'C10SAT') {
+            const c10Channels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getC10SatChannels"])();
             const index = c10Channels.findIndex((c)=>c.id === channel.id);
             if (index !== -1) return (index + 1).toString().padStart(4, '0');
         }
@@ -24223,7 +24252,7 @@ function ChannelPlayerPage() {
                         hideControls: isOurChannel
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                        lineNumber: 182,
+                        lineNumber: 181,
                         columnNumber: 13
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("iframe", {
                         src: streamUrl,
@@ -24234,7 +24263,7 @@ function ChannelPlayerPage() {
                         allowFullScreen: true
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                        lineNumber: 188,
+                        lineNumber: 187,
                         columnNumber: 13
                     }, this)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24247,12 +24276,12 @@ function ChannelPlayerPage() {
                                     className: "h-6 w-6"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                    lineNumber: 205,
+                                    lineNumber: 204,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                lineNumber: 204,
+                                lineNumber: 203,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24267,7 +24296,7 @@ function ChannelPlayerPage() {
                                                 children: currentChannel.name
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                                lineNumber: 213,
+                                                lineNumber: 212,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24275,13 +24304,13 @@ function ChannelPlayerPage() {
                                                 children: getLocalizedChannelNumber(currentChannel)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                                lineNumber: 214,
+                                                lineNumber: 213,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                        lineNumber: 212,
+                                        lineNumber: 211,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24293,30 +24322,30 @@ function ChannelPlayerPage() {
                                             className: "object-cover"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                            lineNumber: 217,
+                                            lineNumber: 216,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                        lineNumber: 216,
+                                        lineNumber: 215,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                lineNumber: 208,
+                                lineNumber: 207,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                        lineNumber: 199,
+                        lineNumber: 198,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                lineNumber: 175,
+                lineNumber: 174,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$channels$2d$sidebar$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -24325,7 +24354,7 @@ function ChannelPlayerPage() {
                 currentChannelId: currentChannel.id
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                lineNumber: 222,
+                lineNumber: 221,
                 columnNumber: 7
             }, this)
         ]

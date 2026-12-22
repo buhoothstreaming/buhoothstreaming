@@ -660,6 +660,8 @@ __turbopack_context__.s([
     ()=>adVideos,
     "channels",
     ()=>channels,
+    "getC10SatChannels",
+    ()=>getC10SatChannels,
     "getOtherChannels",
     ()=>getOtherChannels,
     "movies",
@@ -23082,6 +23084,25 @@ function getOtherChannels() {
         ...baseOther.slice(18)
     ];
 }
+const C10SAT_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
+const C10SAT_VONIX_IDS = [
+    'vonix-1',
+    'vonix-2x2',
+    'vonix-7',
+    'vonix-comedy',
+    'vonix-drama'
+];
+const C10SAT_VONIX_SET = new Set(C10SAT_VONIX_IDS);
+function getC10SatChannels() {
+    const base = channels.filter((c)=>c.category === 'C10SAT' && !C10SAT_REMOVED_SET.has(c.id));
+    const vonix = C10SAT_VONIX_IDS.map((id)=>base.find((c)=>c.id === id)).filter((c)=>Boolean(c));
+    const rest = base.filter((c)=>!C10SAT_VONIX_SET.has(c.id));
+    return [
+        ...rest.slice(0, 43),
+        ...vonix,
+        ...rest.slice(43)
+    ];
+}
 }),
 "[project]/src/components/ui/separator.tsx [app-ssr] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
@@ -23405,7 +23426,7 @@ const SERIES_PAGE_CHIPS = [
     },
     {
         id: 'verta',
-        staticLabel: 'Verta',
+        staticLabel: 'Viva',
         numbered: true
     },
     {
@@ -23621,7 +23642,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$navigation$2d$
 ;
 const FAVORITES_KEY = 'favorite_channels';
 const CONTEXT_KEY = 'browsing_category_context';
-const C10_REMOVED_SET = new Set(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["C10SAT_REMOVED_CHANNEL_IDS"]);
 function ChannelsPage() {
     const { t } = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$contexts$2f$language$2d$context$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useLanguage"])();
     const categories = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useMemo"])(()=>{
@@ -23683,7 +23703,7 @@ function ChannelsPage() {
             return __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["channels"].filter((channel)=>channel.category === 'C10SAT' || channel.category === 'Yiv');
         }
         if (activeCategoryId === 'c10sat') {
-            return __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["channels"].filter((channel)=>channel.category === 'C10SAT' && !C10_REMOVED_SET.has(channel.id));
+            return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getC10SatChannels"])();
         }
         return __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["channels"].filter((channel)=>channel.category !== 'OUR_CHANNELS');
     }, [
@@ -23713,7 +23733,7 @@ function ChannelsPage() {
             if (index !== -1) return (index + 1).toString().padStart(4, '0');
         }
         if (activeCategoryId === 'c10sat' && channel.category === 'C10SAT') {
-            const c10Channels = __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["channels"].filter((c)=>c.category === 'C10SAT' && !C10_REMOVED_SET.has(c.id));
+            const c10Channels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["getC10SatChannels"])();
             const index = c10Channels.findIndex((c)=>c.id === channel.id);
             if (index !== -1) return (index + 1).toString().padStart(4, '0');
         }
@@ -23724,7 +23744,7 @@ function ChannelsPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/channels/page.tsx",
-                lineNumber: 121,
+                lineNumber: 120,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23740,23 +23760,23 @@ function ChannelsPage() {
                                 children: cat.label
                             }, cat.id, false, {
                                 fileName: "[project]/src/app/(main)/channels/page.tsx",
-                                lineNumber: 125,
+                                lineNumber: 124,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/channels/page.tsx",
-                        lineNumber: 123,
+                        lineNumber: 122,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/channels/page.tsx",
-                        lineNumber: 140,
+                        lineNumber: 139,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/channels/page.tsx",
-                lineNumber: 122,
+                lineNumber: 121,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23767,7 +23787,7 @@ function ChannelsPage() {
                         type: "channel"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/channels/page.tsx",
-                        lineNumber: 145,
+                        lineNumber: 144,
                         columnNumber: 15
                     }, this)) : displayedChannels.map((channel)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$content$2d$card$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {
                         id: channel.id,
@@ -23779,12 +23799,12 @@ function ChannelsPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, channel.id, false, {
                         fileName: "[project]/src/app/(main)/channels/page.tsx",
-                        lineNumber: 148,
+                        lineNumber: 147,
                         columnNumber: 15
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/channels/page.tsx",
-                lineNumber: 142,
+                lineNumber: 141,
                 columnNumber: 7
             }, this),
             !loading && displayedChannels.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23795,14 +23815,14 @@ function ChannelsPage() {
                             children: t('noFavoriteChannels')
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/channels/page.tsx",
-                            lineNumber: 164,
+                            lineNumber: 163,
                             columnNumber: 15
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                             children: t('addFavoriteChannels')
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/channels/page.tsx",
-                            lineNumber: 165,
+                            lineNumber: 164,
                             columnNumber: 15
                         }, this)
                     ]
@@ -23810,18 +23830,18 @@ function ChannelsPage() {
                     children: "No channels in this category."
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/channels/page.tsx",
-                    lineNumber: 168,
+                    lineNumber: 167,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/channels/page.tsx",
-                lineNumber: 161,
+                lineNumber: 160,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/channels/page.tsx",
-        lineNumber: 120,
+        lineNumber: 119,
         columnNumber: 5
     }, this);
 }

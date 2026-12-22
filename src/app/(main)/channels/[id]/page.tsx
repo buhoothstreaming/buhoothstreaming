@@ -1,6 +1,6 @@
 'use client'
 
-import { channels, C10SAT_REMOVED_CHANNEL_IDS, getOtherChannels } from '@/lib/data';
+import { channels, getOtherChannels, getC10SatChannels } from '@/lib/data';
 import { notFound, useParams, useRouter } from 'next/navigation';
 import { useLanguage } from '@/contexts/language-context';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
@@ -11,7 +11,6 @@ import ChannelsSidebar from '@/components/channels-sidebar';
 import CustomVideoPlayer from '@/components/custom-video-player';
 
 const CONTEXT_KEY = 'browsing_category_context';
-const C10_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
 
 export default function ChannelPlayerPage() {
   const params = useParams<{ id: string }>();
@@ -161,8 +160,8 @@ export default function ChannelPlayerPage() {
     }
 
     // 4. If browsing context was C10SAT, use C10SAT localized renumbering
-    if (context === 'c10sat' && channel.category === 'C10SAT' && !C10_REMOVED_SET.has(channel.id)) {
-        const c10Channels = channels.filter(c => c.category === 'C10SAT' && !C10_REMOVED_SET.has(c.id));
+    if (context === 'c10sat' && channel.category === 'C10SAT') {
+        const c10Channels = getC10SatChannels();
         const index = c10Channels.findIndex(c => c.id === channel.id);
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }

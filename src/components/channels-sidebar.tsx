@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
-import { channels, C10SAT_REMOVED_CHANNEL_IDS, getOtherChannels } from '@/lib/data';
+import { channels, getOtherChannels, getC10SatChannels } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import SafeImage from '@/components/safe-image';
 import { useRouter } from 'next/navigation';
@@ -20,7 +20,6 @@ interface ChannelsSidebarProps {
 
 const FAVORITES_KEY = 'favorite_channels';
 const CONTEXT_KEY = 'browsing_category_context';
-const C10_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
 
 const ChannelItemSkeleton = () => (
     <div className="flex items-center gap-3 p-3">
@@ -75,7 +74,7 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
         initialCat = 'other';
       } else if (context === 'yiv' && (currentChannel?.category === 'C10SAT' || currentChannel?.category === 'Yiv')) {
         initialCat = 'yiv';
-      } else if (context === 'c10sat' && currentChannel?.category === 'C10SAT' && !C10_REMOVED_SET.has(currentChannelId)) {
+      } else if (context === 'c10sat' && getC10SatChannels().some(c => c.id === currentChannelId)) {
         initialCat = 'c10sat';
       } else if (context === 'all') {
         initialCat = 'all';
@@ -84,7 +83,7 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
         if (favs.has(currentChannelId)) initialCat = 'favorites';
         else if (currentChannel?.category === 'OUR_CHANNELS') initialCat = 'our-channels';
         else if (currentChannel?.category === 'OTHER') initialCat = 'other';
-        else if (currentChannel?.category === 'C10SAT' && !C10_REMOVED_SET.has(currentChannelId)) initialCat = 'c10sat';
+        else if (getC10SatChannels().some(c => c.id === currentChannelId)) initialCat = 'c10sat';
         else initialCat = 'all';
       }
 
@@ -136,7 +135,7 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
         return channels.filter(channel => channel.category === 'C10SAT' || channel.category === 'Yiv');
     }
     if (selectedCategory === 'c10sat') {
-        return channels.filter(channel => channel.category === 'C10SAT' && !C10_REMOVED_SET.has(channel.id));
+        return getC10SatChannels();
     }
     // "All" excludes specific internal categories if they shouldn't mix
     return channels.filter(channel => channel.category !== 'OUR_CHANNELS');
@@ -172,7 +171,7 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }
     if (selectedCategory === 'c10sat' && channel.category === 'C10SAT') {
-        const c10Channels = channels.filter(c => c.category === 'C10SAT' && !C10_REMOVED_SET.has(c.id));
+        const c10Channels = getC10SatChannels();
         const index = c10Channels.findIndex(c => c.id === channel.id);
         if (index !== -1) return (index + 1).toString().padStart(4, '0');
     }

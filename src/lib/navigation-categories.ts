@@ -56,7 +56,7 @@ export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'd-television', staticLabel: 'D Television', numbered: true },
   { id: '4entertainment', staticLabel: '4Entertainment', numbered: true },
   { id: 'r-plus', staticLabel: 'R+', numbered: true },
-  { id: 'verta', staticLabel: 'Verta', numbered: true },
+  { id: 'verta', staticLabel: 'Viva', numbered: true },
   { id: 'kidztoonz', staticLabel: 'KidzToonz', numbered: true },
   { id: 'virginsone', staticLabel: 'VirginsOne', numbered: true },
   { id: 'netflix', staticLabel: 'Netflix', numbered: true },
