@@ -1,5 +1,4 @@
 {
-  "/(main)/series/[id]/page": "app/(main)/series/[id]/page.js",
-  "/(main)/series/[id]/play/page": "app/(main)/series/[id]/play/page.js",
+  "/(main)/channels/page": "app/(main)/channels/page.js",
   "/page": "app/page.js"
 }

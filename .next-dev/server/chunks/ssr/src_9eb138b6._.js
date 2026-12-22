@@ -848,19 +848,19 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'al-thania-iraq',
-        name: 'Al-Thania Iraq',
+        id: 'd-television',
+        name: 'D Television',
         number: '0001',
-        logo: 'https://g.top4top.io/p_390446isv2.png',
-        streamUrl: 'https://canva.link/yzbgsupppqr5zab',
+        logo: 'https://up6.cc/2026/12/17979528653481.jpg',
+        streamUrl: 'https://canva.link/8qxdmv7tgitgrb5',
         category: 'C10SAT'
     },
     {
-        id: 'verta-channel',
-        name: 'Verta',
+        id: 'al-thania-iraq',
+        name: 'Al-Thania Iraq',
         number: '0002',
-        logo: 'https://up6.cc/2026/12/179788872696911.png',
-        streamUrl: 'https://canva.link/nbyv16bampq52g3',
+        logo: 'https://up6.cc/2026/12/179795297839771.png',
+        streamUrl: 'https://canva.link/yzbgsupppqr5zab',
         category: 'C10SAT'
     },
     {
@@ -907,17 +907,9 @@ const channels = [
         category: 'C10SAT'
     },
     {
-        id: 'd-television',
-        name: 'D Television',
-        number: '0008',
-        logo: 'https://f.top4top.io/p_39045kpcg1.jpeg',
-        streamUrl: 'https://canva.link/8qxdmv7tgitgrb5',
-        category: 'C10SAT'
-    },
-    {
         id: 'kineko-tv-ms',
         name: 'Kineko TV MS',
-        number: '0009',
+        number: '0008',
         logo: 'https://k.top4top.io/p_3692d1e1x2.jpg',
         streamUrl: 'https://drive.google.com/file/d/1-dsX5xcp2zl_e_eLcgMWMeXXt-m6XlBl/view?usp=drive_link',
         category: 'C10SAT'
@@ -925,7 +917,7 @@ const channels = [
     {
         id: 'mora-tv',
         name: 'Mora TV',
-        number: '0010',
+        number: '0009',
         logo: 'https://l.top4top.io/p_3692sw9w63.jpg',
         streamUrl: 'https://drive.google.com/file/d/1Cxzjc_66r_uucRrDNpEWjVzUXzJaaG01/view?usp=drive_link',
         category: 'C10SAT'
@@ -933,7 +925,7 @@ const channels = [
     {
         id: 'star-rouge-tv',
         name: 'Star Rouge TV',
-        number: '0011',
+        number: '0010',
         logo: 'https://i.top4top.io/p_3826d1yjn2.jpg',
         streamUrl: 'https://h.top4top.io/m_3826jrlk71.mp4',
         category: 'C10SAT'
@@ -941,7 +933,7 @@ const channels = [
     {
         id: 'gizmo',
         name: 'Gizmo',
-        number: '0012',
+        number: '0011',
         logo: 'https://j.top4top.io/p_3826i0xy31.jpg',
         streamUrl: 'https://l.top4top.io/m_3826f33n82.mp4',
         category: 'C10SAT'
@@ -949,13 +941,21 @@ const channels = [
     {
         id: 'cinema-al-shabab',
         name: 'Cinema Al-Shabab',
-        number: '0013',
+        number: '0012',
         logo: 'https://b.top4top.io/p_3826jgion1.png',
         streamUrl: [
             'https://canva.link/6z2rqkj4vlhbnx2',
             'https://canva.link/38jcyp0h0eot0vh',
             'https://canva.link/s57jrlq4j3v1qkg'
         ],
+        category: 'C10SAT'
+    },
+    {
+        id: 'verta-channel',
+        name: 'Verta',
+        number: '0013',
+        logo: 'https://up6.cc/2026/12/179795316023251.png',
+        streamUrl: 'https://canva.link/nbyv16bampq52g3',
         category: 'C10SAT'
     },
     {
@@ -994,7 +994,7 @@ const channels = [
         id: 'r-plus-massia',
         name: 'R+ Massia',
         number: '0018',
-        logo: 'https://up6.cc/2026/12/179788889192931.jpeg',
+        logo: 'https://up6.cc/2026/12/179795227688651.jpeg',
         streamUrl: 'https://canva.link/i0honbm8owa1r2q',
         category: 'C10SAT'
     },
@@ -5733,9 +5733,17 @@ const series = [
                     {
                         episodeNumber: 18,
                         title: 'voices_s1e18_title',
-                        streamUrl: 'https://files.catbox.moe/0h9ca0.mp4',
+                        streamUrl: 'https://files.catbox.moe/o605eq.mp4',
                         thumbnailUrl: 'https://up6.cc/2026/12/179787016467561.jpeg',
                         description: 'voices_s1e18_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 19,
+                        title: 'voices_s1e19_title',
+                        streamUrl: 'https://files.catbox.moe/dfz0g6.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179791069789641.jpeg',
+                        description: 'voices_s1e19_desc',
                         ageRating: 12
                     }
                 ]
