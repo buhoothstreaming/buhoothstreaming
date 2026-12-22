@@ -3319,9 +3319,17 @@ export const series: Series[] = [
           {
             episodeNumber: 18,
             title: 'voices_s1e18_title',
-            streamUrl: 'https://files.catbox.moe/0h9ca0.mp4',
+            streamUrl: 'https://files.catbox.moe/o605eq.mp4',
             thumbnailUrl: 'https://up6.cc/2026/12/179787016467561.jpeg',
             description: 'voices_s1e18_desc',
+            ageRating: 12,
+          },
+          {
+            episodeNumber: 19,
+            title: 'voices_s1e19_title',
+            streamUrl: 'https://files.catbox.moe/dfz0g6.mp4',
+            thumbnailUrl: 'https://up6.cc/2026/12/179791069789641.jpeg',
+            description: 'voices_s1e19_desc',
             ageRating: 12,
           }
         ]
