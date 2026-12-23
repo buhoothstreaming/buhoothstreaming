@@ -9,6 +9,8 @@ __turbopack_context__.s([
     ()=>adVideos,
     "channels",
     ()=>channels,
+    "getC10SatChannels",
+    ()=>getC10SatChannels,
     "getOtherChannels",
     ()=>getOtherChannels,
     "movies",
@@ -197,19 +199,19 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'al-thania-iraq',
-        name: 'Al-Thania Iraq',
+        id: 'd-television',
+        name: 'D Television',
         number: '0001',
-        logo: 'https://g.top4top.io/p_390446isv2.png',
-        streamUrl: 'https://canva.link/yzbgsupppqr5zab',
+        logo: 'https://up6.cc/2026/12/17979528653481.jpg',
+        streamUrl: 'https://canva.link/8qxdmv7tgitgrb5',
         category: 'C10SAT'
     },
     {
-        id: 'verta-channel',
-        name: 'Verta',
+        id: 'al-thania-iraq',
+        name: 'Al-Thania Iraq',
         number: '0002',
-        logo: 'https://up6.cc/2026/12/179788872696911.png',
-        streamUrl: 'https://canva.link/nbyv16bampq52g3',
+        logo: 'https://up6.cc/2026/12/179795297839771.png',
+        streamUrl: 'https://canva.link/yzbgsupppqr5zab',
         category: 'C10SAT'
     },
     {
@@ -235,7 +237,8 @@ const channels = [
         logo: 'https://up6.cc/2026/12/179788840656061.png',
         streamUrl: [
             'https://canva.link/jk4ov3dxrmea2an',
-            'https://canva.link/ulloxf8ty840fs5'
+            'https://canva.link/ulloxf8ty840fs5',
+            'https://canva.link/ctlffms96unqewm'
         ],
         category: 'C10SAT'
     },
@@ -256,17 +259,9 @@ const channels = [
         category: 'C10SAT'
     },
     {
-        id: 'd-television',
-        name: 'D Television',
-        number: '0008',
-        logo: 'https://f.top4top.io/p_39045kpcg1.jpeg',
-        streamUrl: 'https://canva.link/8qxdmv7tgitgrb5',
-        category: 'C10SAT'
-    },
-    {
         id: 'kineko-tv-ms',
         name: 'Kineko TV MS',
-        number: '0009',
+        number: '0008',
         logo: 'https://k.top4top.io/p_3692d1e1x2.jpg',
         streamUrl: 'https://drive.google.com/file/d/1-dsX5xcp2zl_e_eLcgMWMeXXt-m6XlBl/view?usp=drive_link',
         category: 'C10SAT'
@@ -274,7 +269,7 @@ const channels = [
     {
         id: 'mora-tv',
         name: 'Mora TV',
-        number: '0010',
+        number: '0009',
         logo: 'https://l.top4top.io/p_3692sw9w63.jpg',
         streamUrl: 'https://drive.google.com/file/d/1Cxzjc_66r_uucRrDNpEWjVzUXzJaaG01/view?usp=drive_link',
         category: 'C10SAT'
@@ -282,7 +277,7 @@ const channels = [
     {
         id: 'star-rouge-tv',
         name: 'Star Rouge TV',
-        number: '0011',
+        number: '0010',
         logo: 'https://i.top4top.io/p_3826d1yjn2.jpg',
         streamUrl: 'https://h.top4top.io/m_3826jrlk71.mp4',
         category: 'C10SAT'
@@ -290,7 +285,7 @@ const channels = [
     {
         id: 'gizmo',
         name: 'Gizmo',
-        number: '0012',
+        number: '0011',
         logo: 'https://j.top4top.io/p_3826i0xy31.jpg',
         streamUrl: 'https://l.top4top.io/m_3826f33n82.mp4',
         category: 'C10SAT'
@@ -298,12 +293,23 @@ const channels = [
     {
         id: 'cinema-al-shabab',
         name: 'Cinema Al-Shabab',
-        number: '0013',
+        number: '0012',
         logo: 'https://b.top4top.io/p_3826jgion1.png',
         streamUrl: [
             'https://canva.link/6z2rqkj4vlhbnx2',
             'https://canva.link/38jcyp0h0eot0vh',
             'https://canva.link/s57jrlq4j3v1qkg'
+        ],
+        category: 'C10SAT'
+    },
+    {
+        id: 'verta-channel',
+        name: 'Verta',
+        number: '0013',
+        logo: 'https://up6.cc/2026/12/179795316023251.png',
+        streamUrl: [
+            'https://canva.link/nbyv16bampq52g3',
+            'https://canva.link/nw1kiezgiluumop'
         ],
         category: 'C10SAT'
     },
@@ -343,7 +349,7 @@ const channels = [
         id: 'r-plus-massia',
         name: 'R+ Massia',
         number: '0018',
-        logo: 'https://up6.cc/2026/12/179788889192931.jpeg',
+        logo: 'https://up6.cc/2026/12/179795227688651.jpeg',
         streamUrl: 'https://canva.link/i0honbm8owa1r2q',
         category: 'C10SAT'
     },
@@ -1460,6 +1466,14 @@ const channels = [
         number: '0157',
         logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
         streamUrl: 'https://canva.link/248w38aluzv0s5g',
+        category: 'C10SAT'
+    },
+    {
+        id: 'on-music-tv',
+        name: 'ON Music TV',
+        number: '0158',
+        logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
+        streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
         category: 'C10SAT'
     }
 ];
@@ -3906,6 +3920,210 @@ const movies = [
         ],
         streamUrl: 'https://canva.link/lzioj896zpqervc',
         audioTracks: [],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone',
+        title: 'homeAloneTitle',
+        year: 1990,
+        posterUrl: 'https://up6.cc/2026/12/179796563230641.jpg',
+        ageRating: 7,
+        rating: 7.7,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlonePlot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/8nodma3u9fm2',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-2',
+        title: 'homeAlone2Title',
+        year: 1992,
+        posterUrl: 'https://up6.cc/2026/12/179796563233782.jpg',
+        ageRating: 7,
+        rating: 6.9,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlone2Plot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/cwymxe9o4x54',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-3',
+        title: 'homeAlone3Title',
+        year: 1997,
+        posterUrl: 'https://up6.cc/2026/12/179796563234673.jpg',
+        ageRating: 7,
+        rating: 4.6,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlone3Plot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/mrzxf8556vyk',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-4',
+        title: 'homeAlone4Title',
+        year: 2002,
+        posterUrl: 'https://up6.cc/2026/12/179796600183951.jpg',
+        ageRating: 7,
+        rating: 2.6,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlone4Plot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/0pm1wr0r1av7',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-the-holiday-heist',
+        title: 'homeAloneTheHolidayHeistTitle',
+        year: 2012,
+        posterUrl: 'https://up6.cc/2026/12/179796616816171.jpg',
+        ageRating: 7,
+        rating: 3.5,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAloneTheHolidayHeistPlot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://w.aflamy.pro/albaplayer/home-alone-the-holiday-heist-2012',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-sweet-home-alone',
+        title: 'homeSweetHomeAloneTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179796627991871.jpg',
+        ageRating: 7,
+        rating: 3.6,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeSweetHomeAlonePlot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://w.aflamy.pro/albaplayer/home-sweet-home-alone-2021',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'yomyat-oka-wal-iphone',
+        title: 'yomyatOkaWalIphoneTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/17979682060321.jpg',
+        ageRating: 16,
+        rating: 7.4,
+        genres: [
+            'Arabic',
+            'Adventure',
+            'Youth'
+        ],
+        description: 'yomyatOkaWalIphonePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://files.catbox.moe/ieirx9.mp4',
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'yomyat-oka-wal-playstation',
+        title: 'yomyatOkaWalPlaystationTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179796820606662.jpeg',
+        ageRating: 12,
+        rating: 7.2,
+        genres: [
+            'Arabic',
+            'Adventure',
+            'Youth'
+        ],
+        description: 'yomyatOkaWalPlaystationPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://files.catbox.moe/0ewfuw.mp4',
+        audioTracks: [
+            'Arabic'
+        ],
         subtitleTracks: []
     }
 ];
@@ -22359,6 +22577,97 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'first-love',
+        title: 'firstLoveTitle',
+        year: '2022',
+        posterUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+        ageRating: 18,
+        rating: 8.4,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'firstLovePlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Drama Series',
+            'مسلسلات درامية',
+            'Romantic Series',
+            'مسلسلات رومانسية',
+            'Japanese Series',
+            'مسلسلات يابانية',
+            'Adult Content'
+        ],
+        audioTracks: [
+            'Japanese'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDZAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDdAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDhAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDlAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTFAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTJAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTNAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTRAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -22429,6 +22738,25 @@ function getOtherChannels() {
         ...baseOther.slice(0, 18),
         ...extra,
         ...baseOther.slice(18)
+    ];
+}
+const C10SAT_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
+const C10SAT_VONIX_IDS = [
+    'vonix-1',
+    'vonix-2x2',
+    'vonix-7',
+    'vonix-comedy',
+    'vonix-drama'
+];
+const C10SAT_VONIX_SET = new Set(C10SAT_VONIX_IDS);
+function getC10SatChannels() {
+    const base = channels.filter((c)=>c.category === 'C10SAT' && !C10SAT_REMOVED_SET.has(c.id));
+    const vonix = C10SAT_VONIX_IDS.map((id)=>base.find((c)=>c.id === id)).filter((c)=>Boolean(c));
+    const rest = base.filter((c)=>!C10SAT_VONIX_SET.has(c.id));
+    return [
+        ...rest.slice(0, 43),
+        ...vonix,
+        ...rest.slice(43)
     ];
 }
 }),

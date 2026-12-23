@@ -237,7 +237,8 @@ const channels = [
         logo: 'https://up6.cc/2026/12/179788840656061.png',
         streamUrl: [
             'https://canva.link/jk4ov3dxrmea2an',
-            'https://canva.link/ulloxf8ty840fs5'
+            'https://canva.link/ulloxf8ty840fs5',
+            'https://canva.link/ctlffms96unqewm'
         ],
         category: 'C10SAT'
     },
@@ -306,7 +307,10 @@ const channels = [
         name: 'Verta',
         number: '0013',
         logo: 'https://up6.cc/2026/12/179795316023251.png',
-        streamUrl: 'https://canva.link/nbyv16bampq52g3',
+        streamUrl: [
+            'https://canva.link/nbyv16bampq52g3',
+            'https://canva.link/nw1kiezgiluumop'
+        ],
         category: 'C10SAT'
     },
     {
@@ -1462,6 +1466,14 @@ const channels = [
         number: '0157',
         logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
         streamUrl: 'https://canva.link/248w38aluzv0s5g',
+        category: 'C10SAT'
+    },
+    {
+        id: 'on-music-tv',
+        name: 'ON Music TV',
+        number: '0158',
+        logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
+        streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
         category: 'C10SAT'
     }
 ];
@@ -3908,6 +3920,210 @@ const movies = [
         ],
         streamUrl: 'https://canva.link/lzioj896zpqervc',
         audioTracks: [],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone',
+        title: 'homeAloneTitle',
+        year: 1990,
+        posterUrl: 'https://up6.cc/2026/12/179796563230641.jpg',
+        ageRating: 7,
+        rating: 7.7,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlonePlot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/8nodma3u9fm2',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-2',
+        title: 'homeAlone2Title',
+        year: 1992,
+        posterUrl: 'https://up6.cc/2026/12/179796563233782.jpg',
+        ageRating: 7,
+        rating: 6.9,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlone2Plot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/cwymxe9o4x54',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-3',
+        title: 'homeAlone3Title',
+        year: 1997,
+        posterUrl: 'https://up6.cc/2026/12/179796563234673.jpg',
+        ageRating: 7,
+        rating: 4.6,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlone3Plot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/mrzxf8556vyk',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-4',
+        title: 'homeAlone4Title',
+        year: 2002,
+        posterUrl: 'https://up6.cc/2026/12/179796600183951.jpg',
+        ageRating: 7,
+        rating: 2.6,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAlone4Plot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://hgcloud.to/e/0pm1wr0r1av7',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-alone-the-holiday-heist',
+        title: 'homeAloneTheHolidayHeistTitle',
+        year: 2012,
+        posterUrl: 'https://up6.cc/2026/12/179796616816171.jpg',
+        ageRating: 7,
+        rating: 3.5,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeAloneTheHolidayHeistPlot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://w.aflamy.pro/albaplayer/home-alone-the-holiday-heist-2012',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'home-sweet-home-alone',
+        title: 'homeSweetHomeAloneTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179796627991871.jpg',
+        ageRating: 7,
+        rating: 3.6,
+        genres: [
+            'Comedy',
+            'Family'
+        ],
+        description: 'homeSweetHomeAlonePlot',
+        category: 'أفلام العائلة',
+        subCategories: [
+            'أفلام العائلة',
+            'أفلام كوميدية',
+            'أفلام الكريسمس',
+            'Christmas Movies'
+        ],
+        streamUrl: 'https://w.aflamy.pro/albaplayer/home-sweet-home-alone-2021',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'yomyat-oka-wal-iphone',
+        title: 'yomyatOkaWalIphoneTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/17979682060321.jpg',
+        ageRating: 16,
+        rating: 7.4,
+        genres: [
+            'Arabic',
+            'Adventure',
+            'Youth'
+        ],
+        description: 'yomyatOkaWalIphonePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://files.catbox.moe/ieirx9.mp4',
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'yomyat-oka-wal-playstation',
+        title: 'yomyatOkaWalPlaystationTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179796820606662.jpeg',
+        ageRating: 12,
+        rating: 7.2,
+        genres: [
+            'Arabic',
+            'Adventure',
+            'Youth'
+        ],
+        description: 'yomyatOkaWalPlaystationPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://files.catbox.moe/0ewfuw.mp4',
+        audioTracks: [
+            'Arabic'
+        ],
         subtitleTracks: []
     }
 ];

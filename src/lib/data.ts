@@ -220,7 +220,8 @@ export const channels: Channel[] = [
     logo: 'https://up6.cc/2026/12/179788840656061.png',
     streamUrl: [
       'https://canva.link/jk4ov3dxrmea2an',
-      'https://canva.link/ulloxf8ty840fs5'
+      'https://canva.link/ulloxf8ty840fs5',
+      'https://canva.link/ctlffms96unqewm'
     ],
     category: 'C10SAT',
   },
@@ -289,7 +290,10 @@ export const channels: Channel[] = [
     name: 'Verta',
     number: '0013',
     logo: 'https://up6.cc/2026/12/179795316023251.png',
-    streamUrl: 'https://canva.link/nbyv16bampq52g3',
+    streamUrl: [
+      'https://canva.link/nbyv16bampq52g3',
+      'https://canva.link/nw1kiezgiluumop'
+    ],
     category: 'C10SAT',
   },
   {
@@ -1445,6 +1449,14 @@ export const channels: Channel[] = [
     number: '0157',
     logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
     streamUrl: 'https://canva.link/248w38aluzv0s5g',
+    category: 'C10SAT',
+  },
+  {
+    id: 'on-music-tv',
+    name: 'ON Music TV',
+    number: '0158',
+    logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
+    streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
     category: 'C10SAT',
   }
 ];
@@ -9066,6 +9078,35 @@ export const series: Series[] = [
           { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://updown.cam/embed-8cr4wajger0t-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png', ageRating: 16 },
           { episodeNumber: 9, title: 'Episode 9', streamUrl: 'https://updown.cam/embed-g7nvvumv04op-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png', ageRating: 16 },
           { episodeNumber: 10, title: 'Episode 10', streamUrl: 'https://updown.cam/embed-om7chr2hiq71-1280x640.html', thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png', ageRating: 16 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'first-love',
+    title: 'firstLoveTitle',
+    year: '2022',
+    posterUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+    ageRating: 18,
+    rating: 8.4,
+    genres: ['Drama', 'Romance'],
+    description: 'firstLovePlot',
+    category: 'Netflix',
+    subCategories: ['Netflix', 'Drama Series', 'مسلسلات درامية', 'Romantic Series', 'مسلسلات رومانسية', 'Japanese Series', 'مسلسلات يابانية', 'Adult Content'],
+    audioTracks: ['Japanese'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          { episodeNumber: 1, title: 'Episode 1', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDZAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
+          { episodeNumber: 2, title: 'Episode 2', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDdAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
+          { episodeNumber: 3, title: 'Episode 3', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDhAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
+          { episodeNumber: 4, title: 'Episode 4', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDlAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
+          { episodeNumber: 5, title: 'Episode 5', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTFAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
+          { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTJAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
+          { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTNAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
+          { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTRAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 }
         ]
       }
     ]

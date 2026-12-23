@@ -1751,7 +1751,12 @@ export const translations: Record<Language, Record<string, string>> = {
         "yomyatOkaWalIphoneTitle": "يوميات أوكا والآيفون",
         "yomyatOkaWalIphonePlot": "عندما يشتري أوكا هاتف آيفون جديد، تنقلب حياته اليومية إلى سلسلة من المواقف الطريفة والتحديات غير المتوقعة وسط محاولات أصدقائه المستمرة لتجربة الهاتف، ومقالب يومية، وأسرار تكشف الكثير عن علاقته بمن حوله.",
         "yomyatOkaWalPlaystationTitle": "يوميات أوكا والبليستيشن",
-        "yomyatOkaWalPlaystationPlot": "يتابع الفيلم يوميات أوكا الشائقة بعد حصوله على جهاز بليستيشن، حيث تتحول لياليه إلى سباقات لعب حماسية ومنافسات كوميدية مع أصدقائه، وتزداد الأمور فوضوية حين تتسبب لعبة واحدة في سلسلة من المشاكل والمواقف المضحكة."
+        "yomyatOkaWalPlaystationPlot": "يتابع الفيلم يوميات أوكا الشائقة بعد حصوله على جهاز بليستيشن، حيث تتحول لياليه إلى سباقات لعب حماسية ومنافسات كوميدية مع أصدقائه، وتزداد الأمور فوضوية حين تتسبب لعبة واحدة في سلسلة من المشاكل والمواقف المضحكة.",
+        "japaneseSeries": "مسلسلات يابانية",
+        "japanese": "اليابانية",
+        "Japanese": "اليابانية",
+        "firstLoveTitle": "ألحان الحب الأول",
+        "firstLovePlot": "مستلهم من أغنيتي هيكارو أوتادا الشهيرتين، يمتد المسلسل على مدار أكثر من عقدين بين أواخر التسعينيات والحاضر، ليروي قصة ياي نوغوتشي وهاروميتشي ناميكي اللذين عاشا حبًا أولًا لا يُنسى في شبابهما، قبل أن تفرّقهما حادثة غيّرت مسار حياتيهما وتفقد ياي على إثرها ذكريات مهمّة. وبعد سنوات طويلة من البعد وخيبة الآمال، تتقاطع طرقهما مجددًا بالصدفة لتعود المشاعر والذكريات الضائعة وتطرح سؤالًا مؤثرًا: هل يمكن استعادة الحب الأول؟"
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3505,6 +3510,11 @@ export const translations: Record<Language, Record<string, string>> = {
         "yomyatOkaWalIphoneTitle": "Oka's Diaries and the iPhone",
         "yomyatOkaWalIphonePlot": "When Oka gets his hands on a brand-new iPhone, his ordinary days spiral into hilarious mishaps and unexpected challenges as his friends obsess over trying it out, leading to nonstop pranks and surprises that test everyone around him.",
         "yomyatOkaWalPlaystationTitle": "Oka's Diaries and the PlayStation",
-        "yomyatOkaWalPlaystationPlot": "Following Oka's chaotic daily life after acquiring a PlayStation, ordinary evenings turn into heated gaming marathons and comedic rivalries with his friends—until one high-stakes match sparks a wild chain of funny troubles."
+        "yomyatOkaWalPlaystationPlot": "Following Oka's chaotic daily life after acquiring a PlayStation, ordinary evenings turn into heated gaming marathons and comedic rivalries with his friends—until one high-stakes match sparks a wild chain of funny troubles.",
+        "japaneseSeries": "Japanese Series",
+        "japanese": "Japanese",
+        "Japanese": "Japanese",
+        "firstLoveTitle": "First Love",
+        "firstLovePlot": "Inspired by Hikaru Utada's iconic songs, this sweeping romance spans over two decades from the late 1990s to the present day. Yae Noguchi and Harumichi Namiki fall deeply in love as teenagers, only to be torn apart by a life-altering accident that leaves Yae with fragmented memories. Years later, a chance encounter brings them back into each other's lives, forcing them to confront lost dreams, lingering longing, and whether a first love can be reclaimed."
     }
 };

@@ -71,6 +71,7 @@ export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'crime', labelKey: 'crimeSeries', numbered: true },
   { id: 'turkish', labelKey: 'turkishSeries', numbered: true },
   { id: 'korean', labelKey: 'koreanSeries', numbered: true },
+  { id: 'japanese', labelKey: 'japaneseSeries', numbered: true },
   { id: 'telenovelas', staticLabel: 'Telenovelas', numbered: true },
   { id: 'ramadan', labelKey: 'ramadan', numbered: true },
   { id: 'adult-toggle', labelKey: 'adultContent', numbered: false, adultOnly: true },
