@@ -191,9 +191,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-crime',
+        name: 'Buhooth Crime',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
+        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0014',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -22573,6 +22581,97 @@ const series = [
                         streamUrl: 'https://updown.cam/embed-om7chr2hiq71-1280x640.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179787078428371.png',
                         ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'first-love',
+        title: 'firstLoveTitle',
+        year: '2022',
+        posterUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+        ageRating: 18,
+        rating: 8.4,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'firstLovePlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Drama Series',
+            'مسلسلات درامية',
+            'Romantic Series',
+            'مسلسلات رومانسية',
+            'Japanese Series',
+            'مسلسلات يابانية',
+            'Adult Content'
+        ],
+        audioTracks: [
+            'Japanese'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDZAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDdAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDhAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDlAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTFAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTJAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTNAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTRAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
                     }
                 ]
             }

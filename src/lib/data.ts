@@ -174,9 +174,17 @@ export const channels: Channel[] = [
     category: 'OUR_CHANNELS',
   },
   {
+    id: 'buhooth-crime',
+    name: 'Buhooth Crime',
+    number: '0014',
+    logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
+    streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+    category: 'OUR_CHANNELS',
+  },
+  {
     id: 'buhooth-cafe',
     name: 'Buhooth Café',
-    number: '0014',
+    number: '0015',
     logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
     streamUrl: 'https://canva.link/y4316piz7vjf0oo',
     category: 'OUR_CHANNELS',
