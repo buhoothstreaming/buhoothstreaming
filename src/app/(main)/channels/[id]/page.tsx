@@ -1,6 +1,6 @@
 'use client'
 
-import { channels, getOtherChannels, getC10SatChannels } from '@/lib/data';
+import { channels, getMbcChannels, getRotanaChannels, getOtherChannels, getC10SatChannels } from '@/lib/data';
 import { notFound, useParams, useRouter } from 'next/navigation';
 import { useLanguage } from '@/contexts/language-context';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
@@ -145,7 +145,21 @@ export default function ChannelPlayerPage() {
       return channel.number;
     }
 
-    // 2. If browsing context was Other, use Other localized numbering
+    // 2. If browsing context was MBC, use MBC localized numbering
+    if (context === 'mbc') {
+        const mbcChannels = getMbcChannels();
+        const index = mbcChannels.findIndex(c => c.id === channel.id);
+        if (index !== -1) return (index + 1).toString().padStart(4, '0');
+    }
+
+    // 3. If browsing context was Rotana, use Rotana localized numbering
+    if (context === 'rotana') {
+        const rotanaChannels = getRotanaChannels();
+        const index = rotanaChannels.findIndex(c => c.id === channel.id);
+        if (index !== -1) return (index + 1).toString().padStart(4, '0');
+    }
+
+    // 4. If browsing context was Other, use Other localized numbering
     if (context === 'other') {
         const otherChannels = getOtherChannels();
         const index = otherChannels.findIndex(c => c.id === channel.id);

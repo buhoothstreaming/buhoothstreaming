@@ -2,7 +2,7 @@
 
 import { useState, useEffect, useMemo } from 'react';
 import { Sheet, SheetContent, SheetTitle } from '@/components/ui/sheet';
-import { channels, getOtherChannels, getC10SatChannels } from '@/lib/data';
+import { channels, getMbcChannels, getRotanaChannels, getOtherChannels, getC10SatChannels } from '@/lib/data';
 import { cn } from '@/lib/utils';
 import SafeImage from '@/components/safe-image';
 import { useRouter } from 'next/navigation';
@@ -40,9 +40,11 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
       { name: t('ourChannels'), id: 'our-channels', icon: LayoutGrid, type: 'icon' as const },
       { name: `01. ${t('favorites')}`, id: 'favorites', icon: Heart, type: 'icon' as const },
       { name: `02. ${t('all')}`, id: 'all', icon: getAppLogo(), type: 'image' as const },
-      { name: `03. ${t('other')}`, id: 'other', icon: 'https://a.top4top.io/p_37640qpys1.png', type: 'image' as const },
-      { name: '04. Yiv', id: 'yiv', icon: 'https://a.top4top.io/p_39668objp1.png', type: 'image' as const },
-      { name: '05. C10SAT', id: 'c10sat', icon: 'https://f.top4top.io/p_3690gy8zy1.png', type: 'image' as const }
+      { name: '03. MBC', id: 'mbc', icon: 'https://a.top4top.io/p_37640qpys1.png', type: 'image' as const },
+      { name: '04. Rotana', id: 'rotana', icon: 'https://up6.cc/2026/12/179822720295781.png', type: 'image' as const },
+      { name: `05. ${t('other')}`, id: 'other', icon: getAppLogo(), type: 'image' as const },
+      { name: '06. Yiv', id: 'yiv', icon: 'https://a.top4top.io/p_39668objp1.png', type: 'image' as const },
+      { name: '07. C10SAT', id: 'c10sat', icon: 'https://f.top4top.io/p_3690gy8zy1.png', type: 'image' as const }
   ], [t]);
   
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
@@ -70,6 +72,10 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
         initialCat = 'favorites';
       } else if (context === 'our-channels' && currentChannel?.category === 'OUR_CHANNELS') {
         initialCat = 'our-channels';
+      } else if (context === 'mbc' && getMbcChannels().some(c => c.id === currentChannelId)) {
+        initialCat = 'mbc';
+      } else if (context === 'rotana' && getRotanaChannels().some(c => c.id === currentChannelId)) {
+        initialCat = 'rotana';
       } else if (context === 'other' && getOtherChannels().some(c => c.id === currentChannelId)) {
         initialCat = 'other';
       } else if (context === 'yiv' && (currentChannel?.category === 'C10SAT' || currentChannel?.category === 'Yiv')) {
@@ -82,6 +88,8 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
         // Global Fallback priority
         if (favs.has(currentChannelId)) initialCat = 'favorites';
         else if (currentChannel?.category === 'OUR_CHANNELS') initialCat = 'our-channels';
+        else if (getMbcChannels().some(c => c.id === currentChannelId)) initialCat = 'mbc';
+        else if (getRotanaChannels().some(c => c.id === currentChannelId)) initialCat = 'rotana';
         else if (currentChannel?.category === 'OTHER') initialCat = 'other';
         else if (getC10SatChannels().some(c => c.id === currentChannelId)) initialCat = 'c10sat';
         else initialCat = 'all';
@@ -128,6 +136,12 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
     if (selectedCategory === 'favorites') {
       return channels.filter(channel => favorites.has(channel.id));
     }
+    if (selectedCategory === 'mbc') {
+        return getMbcChannels();
+    }
+    if (selectedCategory === 'rotana') {
+        return getRotanaChannels();
+    }
     if (selectedCategory === 'other') {
         return getOtherChannels();
     }
@@ -160,6 +174,16 @@ export default function ChannelsSidebar({ isOpen, onOpenChange, currentChannelId
   };
 
   const getChannelSubtitle = (channel: any) => {
+    if (selectedCategory === 'mbc') {
+        const mbcChannels = getMbcChannels();
+        const index = mbcChannels.findIndex(c => c.id === channel.id);
+        if (index !== -1) return (index + 1).toString().padStart(4, '0');
+    }
+    if (selectedCategory === 'rotana') {
+        const rotanaChannels = getRotanaChannels();
+        const index = rotanaChannels.findIndex(c => c.id === channel.id);
+        if (index !== -1) return (index + 1).toString().padStart(4, '0');
+    }
     if (selectedCategory === 'other') {
         const otherChannels = getOtherChannels();
         const index = otherChannels.findIndex(c => c.id === channel.id);

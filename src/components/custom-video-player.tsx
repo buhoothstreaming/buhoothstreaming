@@ -68,7 +68,33 @@ export default function CustomVideoPlayer({ src, onEnded, loop = false, hideCont
     setLogo(getAppLogo());
   }, []);
 
-  const isLive = src.toLowerCase().endsWith('.m3u8');
+  const isHlsUrl = (url: string) =>
+    /\.m3u8($|[?#&])/i.test(url) || url.toLowerCase().includes('.m3u8') || url.includes('/api/hls-proxy');
+
+  const needsProxy = (url: string) => {
+    try {
+      const host = new URL(url).hostname.toLowerCase();
+      return host.includes('rotana.hibridcdn.net') || host.endsWith('.rotana.net') || host === 'rotana.net';
+    } catch {
+      return false;
+    }
+  };
+
+  const toProxyUrl = (url: string) => `/api/hls-proxy?url=${encodeURIComponent(url)}`;
+
+  const [useProxy, setUseProxy] = useState(() => needsProxy(src));
+  const [streamError, setStreamError] = useState<string | null>(null);
+  const [retryToken, setRetryToken] = useState(0);
+
+  useEffect(() => {
+    setUseProxy(needsProxy(src));
+    setStreamError(null);
+  }, [src]);
+
+  const isLive = isHlsUrl(src);
+  const resolvedSrc = isLive && useProxy && !src.startsWith('/api/hls-proxy')
+    ? toProxyUrl(src)
+    : src;
 
   const handleMouseEnter = () => {
     if (hideControls) return;
@@ -102,46 +128,91 @@ export default function CustomVideoPlayer({ src, onEnded, loop = false, hideCont
     if (!video) return;
 
     let hls: Hls | null = null;
+    let networkRetries = 0;
 
     // Reset player state when source changes
     setIsPlaying(false);
     setProgress(0);
     setCurrentTime(0);
+    setStreamError(null);
 
-    if (src.toLowerCase().endsWith('.m3u8')) {
+    const attemptAutoPlay = () => {
+      video.play().catch(() => {
+        // Fallback to muted autoplay if browser blocks unmuted autoplay
+        if (!video.muted) {
+          video.muted = true;
+          setIsMuted(true);
+          video.play().catch(() => {});
+        }
+      });
+    };
+
+    if (isHlsUrl(resolvedSrc)) {
       if (Hls.isSupported()) {
         hls = new Hls({
           autoStartLoad: true,
-          startPosition: 0,
-          debug: false
+          startPosition: -1,
+          enableWorker: true,
+          lowLatencyMode: true,
+          backBufferLength: 90,
+          debug: false,
         });
-        hls.loadSource(src);
+        hls.loadSource(resolvedSrc);
         hls.attachMedia(video);
+        hls.on(Hls.Events.MANIFEST_PARSED, () => {
+          attemptAutoPlay();
+        });
+        hls.on(Hls.Events.ERROR, (_event, data) => {
+          if (!data.fatal) return;
+          if (data.type === Hls.ErrorTypes.NETWORK_ERROR) {
+            if (!useProxy && !src.startsWith('/api/hls-proxy')) {
+              setUseProxy(true);
+              return;
+            }
+            if (networkRetries < 3) {
+              networkRetries += 1;
+              hls?.startLoad();
+              return;
+            }
+            setStreamError(direction === 'rtl' ? 'تعذر تحميل هذا البث المباشر.' : 'Unable to load this live stream.');
+            hls?.destroy();
+          } else if (data.type === Hls.ErrorTypes.MEDIA_ERROR) {
+            hls?.recoverMediaError();
+          } else {
+            setStreamError(direction === 'rtl' ? 'تعذر تشغيل هذا البث المباشر.' : 'Unable to play this live stream.');
+            hls?.destroy();
+          }
+        });
       } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
-        video.src = src;
+        video.src = resolvedSrc;
+        video.addEventListener('loadedmetadata', attemptAutoPlay, { once: true });
+      } else {
+        setStreamError('HLS playback is not supported in this browser.');
       }
     } else {
       // Only update src if it's different to prevent reset on re-render
-      if (video.src !== src) {
-        video.src = src;
+      if (video.src !== resolvedSrc) {
+        video.src = resolvedSrc;
       }
     }
 
     const handlePlay = () => setIsPlaying(true);
     const handlePause = () => setIsPlaying(false);
     const handleTimeUpdate = () => {
-      if (!isNaN(video.duration)) {
+      if (!isNaN(video.duration) && isFinite(video.duration)) {
         setCurrentTime(video.currentTime);
         setProgress((video.currentTime / video.duration) * 100);
       }
     };
     const handleLoadedMetadata = () => {
+      if (isFinite(video.duration)) {
         setDuration(video.duration);
+      }
     };
     const handleEnded = () => {
       setIsPlaying(false);
       onEndedRef.current?.();
-    }
+    };
 
     video.addEventListener('play', handlePlay);
     video.addEventListener('pause', handlePause);
@@ -159,7 +230,7 @@ export default function CustomVideoPlayer({ src, onEnded, loop = false, hideCont
         hls.destroy();
       }
     };
-  }, [src]);
+  }, [resolvedSrc, src, useProxy, retryToken, direction]);
   
   useEffect(() => {
     if (hideControls) {
@@ -302,17 +373,17 @@ export default function CustomVideoPlayer({ src, onEnded, loop = false, hideCont
                 <div className="flex justify-between items-center">
                     <div className="flex items-center gap-1 md:gap-2">
                         {!isLive && (
-                        <>
                             <Button variant="ghost" size="icon" className="text-white hover:bg-white/10" onClick={handleRewind}>
                                 <RewindIcon className="w-5 h-5 md:w-6 md:h-6" />
                             </Button>
-                            <Button variant="ghost" size="icon" className="text-white hover:bg-white/10" onClick={togglePlayPause}>
-                                {isPlaying ? <Pause className="w-6 h-6 md:w-8 md:h-8" /> : <Play className="w-6 h-6 md:w-8 md:h-8" />}
-                            </Button>
+                        )}
+                        <Button variant="ghost" size="icon" className="text-white hover:bg-white/10" onClick={togglePlayPause}>
+                            {isPlaying ? <Pause className="w-6 h-6 md:w-8 md:h-8" /> : <Play className="w-6 h-6 md:w-8 md:h-8" />}
+                        </Button>
+                        {!isLive && (
                             <Button variant="ghost" size="icon" className="text-white hover:bg-white/10" onClick={handleFastForward}>
                                 <FastForwardIcon className="w-5 h-5 md:w-6 md:h-6" />
                             </Button>
-                        </>
                         )}
                         {isLive && (
                         <div className="flex items-center gap-2 px-2">
@@ -364,11 +435,27 @@ export default function CustomVideoPlayer({ src, onEnded, loop = false, hideCont
         </div>
       )}
 
-       {!isPlaying && !hideControls && (
+       {!isPlaying && !streamError && !hideControls && (
          <div className="absolute inset-0 flex items-center justify-center pointer-events-none bg-black/20">
             <div className="bg-black/50 rounded-full p-4">
                 <Play className="h-12 w-12 md:h-16 md:h-16 text-white" />
             </div>
+         </div>
+       )}
+
+       {streamError && (
+         <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 bg-black/80 px-6 text-center z-20" onClick={handleControlsInteraction}>
+            <p className="text-sm font-medium text-white">{streamError}</p>
+            <Button
+              size="sm"
+              variant="secondary"
+              onClick={() => {
+                setStreamError(null);
+                setRetryToken((prev) => prev + 1);
+              }}
+            >
+              Retry
+            </Button>
          </div>
        )}
     </div>

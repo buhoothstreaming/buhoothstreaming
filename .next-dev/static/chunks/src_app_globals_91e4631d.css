@@ -1612,6 +1612,11 @@ body {
   background-color: rgba(0, 36, 115, var(--tw-bg-opacity, 1));
 }
 
+.bg-\[\#005203\] {
+  --tw-bg-opacity: 1;
+  background-color: rgba(0, 82, 3, var(--tw-bg-opacity, 1));
+}
+
 .bg-\[\#008cff\] {
   --tw-bg-opacity: 1;
   background-color: rgba(0, 140, 255, var(--tw-bg-opacity, 1));
@@ -2196,6 +2201,11 @@ body {
 .px-4 {
   padding-left: 1rem;
   padding-right: 1rem;
+}
+
+.px-6 {
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
 }
 
 .px-8 {
@@ -3017,6 +3027,10 @@ body {
 
 .hover\:bg-\[\#002473\]\/90:hover {
   background-color: rgba(0, 36, 115, .9);
+}
+
+.hover\:bg-\[\#005203\]\/90:hover {
+  background-color: rgba(0, 82, 3, .9);
 }
 
 .hover\:bg-\[\#008cff\]\/90:hover {

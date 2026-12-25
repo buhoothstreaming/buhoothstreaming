@@ -3,7 +3,7 @@
 import AdvertBanner from '@/components/advert-banner';
 import ContentCard from '@/components/content-card';
 import { Button } from '@/components/ui/button';
-import { channels, getOtherChannels, getC10SatChannels } from '@/lib/data';
+import { channels, getMbcChannels, getRotanaChannels, getOtherChannels, getC10SatChannels } from '@/lib/data';
 import { useEffect, useState, useMemo } from 'react';
 import { Separator } from '@/components/ui/separator';
 import ContentCardSkeleton from '@/components/content-card-skeleton';
@@ -72,6 +72,12 @@ export default function ChannelsPage() {
     if (activeCategoryId === 'favorites') {
       return channels.filter(channel => favorites.has(channel.id));
     }
+    if (activeCategoryId === 'mbc') {
+        return getMbcChannels();
+    }
+    if (activeCategoryId === 'rotana') {
+        return getRotanaChannels();
+    }
     if (activeCategoryId === 'other') {
         return getOtherChannels();
     }
@@ -97,6 +103,16 @@ export default function ChannelsPage() {
   };
 
   const getChannelSubtitle = (channel: any) => {
+    if (activeCategoryId === 'mbc') {
+        const mbcChannels = getMbcChannels();
+        const index = mbcChannels.findIndex(c => c.id === channel.id);
+        if (index !== -1) return (index + 1).toString().padStart(4, '0');
+    }
+    if (activeCategoryId === 'rotana') {
+        const rotanaChannels = getRotanaChannels();
+        const index = rotanaChannels.findIndex(c => c.id === channel.id);
+        if (index !== -1) return (index + 1).toString().padStart(4, '0');
+    }
     if (activeCategoryId === 'other') {
         const otherChannels = getOtherChannels();
         const index = otherChannels.findIndex(c => c.id === channel.id);
@@ -126,7 +142,8 @@ export default function ChannelsPage() {
               size="sm"
               variant={activeCategoryId === cat.id ? 'default' : 'secondary'}
               className={cn("rounded-full h-7 px-3 shrink-0 transition-colors", 
-                activeCategoryId === cat.id && cat.id === 'other' && "bg-red-600 text-white hover:bg-red-700 border-transparent",
+                activeCategoryId === cat.id && cat.id === 'mbc' && "bg-red-600 text-white hover:bg-red-700 border-transparent",
+                activeCategoryId === cat.id && cat.id === 'rotana' && "bg-[#005203] text-white hover:bg-[#005203]/90 border-transparent",
                 activeCategoryId === cat.id && cat.id === 'yiv' && "bg-[#FF5500] text-white hover:bg-[#FF5500]/90 border-transparent",
                 activeCategoryId === cat.id && cat.id === 'c10sat' && "bg-black text-white hover:bg-black/90"
               )}

@@ -1036,9 +1036,73 @@ export const channels: Channel[] = [
     category: 'C10SAT',
   },
   {
+    id: 'rotana-cinema-ksa',
+    name: 'Rotana Cinema KSA',
+    number: '0105',
+    logo: 'https://up6.cc/2026/12/179823257065781.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/rotana/cinema_720p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'rotana-cinema-egy',
+    name: 'Rotana Cinema EGY',
+    number: '0106',
+    logo: 'https://up6.cc/2026/12/179823257075642.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/rotana/cinemamasr_240p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'rotana-khalejia',
+    name: 'Rotana Khalejia',
+    number: '0107',
+    logo: 'https://up6.cc/2026/12/179823257080993.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/rotana/khaleejiya_360p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'rotana-comedy',
+    name: 'Rotana Comedy',
+    number: '0108',
+    logo: 'https://up6.cc/2026/12/179823257088334.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/rotana/comedy_240p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'rotana-drama',
+    name: 'Rotana Drama',
+    number: '0109',
+    logo: 'https://up6.cc/2026/12/179823363810461.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/rotana/drama_720p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'rotana-classic',
+    name: 'Rotana Classic',
+    number: '0110',
+    logo: 'https://up6.cc/2026/12/179823467710691.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/rotana/classical_720p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'rotana-mousica',
+    name: 'Rotana Mousica',
+    number: '0111',
+    logo: 'https://up6.cc/2026/12/179823598974311.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/rotana/music_720p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'rotana-clip',
+    name: 'Rotana Clip',
+    number: '0112',
+    logo: 'https://up6.cc/2026/12/179823598983072.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/rotana/clip_720p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
     id: 'rotana-al-shabab',
     name: 'Rotana Al Shabab',
-    number: '0105',
+    number: '0113',
     logo: 'https://i.top4top.io/p_3692pcpn11.jpg',
     streamUrl: 'https://drive.google.com/file/d/14wxowlzh1PqMbeuMFc3vei33yvRBFNo9/view?usp=drive_link',
     category: 'OTHER',
@@ -1046,7 +1110,7 @@ export const channels: Channel[] = [
   {
     id: 'rotana-bedaya',
     name: 'Rotana Bedaya',
-    number: '0106',
+    number: '0114',
     logo: 'https://j.top4top.io/p_36925yy992.jpg',
     streamUrl: 'https://drive.google.com/file/d/18C1xit7RAyF61rcTksYLqkNYYSdiSYgL/view?usp=drive_link',
     category: 'OTHER',
@@ -1054,15 +1118,31 @@ export const channels: Channel[] = [
   {
     id: 'rotana-abu-dhabi',
     name: 'Rotana Abu Dhabi',
-    number: '0107',
+    number: '0115',
     logo: 'https://e.top4top.io/p_36920mj9x1.png',
     streamUrl: 'https://drive.google.com/file/d/1zpzqlzJ6erjjKA-bArHTZZ7mFQU6VHjN/view?usp=drive_link',
     category: 'OTHER',
   },
   {
+    id: 'lbc-sat',
+    name: 'LBC SAT',
+    number: '0116',
+    logo: 'https://up6.cc/2026/12/17982362849181.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/rotana/lbc_720p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
+    id: 'al-resalah-tv',
+    name: 'Al-Resalah TV',
+    number: '0117',
+    logo: 'https://up6.cc/2026/12/179823628501442.png',
+    streamUrl: 'https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/rotana/risala_480p/chunks.m3u8',
+    category: 'OTHER',
+  },
+  {
     id: 'kharim-1',
     name: 'Kharim 1',
-    number: '0108',
+    number: '0118',
     logo: 'https://k.top4top.io/p_3692r0eo93.jpg',
     streamUrl: 'https://drive.google.com/file/d/12ueTvycIaHgK6ErNZ97i63T7TsZ8Le2o/view?usp=drive_link',
     category: 'OTHER',
@@ -1070,7 +1150,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc1',
     name: 'MBC1',
-    number: '0109',
+    number: '0119',
     logo: 'https://h.top4top.io/p_3764ohazr1.jpg',
     streamUrl: 'https://babaktv.com/embed/mbc-1-link01/',
     category: 'OTHER',
@@ -1078,7 +1158,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc2',
     name: 'MBC2',
-    number: '0110',
+    number: '0120',
     logo: 'https://i.top4top.io/p_3764x66rq2.jpg',
     streamUrl: 'https://babaktv.com/embed/mbc-2-link01/',
     category: 'OTHER',
@@ -1086,7 +1166,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc3',
     name: 'MBC3',
-    number: '0111',
+    number: '0121',
     logo: 'https://j.top4top.io/p_376441iu83.jpg',
     streamUrl: 'https://babaktv.com/embed/mbc-3-link01/',
     category: 'OTHER',
@@ -1094,7 +1174,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc4',
     name: 'MBC4',
-    number: '0112',
+    number: '0122',
     logo: 'https://k.top4top.io/p_37648kw2k4.png',
     streamUrl: 'https://babaktv.com/embed/mbc-4-link01/',
     category: 'OTHER',
@@ -1102,15 +1182,28 @@ export const channels: Channel[] = [
   {
     id: 'mbc5',
     name: 'MBC5',
-    number: '0113',
+    number: '0123',
     logo: 'https://l.top4top.io/p_3764t5x105.png',
     streamUrl: 'https://babaktv.com/embed/mbc-5-link01/',
     category: 'OTHER',
   },
   {
+    id: 'mbc6',
+    name: 'MBC6',
+    number: '0124',
+    logo: 'https://up6.cc/2026/12/179822431255441.jpeg',
+    streamUrl: [
+      'https://youtu.be/XHYgm-nfX7g',
+      'https://youtu.be/xZKKH47HfB4',
+      'https://youtu.be/J2l-o1EUyLs',
+      'https://youtu.be/9NUvniJ6kyw'
+    ],
+    category: 'OTHER',
+  },
+  {
     id: 'mbc-drama',
     name: 'MBC Drama',
-    number: '0114',
+    number: '0125',
     logo: 'https://b.top4top.io/p_376424h6s1.jpg',
     streamUrl: 'https://babaktv.com/embed/mbc-drama-ksa-link03/',
     category: 'OTHER',
@@ -1118,7 +1211,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-action',
     name: 'MBC Action',
-    number: '0115',
+    number: '0126',
     logo: 'https://c.top4top.io/p_3764yue4y2.jpg',
     streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_33.html',
     category: 'OTHER',
@@ -1126,7 +1219,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-max',
     name: 'MBC MAX',
-    number: '0116',
+    number: '0127',
     logo: 'https://d.top4top.io/p_3764jwo7c3.png',
     streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_0.html',
     category: 'OTHER',
@@ -1134,7 +1227,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-masr',
     name: 'MBC Masr',
-    number: '0117',
+    number: '0128',
     logo: 'https://b.top4top.io/p_3764l8ncl1.jpg',
     streamUrl: 'https://babaktv.com/embed/mbc-masr-1-link01/',
     category: 'OTHER',
@@ -1142,7 +1235,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-masr-2',
     name: 'MBC Masr 2',
-    number: '0118',
+    number: '0129',
     logo: 'https://e.top4top.io/p_3764jvjt74.jpg',
     streamUrl: 'https://tv.qanwatlive.com/2025/03/2.html',
     category: 'OTHER',
@@ -1150,7 +1243,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-iraq',
     name: 'MBC Iraq',
-    number: '0119',
+    number: '0130',
     logo: 'https://f.top4top.io/p_3764lf67w5.jpg',
     streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_47.html',
     category: 'OTHER',
@@ -1158,7 +1251,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-persia',
     name: 'MBC Persia',
-    number: '0120',
+    number: '0131',
     logo: 'https://e.top4top.io/p_3764hu8c21.png',
     streamUrl: 'https://www.irtv.website/embed.php?name=MBC-Persia',
     category: 'OTHER',
@@ -1166,7 +1259,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-plus-drama',
     name: 'MBC+ Drama',
-    number: '0121',
+    number: '0132',
     logo: 'https://f.top4top.io/p_3764kch172.png',
     streamUrl: 'https://babaktv.com/embed/mbc-drama-plus-link01/',
     category: 'OTHER',
@@ -1174,7 +1267,7 @@ export const channels: Channel[] = [
   {
     id: 'mbc-plus-variety',
     name: 'MBC+ Variety',
-    number: '0122',
+    number: '0133',
     logo: 'https://g.top4top.io/p_37645xpyh3.jpg',
     streamUrl: 'https://mbc-variety.catsbengal.com/tv.php',
     category: 'OTHER',
@@ -1182,7 +1275,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan',
     name: 'Siyan',
-    number: '0123',
+    number: '0134',
     logo: 'https://d.top4top.io/p_36928ha1s1.jpeg',
     streamUrl: 'https://www.canva.com/design/DAGwMhFjD0g/iS15NlkQd4uOeJj7o27KYw/watch',
     category: 'OTHER',
@@ -1190,7 +1283,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-2',
     name: 'Siyan 2',
-    number: '0124',
+    number: '0135',
     logo: 'https://e.top4top.io/p_3692pksw02.jpeg',
     streamUrl: 'https://www.canva.com/design/DAG3Dl3qm-Q/seAbx8h8VTL06fPow34PTw/watch',
     category: 'OTHER',
@@ -1198,7 +1291,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-news',
     name: 'Siyan News',
-    number: '0125',
+    number: '0136',
     logo: 'https://f.top4top.io/p_3692yxd4s3.jpeg',
     streamUrl: 'https://www.canva.com/design/DAGvc_lkQSs/C-Cmh3lLSLW3dsQS0ekzyw/watch',
     category: 'OTHER',
@@ -1206,7 +1299,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-kids',
     name: 'Siyan Kids',
-    number: '0126',
+    number: '0137',
     logo: 'https://g.top4top.io/p_3692mbh6i4.jpeg',
     streamUrl: 'https://drive.google.com/file/d/1qtfmtNWnGncEXMnCxqv7N9evMd4iKv6t/view?usp=drive_link',
     category: 'OTHER',
@@ -1214,7 +1307,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-clip',
     name: 'Siyan Clip',
-    number: '0127',
+    number: '0138',
     logo: 'https://k.top4top.io/p_39037mchw1.jpeg',
     streamUrl: 'https://c.top4top.io/m_3692yoa6e1.mp4',
     category: 'OTHER',
@@ -1222,7 +1315,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-drama',
     name: 'Siyan Drama',
-    number: '0128',
+    number: '0139',
     logo: 'https://b.top4top.io/p_3942nrkhu2.jpeg',
     streamUrl: 'https://j.top4top.io/m_3942ue7191.mp4',
     category: 'OTHER',
@@ -1230,7 +1323,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-classic',
     name: 'Siyan Classic',
-    number: '0129',
+    number: '0140',
     logo: 'https://a.top4top.io/p_3942nqkbg1.jpeg',
     streamUrl: 'https://c.top4top.io/m_39425114l1.mp4',
     category: 'OTHER',
@@ -1238,7 +1331,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-cinema',
     name: 'Siyan Cinema',
-    number: '0130',
+    number: '0141',
     logo: 'https://i.top4top.io/p_36926wvkh6.jpeg',
     streamUrl: 'https://www.canva.com/design/DAGwkTqponw/knbPAyw_ckT-rmjt7GVzA/watch',
     category: 'OTHER',
@@ -1246,7 +1339,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-comedy',
     name: 'Siyan Comedy',
-    number: '0131',
+    number: '0142',
     logo: 'https://j.top4top.io/p_3692x6gfz7.jpeg',
     streamUrl: 'https://a.top4top.io/m_36920luc21.mp4',
     category: 'OTHER',
@@ -1254,7 +1347,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-sports',
     name: 'Siyan Sports',
-    number: '0132',
+    number: '0143',
     logo: 'https://k.top4top.io/p_36929jlt88.jpeg',
     streamUrl: 'https://c.top4top.io/m_36922szwj1.mp4',
     category: 'OTHER',
@@ -1262,7 +1355,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-sports-plus-1',
     name: 'Siyan Sports +1',
-    number: '0133',
+    number: '0144',
     logo: 'https://c.top4top.io/p_38549762b1.jpeg',
     streamUrl: 'https://l.top4top.io/m_3692ohtpi1.mp4',
     category: 'OTHER',
@@ -1270,7 +1363,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-sports-al-akhbaria',
     name: 'Siyan Sports Al Akhbaria',
-    number: '0134',
+    number: '0145',
     logo: 'https://a.top4top.io/p_3692o3ryh10.jpeg',
     streamUrl: 'https://e.top4top.io/m_3692fwtaw1.mp4',
     category: 'OTHER',
@@ -1278,7 +1371,7 @@ export const channels: Channel[] = [
   {
     id: 'siyan-sofra',
     name: 'Siyan Sofra',
-    number: '0135',
+    number: '0146',
     logo: 'https://j.top4top.io/p_3734l7wk91.png',
     streamUrl: 'https://k.top4top.io/m_3734jzrx52.mp4',
     category: 'OTHER',
@@ -1286,7 +1379,7 @@ export const channels: Channel[] = [
   {
     id: 'sk1-hd',
     name: 'SK1 HD',
-    number: '0136',
+    number: '0147',
     logo: 'https://g.top4top.io/p_3692u62tj1.jpeg',
     streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
     category: 'OTHER',
@@ -1294,7 +1387,7 @@ export const channels: Channel[] = [
   {
     id: 'sk1-sd',
     name: 'SK1 SD',
-    number: '0137',
+    number: '0148',
     logo: 'https://b.top4top.io/p_37323uwmh1.jpeg',
     streamUrl: 'https://www.canva.com/design/DAG8YpJnJCA/rJspFuGdzsEP5gSzv7f0vQ/watch',
     category: 'OTHER',
@@ -1302,7 +1395,7 @@ export const channels: Channel[] = [
   {
     id: 'sk4-hd',
     name: 'SK4 HD',
-    number: '0138',
+    number: '0149',
     logo: 'https://i.top4top.io/p_3692bwtkg3.jpeg',
     streamUrl: 'https://www.canva.com/design/DAG9AriHSiM/-Xn9DgOZkeO61JaSsqiOeg/watch',
     category: 'OTHER',
@@ -1310,7 +1403,7 @@ export const channels: Channel[] = [
   {
     id: 'sk4-sd',
     name: 'SK4 SD',
-    number: '0139',
+    number: '0150',
     logo: 'https://j.top4top.io/p_3692l7vwh4.jpeg',
     streamUrl: 'https://www.canva.com/design/DAG9CGujypQ/YghEoEWJKdt_XpdZtpV4kA/watch',
     category: 'OTHER',
@@ -1318,7 +1411,7 @@ export const channels: Channel[] = [
   {
     id: 'sk7-hd',
     name: 'SK7 HD',
-    number: '0140',
+    number: '0151',
     logo: 'https://l.top4top.io/p_3903dqqsd2.jpeg',
     streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
     category: 'OTHER',
@@ -1326,7 +1419,7 @@ export const channels: Channel[] = [
   {
     id: 'sk7-sd',
     name: 'SK7 SD',
-    number: '0141',
+    number: '0152',
     logo: 'https://e.top4top.io/p_37018yn3q1.jpeg',
     streamUrl: 'https://www.canva.com/design/Ubg1d0--F0b5rU7kvY1snA/watch',
     category: 'OTHER',
@@ -1334,7 +1427,7 @@ export const channels: Channel[] = [
   {
     id: 'balwanaala',
     name: 'BalwaNaala',
-    number: '0142',
+    number: '0153',
     logo: 'https://c.top4top.io/p_3956565z01.jpeg',
     streamUrl: 'https://canva.link/2rt2tvl3icy7a5m',
     category: 'OTHER',
@@ -1342,7 +1435,7 @@ export const channels: Channel[] = [
   {
     id: 'balwanaala-2',
     name: 'BalwaNaala 2',
-    number: '0143',
+    number: '0154',
     logo: 'https://d.top4top.io/p_3956yyqet2.jpeg',
     streamUrl: 'https://canva.link/wo7xiljikv3dzjo',
     category: 'OTHER',
@@ -1350,7 +1443,7 @@ export const channels: Channel[] = [
   {
     id: 'balwanaala-humor',
     name: 'BalwaNaala Humor',
-    number: '0144',
+    number: '0155',
     logo: 'https://e.top4top.io/p_39568ejc43.jpeg',
     streamUrl: 'https://canva.link/qjd6z7wo5jk9u67',
     category: 'OTHER',
@@ -1358,7 +1451,7 @@ export const channels: Channel[] = [
   {
     id: 'balwanaala-kids',
     name: 'BalwaNaala Kids',
-    number: '0145',
+    number: '0156',
     logo: 'https://f.top4top.io/p_3956174nq4.jpeg',
     streamUrl: 'https://canva.link/dsrm7yj1tnreksb',
     category: 'OTHER',
@@ -1366,7 +1459,7 @@ export const channels: Channel[] = [
   {
     id: 'balwanaala-4k',
     name: 'BalwaNaala 4K',
-    number: '0146',
+    number: '0157',
     logo: 'https://g.top4top.io/p_3956mwcuo5.jpeg',
     streamUrl: 'https://canva.link/d0apnajecyy7i12',
     category: 'OTHER',
@@ -1374,7 +1467,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-ms',
     name: 'TV8 MS',
-    number: '0147',
+    number: '0158',
     logo: 'https://h.top4top.io/p_3970ycpl21.jpeg',
     streamUrl: 'https://canva.link/a1bpzryfbpj469x',
     category: 'C10SAT',
@@ -1382,7 +1475,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-plus',
     name: 'TV8 Plus',
-    number: '0148',
+    number: '0159',
     logo: 'https://c.top4top.io/p_39724k9e21.jpeg',
     streamUrl: 'https://canva.link/t5ra5yfwrvcy9pz',
     category: 'C10SAT',
@@ -1390,7 +1483,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-action',
     name: 'TV8 Action',
-    number: '0149',
+    number: '0160',
     logo: 'https://e.top4top.io/p_3973oypcm1.jpeg',
     streamUrl: 'https://canva.link/u06k2z0mmz87prr',
     category: 'C10SAT',
@@ -1398,7 +1491,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-crime',
     name: 'TV8 Crime',
-    number: '0150',
+    number: '0161',
     logo: 'https://g.top4top.io/p_3976w9r2w1.jpeg',
     streamUrl: 'https://canva.link/0yeiy8qny1xjyjk',
     category: 'C10SAT',
@@ -1406,7 +1499,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-comedy',
     name: 'TV8 Comedy',
-    number: '0151',
+    number: '0162',
     logo: 'https://k.top4top.io/p_3979qho311.jpeg',
     streamUrl: 'https://canva.link/gwoq1sq9lurf9ub',
     category: 'C10SAT',
@@ -1414,7 +1507,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-drama',
     name: 'TV8 Drama',
-    number: '0152',
+    number: '0163',
     logo: 'https://b.top4top.io/p_3982zlak91.jpeg',
     streamUrl: 'https://canva.link/6fwifecx98bjff0',
     category: 'C10SAT',
@@ -1422,7 +1515,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-select',
     name: 'TV8 Select',
-    number: '0153',
+    number: '0164',
     logo: 'https://j.top4top.io/p_3983s8l9c1.jpeg',
     streamUrl: 'https://canva.link/6kjsqqj8l6w4mo8',
     category: 'C10SAT',
@@ -1430,7 +1523,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-classic',
     name: 'TV8 Classic',
-    number: '0154',
+    number: '0165',
     logo: 'https://k.top4top.io/p_3983ppool2.jpeg',
     streamUrl: 'https://canva.link/6trm95isuihi9hx',
     category: 'C10SAT',
@@ -1438,7 +1531,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-movies',
     name: 'TV8 Movies',
-    number: '0155',
+    number: '0166',
     logo: 'https://l.top4top.io/p_39837qksa3.jpeg',
     streamUrl: 'https://canva.link/0w60fnym7e3tgk7',
     category: 'C10SAT',
@@ -1446,7 +1539,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-massia',
     name: 'TV8 Massia',
-    number: '0156',
+    number: '0167',
     logo: 'https://a.top4top.io/p_3983yk6jr4.jpeg',
     streamUrl: 'https://canva.link/1n6pkx0vg9swzub',
     category: 'C10SAT',
@@ -1454,7 +1547,7 @@ export const channels: Channel[] = [
   {
     id: 'tv8-verta',
     name: 'TV8 Verta',
-    number: '0157',
+    number: '0168',
     logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
     streamUrl: 'https://canva.link/248w38aluzv0s5g',
     category: 'C10SAT',
@@ -1462,7 +1555,7 @@ export const channels: Channel[] = [
   {
     id: 'on-music-tv',
     name: 'ON Music TV',
-    number: '0158',
+    number: '0169',
     logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
     streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
     category: 'C10SAT',
@@ -9173,16 +9266,37 @@ export const C10SAT_REMOVED_CHANNEL_IDS: string[] = [
   'jadiria-al-shabab', 'jadiria-minescope', 'donstar-al-shabab'
 ];
 
+const MBC_CHANNEL_IDS = [
+  'mbc1', 'mbc2', 'mbc3', 'mbc4', 'mbc5', 'mbc6', 'mbc-drama', 'mbc-action', 'mbc-max',
+  'mbc-masr', 'mbc-masr-2', 'mbc-iraq', 'mbc-persia', 'mbc-plus-drama', 'mbc-plus-variety',
+];
+const MBC_CHANNEL_SET = new Set(MBC_CHANNEL_IDS);
+
+export function getMbcChannels(): Channel[] {
+  return channels.filter(c => MBC_CHANNEL_SET.has(c.id));
+}
+
+const ROTANA_CHANNEL_IDS = [
+  'rotana-cinema-ksa', 'rotana-cinema-egy', 'rotana-khalejia', 'rotana-comedy',
+  'rotana-drama', 'rotana-classic', 'rotana-mousica', 'rotana-clip',
+  'rotana-al-shabab', 'rotana-bedaya', 'rotana-abu-dhabi', 'lbc-sat', 'al-resalah-tv',
+];
+const ROTANA_CHANNEL_SET = new Set(ROTANA_CHANNEL_IDS);
+
+export function getRotanaChannels(): Channel[] {
+  return channels.filter(c => ROTANA_CHANNEL_SET.has(c.id));
+}
+
 export function getOtherChannels(): Channel[] {
   const baseOther = channels.filter(c => c.category === 'OTHER');
   const extra = ['nbn', 'nbn2']
     .map(id => channels.find(c => c.id === id))
     .filter((c): c is Channel => Boolean(c));
   return [
-    ...baseOther.slice(0, 18),
+    ...baseOther.slice(0, 29),
     ...extra,
-    ...baseOther.slice(18),
-  ];
+    ...baseOther.slice(29),
+  ].filter(c => !MBC_CHANNEL_SET.has(c.id) && !ROTANA_CHANNEL_SET.has(c.id));
 }
 
 const C10SAT_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
@@ -9196,8 +9310,10 @@ export function getC10SatChannels(): Channel[] {
     .filter((c): c is Channel => Boolean(c));
   const rest = base.filter(c => !C10SAT_VONIX_SET.has(c.id));
   return [
-    ...rest.slice(0, 43),
-    ...vonix,
-    ...rest.slice(43),
+    ...rest.slice(0, 38),
+    ...vonix.slice(0, 4),
+    ...rest.slice(38, 39),
+    ...vonix.slice(4),
+    ...rest.slice(39),
   ];
 }

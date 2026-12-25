@@ -11,8 +11,12 @@ __turbopack_context__.s([
     ()=>channels,
     "getC10SatChannels",
     ()=>getC10SatChannels,
+    "getMbcChannels",
+    ()=>getMbcChannels,
     "getOtherChannels",
     ()=>getOtherChannels,
+    "getRotanaChannels",
+    ()=>getRotanaChannels,
     "movies",
     ()=>movies,
     "series",
@@ -1053,9 +1057,73 @@ const channels = [
         category: 'C10SAT'
     },
     {
+        id: 'rotana-cinema-ksa',
+        name: 'Rotana Cinema KSA',
+        number: '0105',
+        logo: 'https://up6.cc/2026/12/179823257065781.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/rotana/cinema_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-cinema-egy',
+        name: 'Rotana Cinema EGY',
+        number: '0106',
+        logo: 'https://up6.cc/2026/12/179823257075642.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/rotana/cinemamasr_240p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-khalejia',
+        name: 'Rotana Khalejia',
+        number: '0107',
+        logo: 'https://up6.cc/2026/12/179823257080993.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/rotana/khaleejiya_360p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-comedy',
+        name: 'Rotana Comedy',
+        number: '0108',
+        logo: 'https://up6.cc/2026/12/179823257088334.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/rotana/comedy_240p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-drama',
+        name: 'Rotana Drama',
+        number: '0109',
+        logo: 'https://up6.cc/2026/12/179823363810461.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/rotana/drama_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-classic',
+        name: 'Rotana Classic',
+        number: '0110',
+        logo: 'https://up6.cc/2026/12/179823467710691.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/rotana/classical_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-mousica',
+        name: 'Rotana Mousica',
+        number: '0111',
+        logo: 'https://up6.cc/2026/12/179823598974311.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/rotana/music_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-clip',
+        name: 'Rotana Clip',
+        number: '0112',
+        logo: 'https://up6.cc/2026/12/179823598983072.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/rotana/clip_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
         id: 'rotana-al-shabab',
         name: 'Rotana Al Shabab',
-        number: '0105',
+        number: '0113',
         logo: 'https://i.top4top.io/p_3692pcpn11.jpg',
         streamUrl: 'https://drive.google.com/file/d/14wxowlzh1PqMbeuMFc3vei33yvRBFNo9/view?usp=drive_link',
         category: 'OTHER'
@@ -1063,7 +1131,7 @@ const channels = [
     {
         id: 'rotana-bedaya',
         name: 'Rotana Bedaya',
-        number: '0106',
+        number: '0114',
         logo: 'https://j.top4top.io/p_36925yy992.jpg',
         streamUrl: 'https://drive.google.com/file/d/18C1xit7RAyF61rcTksYLqkNYYSdiSYgL/view?usp=drive_link',
         category: 'OTHER'
@@ -1071,15 +1139,31 @@ const channels = [
     {
         id: 'rotana-abu-dhabi',
         name: 'Rotana Abu Dhabi',
-        number: '0107',
+        number: '0115',
         logo: 'https://e.top4top.io/p_36920mj9x1.png',
         streamUrl: 'https://drive.google.com/file/d/1zpzqlzJ6erjjKA-bArHTZZ7mFQU6VHjN/view?usp=drive_link',
         category: 'OTHER'
     },
     {
+        id: 'lbc-sat',
+        name: 'LBC SAT',
+        number: '0116',
+        logo: 'https://up6.cc/2026/12/17982362849181.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/rotana/lbc_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'al-resalah-tv',
+        name: 'Al-Resalah TV',
+        number: '0117',
+        logo: 'https://up6.cc/2026/12/179823628501442.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/rotana/risala_480p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
         id: 'kharim-1',
         name: 'Kharim 1',
-        number: '0108',
+        number: '0118',
         logo: 'https://k.top4top.io/p_3692r0eo93.jpg',
         streamUrl: 'https://drive.google.com/file/d/12ueTvycIaHgK6ErNZ97i63T7TsZ8Le2o/view?usp=drive_link',
         category: 'OTHER'
@@ -1087,7 +1171,7 @@ const channels = [
     {
         id: 'mbc1',
         name: 'MBC1',
-        number: '0109',
+        number: '0119',
         logo: 'https://h.top4top.io/p_3764ohazr1.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-1-link01/',
         category: 'OTHER'
@@ -1095,7 +1179,7 @@ const channels = [
     {
         id: 'mbc2',
         name: 'MBC2',
-        number: '0110',
+        number: '0120',
         logo: 'https://i.top4top.io/p_3764x66rq2.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-2-link01/',
         category: 'OTHER'
@@ -1103,7 +1187,7 @@ const channels = [
     {
         id: 'mbc3',
         name: 'MBC3',
-        number: '0111',
+        number: '0121',
         logo: 'https://j.top4top.io/p_376441iu83.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-3-link01/',
         category: 'OTHER'
@@ -1111,7 +1195,7 @@ const channels = [
     {
         id: 'mbc4',
         name: 'MBC4',
-        number: '0112',
+        number: '0122',
         logo: 'https://k.top4top.io/p_37648kw2k4.png',
         streamUrl: 'https://babaktv.com/embed/mbc-4-link01/',
         category: 'OTHER'
@@ -1119,15 +1203,28 @@ const channels = [
     {
         id: 'mbc5',
         name: 'MBC5',
-        number: '0113',
+        number: '0123',
         logo: 'https://l.top4top.io/p_3764t5x105.png',
         streamUrl: 'https://babaktv.com/embed/mbc-5-link01/',
         category: 'OTHER'
     },
     {
+        id: 'mbc6',
+        name: 'MBC6',
+        number: '0124',
+        logo: 'https://up6.cc/2026/12/179822431255441.jpeg',
+        streamUrl: [
+            'https://youtu.be/XHYgm-nfX7g',
+            'https://youtu.be/xZKKH47HfB4',
+            'https://youtu.be/J2l-o1EUyLs',
+            'https://youtu.be/9NUvniJ6kyw'
+        ],
+        category: 'OTHER'
+    },
+    {
         id: 'mbc-drama',
         name: 'MBC Drama',
-        number: '0114',
+        number: '0125',
         logo: 'https://b.top4top.io/p_376424h6s1.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-drama-ksa-link03/',
         category: 'OTHER'
@@ -1135,7 +1232,7 @@ const channels = [
     {
         id: 'mbc-action',
         name: 'MBC Action',
-        number: '0115',
+        number: '0126',
         logo: 'https://c.top4top.io/p_3764yue4y2.jpg',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_33.html',
         category: 'OTHER'
@@ -1143,7 +1240,7 @@ const channels = [
     {
         id: 'mbc-max',
         name: 'MBC MAX',
-        number: '0116',
+        number: '0127',
         logo: 'https://d.top4top.io/p_3764jwo7c3.png',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_0.html',
         category: 'OTHER'
@@ -1151,7 +1248,7 @@ const channels = [
     {
         id: 'mbc-masr',
         name: 'MBC Masr',
-        number: '0117',
+        number: '0128',
         logo: 'https://b.top4top.io/p_3764l8ncl1.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-masr-1-link01/',
         category: 'OTHER'
@@ -1159,7 +1256,7 @@ const channels = [
     {
         id: 'mbc-masr-2',
         name: 'MBC Masr 2',
-        number: '0118',
+        number: '0129',
         logo: 'https://e.top4top.io/p_3764jvjt74.jpg',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/2.html',
         category: 'OTHER'
@@ -1167,7 +1264,7 @@ const channels = [
     {
         id: 'mbc-iraq',
         name: 'MBC Iraq',
-        number: '0119',
+        number: '0130',
         logo: 'https://f.top4top.io/p_3764lf67w5.jpg',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_47.html',
         category: 'OTHER'
@@ -1175,7 +1272,7 @@ const channels = [
     {
         id: 'mbc-persia',
         name: 'MBC Persia',
-        number: '0120',
+        number: '0131',
         logo: 'https://e.top4top.io/p_3764hu8c21.png',
         streamUrl: 'https://www.irtv.website/embed.php?name=MBC-Persia',
         category: 'OTHER'
@@ -1183,7 +1280,7 @@ const channels = [
     {
         id: 'mbc-plus-drama',
         name: 'MBC+ Drama',
-        number: '0121',
+        number: '0132',
         logo: 'https://f.top4top.io/p_3764kch172.png',
         streamUrl: 'https://babaktv.com/embed/mbc-drama-plus-link01/',
         category: 'OTHER'
@@ -1191,7 +1288,7 @@ const channels = [
     {
         id: 'mbc-plus-variety',
         name: 'MBC+ Variety',
-        number: '0122',
+        number: '0133',
         logo: 'https://g.top4top.io/p_37645xpyh3.jpg',
         streamUrl: 'https://mbc-variety.catsbengal.com/tv.php',
         category: 'OTHER'
@@ -1199,7 +1296,7 @@ const channels = [
     {
         id: 'siyan',
         name: 'Siyan',
-        number: '0123',
+        number: '0134',
         logo: 'https://d.top4top.io/p_36928ha1s1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGwMhFjD0g/iS15NlkQd4uOeJj7o27KYw/watch',
         category: 'OTHER'
@@ -1207,7 +1304,7 @@ const channels = [
     {
         id: 'siyan-2',
         name: 'Siyan 2',
-        number: '0124',
+        number: '0135',
         logo: 'https://e.top4top.io/p_3692pksw02.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG3Dl3qm-Q/seAbx8h8VTL06fPow34PTw/watch',
         category: 'OTHER'
@@ -1215,7 +1312,7 @@ const channels = [
     {
         id: 'siyan-news',
         name: 'Siyan News',
-        number: '0125',
+        number: '0136',
         logo: 'https://f.top4top.io/p_3692yxd4s3.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGvc_lkQSs/C-Cmh3lLSLW3dsQS0ekzyw/watch',
         category: 'OTHER'
@@ -1223,7 +1320,7 @@ const channels = [
     {
         id: 'siyan-kids',
         name: 'Siyan Kids',
-        number: '0126',
+        number: '0137',
         logo: 'https://g.top4top.io/p_3692mbh6i4.jpeg',
         streamUrl: 'https://drive.google.com/file/d/1qtfmtNWnGncEXMnCxqv7N9evMd4iKv6t/view?usp=drive_link',
         category: 'OTHER'
@@ -1231,7 +1328,7 @@ const channels = [
     {
         id: 'siyan-clip',
         name: 'Siyan Clip',
-        number: '0127',
+        number: '0138',
         logo: 'https://k.top4top.io/p_39037mchw1.jpeg',
         streamUrl: 'https://c.top4top.io/m_3692yoa6e1.mp4',
         category: 'OTHER'
@@ -1239,7 +1336,7 @@ const channels = [
     {
         id: 'siyan-drama',
         name: 'Siyan Drama',
-        number: '0128',
+        number: '0139',
         logo: 'https://b.top4top.io/p_3942nrkhu2.jpeg',
         streamUrl: 'https://j.top4top.io/m_3942ue7191.mp4',
         category: 'OTHER'
@@ -1247,7 +1344,7 @@ const channels = [
     {
         id: 'siyan-classic',
         name: 'Siyan Classic',
-        number: '0129',
+        number: '0140',
         logo: 'https://a.top4top.io/p_3942nqkbg1.jpeg',
         streamUrl: 'https://c.top4top.io/m_39425114l1.mp4',
         category: 'OTHER'
@@ -1255,7 +1352,7 @@ const channels = [
     {
         id: 'siyan-cinema',
         name: 'Siyan Cinema',
-        number: '0130',
+        number: '0141',
         logo: 'https://i.top4top.io/p_36926wvkh6.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGwkTqponw/knbPAyw_ckT-rmjt7GVzA/watch',
         category: 'OTHER'
@@ -1263,7 +1360,7 @@ const channels = [
     {
         id: 'siyan-comedy',
         name: 'Siyan Comedy',
-        number: '0131',
+        number: '0142',
         logo: 'https://j.top4top.io/p_3692x6gfz7.jpeg',
         streamUrl: 'https://a.top4top.io/m_36920luc21.mp4',
         category: 'OTHER'
@@ -1271,7 +1368,7 @@ const channels = [
     {
         id: 'siyan-sports',
         name: 'Siyan Sports',
-        number: '0132',
+        number: '0143',
         logo: 'https://k.top4top.io/p_36929jlt88.jpeg',
         streamUrl: 'https://c.top4top.io/m_36922szwj1.mp4',
         category: 'OTHER'
@@ -1279,7 +1376,7 @@ const channels = [
     {
         id: 'siyan-sports-plus-1',
         name: 'Siyan Sports +1',
-        number: '0133',
+        number: '0144',
         logo: 'https://c.top4top.io/p_38549762b1.jpeg',
         streamUrl: 'https://l.top4top.io/m_3692ohtpi1.mp4',
         category: 'OTHER'
@@ -1287,7 +1384,7 @@ const channels = [
     {
         id: 'siyan-sports-al-akhbaria',
         name: 'Siyan Sports Al Akhbaria',
-        number: '0134',
+        number: '0145',
         logo: 'https://a.top4top.io/p_3692o3ryh10.jpeg',
         streamUrl: 'https://e.top4top.io/m_3692fwtaw1.mp4',
         category: 'OTHER'
@@ -1295,7 +1392,7 @@ const channels = [
     {
         id: 'siyan-sofra',
         name: 'Siyan Sofra',
-        number: '0135',
+        number: '0146',
         logo: 'https://j.top4top.io/p_3734l7wk91.png',
         streamUrl: 'https://k.top4top.io/m_3734jzrx52.mp4',
         category: 'OTHER'
@@ -1303,7 +1400,7 @@ const channels = [
     {
         id: 'sk1-hd',
         name: 'SK1 HD',
-        number: '0136',
+        number: '0147',
         logo: 'https://g.top4top.io/p_3692u62tj1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
         category: 'OTHER'
@@ -1311,7 +1408,7 @@ const channels = [
     {
         id: 'sk1-sd',
         name: 'SK1 SD',
-        number: '0137',
+        number: '0148',
         logo: 'https://b.top4top.io/p_37323uwmh1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8YpJnJCA/rJspFuGdzsEP5gSzv7f0vQ/watch',
         category: 'OTHER'
@@ -1319,7 +1416,7 @@ const channels = [
     {
         id: 'sk4-hd',
         name: 'SK4 HD',
-        number: '0138',
+        number: '0149',
         logo: 'https://i.top4top.io/p_3692bwtkg3.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG9AriHSiM/-Xn9DgOZkeO61JaSsqiOeg/watch',
         category: 'OTHER'
@@ -1327,7 +1424,7 @@ const channels = [
     {
         id: 'sk4-sd',
         name: 'SK4 SD',
-        number: '0139',
+        number: '0150',
         logo: 'https://j.top4top.io/p_3692l7vwh4.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG9CGujypQ/YghEoEWJKdt_XpdZtpV4kA/watch',
         category: 'OTHER'
@@ -1335,7 +1432,7 @@ const channels = [
     {
         id: 'sk7-hd',
         name: 'SK7 HD',
-        number: '0140',
+        number: '0151',
         logo: 'https://l.top4top.io/p_3903dqqsd2.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
         category: 'OTHER'
@@ -1343,7 +1440,7 @@ const channels = [
     {
         id: 'sk7-sd',
         name: 'SK7 SD',
-        number: '0141',
+        number: '0152',
         logo: 'https://e.top4top.io/p_37018yn3q1.jpeg',
         streamUrl: 'https://www.canva.com/design/Ubg1d0--F0b5rU7kvY1snA/watch',
         category: 'OTHER'
@@ -1351,7 +1448,7 @@ const channels = [
     {
         id: 'balwanaala',
         name: 'BalwaNaala',
-        number: '0142',
+        number: '0153',
         logo: 'https://c.top4top.io/p_3956565z01.jpeg',
         streamUrl: 'https://canva.link/2rt2tvl3icy7a5m',
         category: 'OTHER'
@@ -1359,7 +1456,7 @@ const channels = [
     {
         id: 'balwanaala-2',
         name: 'BalwaNaala 2',
-        number: '0143',
+        number: '0154',
         logo: 'https://d.top4top.io/p_3956yyqet2.jpeg',
         streamUrl: 'https://canva.link/wo7xiljikv3dzjo',
         category: 'OTHER'
@@ -1367,7 +1464,7 @@ const channels = [
     {
         id: 'balwanaala-humor',
         name: 'BalwaNaala Humor',
-        number: '0144',
+        number: '0155',
         logo: 'https://e.top4top.io/p_39568ejc43.jpeg',
         streamUrl: 'https://canva.link/qjd6z7wo5jk9u67',
         category: 'OTHER'
@@ -1375,7 +1472,7 @@ const channels = [
     {
         id: 'balwanaala-kids',
         name: 'BalwaNaala Kids',
-        number: '0145',
+        number: '0156',
         logo: 'https://f.top4top.io/p_3956174nq4.jpeg',
         streamUrl: 'https://canva.link/dsrm7yj1tnreksb',
         category: 'OTHER'
@@ -1383,7 +1480,7 @@ const channels = [
     {
         id: 'balwanaala-4k',
         name: 'BalwaNaala 4K',
-        number: '0146',
+        number: '0157',
         logo: 'https://g.top4top.io/p_3956mwcuo5.jpeg',
         streamUrl: 'https://canva.link/d0apnajecyy7i12',
         category: 'OTHER'
@@ -1391,7 +1488,7 @@ const channels = [
     {
         id: 'tv8-ms',
         name: 'TV8 MS',
-        number: '0147',
+        number: '0158',
         logo: 'https://h.top4top.io/p_3970ycpl21.jpeg',
         streamUrl: 'https://canva.link/a1bpzryfbpj469x',
         category: 'C10SAT'
@@ -1399,7 +1496,7 @@ const channels = [
     {
         id: 'tv8-plus',
         name: 'TV8 Plus',
-        number: '0148',
+        number: '0159',
         logo: 'https://c.top4top.io/p_39724k9e21.jpeg',
         streamUrl: 'https://canva.link/t5ra5yfwrvcy9pz',
         category: 'C10SAT'
@@ -1407,7 +1504,7 @@ const channels = [
     {
         id: 'tv8-action',
         name: 'TV8 Action',
-        number: '0149',
+        number: '0160',
         logo: 'https://e.top4top.io/p_3973oypcm1.jpeg',
         streamUrl: 'https://canva.link/u06k2z0mmz87prr',
         category: 'C10SAT'
@@ -1415,7 +1512,7 @@ const channels = [
     {
         id: 'tv8-crime',
         name: 'TV8 Crime',
-        number: '0150',
+        number: '0161',
         logo: 'https://g.top4top.io/p_3976w9r2w1.jpeg',
         streamUrl: 'https://canva.link/0yeiy8qny1xjyjk',
         category: 'C10SAT'
@@ -1423,7 +1520,7 @@ const channels = [
     {
         id: 'tv8-comedy',
         name: 'TV8 Comedy',
-        number: '0151',
+        number: '0162',
         logo: 'https://k.top4top.io/p_3979qho311.jpeg',
         streamUrl: 'https://canva.link/gwoq1sq9lurf9ub',
         category: 'C10SAT'
@@ -1431,7 +1528,7 @@ const channels = [
     {
         id: 'tv8-drama',
         name: 'TV8 Drama',
-        number: '0152',
+        number: '0163',
         logo: 'https://b.top4top.io/p_3982zlak91.jpeg',
         streamUrl: 'https://canva.link/6fwifecx98bjff0',
         category: 'C10SAT'
@@ -1439,7 +1536,7 @@ const channels = [
     {
         id: 'tv8-select',
         name: 'TV8 Select',
-        number: '0153',
+        number: '0164',
         logo: 'https://j.top4top.io/p_3983s8l9c1.jpeg',
         streamUrl: 'https://canva.link/6kjsqqj8l6w4mo8',
         category: 'C10SAT'
@@ -1447,7 +1544,7 @@ const channels = [
     {
         id: 'tv8-classic',
         name: 'TV8 Classic',
-        number: '0154',
+        number: '0165',
         logo: 'https://k.top4top.io/p_3983ppool2.jpeg',
         streamUrl: 'https://canva.link/6trm95isuihi9hx',
         category: 'C10SAT'
@@ -1455,7 +1552,7 @@ const channels = [
     {
         id: 'tv8-movies',
         name: 'TV8 Movies',
-        number: '0155',
+        number: '0166',
         logo: 'https://l.top4top.io/p_39837qksa3.jpeg',
         streamUrl: 'https://canva.link/0w60fnym7e3tgk7',
         category: 'C10SAT'
@@ -1463,7 +1560,7 @@ const channels = [
     {
         id: 'tv8-massia',
         name: 'TV8 Massia',
-        number: '0156',
+        number: '0167',
         logo: 'https://a.top4top.io/p_3983yk6jr4.jpeg',
         streamUrl: 'https://canva.link/1n6pkx0vg9swzub',
         category: 'C10SAT'
@@ -1471,7 +1568,7 @@ const channels = [
     {
         id: 'tv8-verta',
         name: 'TV8 Verta',
-        number: '0157',
+        number: '0168',
         logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
         streamUrl: 'https://canva.link/248w38aluzv0s5g',
         category: 'C10SAT'
@@ -1479,7 +1576,7 @@ const channels = [
     {
         id: 'on-music-tv',
         name: 'ON Music TV',
-        number: '0158',
+        number: '0169',
         logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
         streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
         category: 'C10SAT'
@@ -2485,6 +2582,10 @@ const movies = [
         ],
         description: 'qessatHobPlot',
         category: 'أفلام مصرية',
+        subCategories: [
+            'أفلام مصرية',
+            'أفلام رومانسية'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-gicgcmdspdi4.html',
         audioTracks: [
             'Arabic'
@@ -11809,6 +11910,14 @@ const series = [
                         description: 'd4_s3e15_desc',
                         streamUrl: 'https://www.youtube.com/embed/M9P6xIYq4W0?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/M9P6xIYq4W0/0.jpg',
+                        ageRating: 7
+                    },
+                    {
+                        episodeNumber: 16,
+                        title: 'd4_s3e16_title',
+                        description: 'd4_s3e16_desc',
+                        streamUrl: 'https://www.youtube.com/embed/w5Z9DnimrJQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/w5Z9DnimrJQ/0.jpg',
                         ageRating: 7
                     }
                 ]
@@ -22676,6 +22785,168 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'epic-center',
+        title: 'epicCenterTitle',
+        year: '2025-',
+        posterUrl: 'https://up6.cc/2026/12/179814297587571.jpeg',
+        ageRating: 16,
+        rating: 8.2,
+        genres: [
+            'Entertainment',
+            'Gaming',
+            'Youth',
+            'Animation',
+            'Comedy'
+        ],
+        description: 'epicCenterPlot',
+        category: 'VirginsOne',
+        subCategories: [
+            'VirginsOne',
+            'D Television',
+            'VIVA',
+            'Viva'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'epicCenter_s1e1_title',
+                        description: 'epicCenter_s1e1_desc',
+                        streamUrl: 'https://www.youtube.com/embed/C53QhDA9EQI?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/C53QhDA9EQI/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'epicCenter_s1e2_title',
+                        description: 'epicCenter_s1e2_desc',
+                        streamUrl: 'https://www.youtube.com/embed/yZeaXQviTos?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/yZeaXQviTos/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'epicCenter_s1e3_title',
+                        description: 'epicCenter_s1e3_desc',
+                        streamUrl: 'https://www.youtube.com/embed/5Npgvlsnx4U?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/5Npgvlsnx4U/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'epicCenter_s1e4_title',
+                        description: 'epicCenter_s1e4_desc',
+                        streamUrl: 'https://www.youtube.com/embed/x1N8FZJvud0?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/x1N8FZJvud0/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'epicCenter_s1e5_title',
+                        description: 'epicCenter_s1e5_desc',
+                        streamUrl: 'https://www.youtube.com/embed/EmhSlZlcKIE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/EmhSlZlcKIE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'epicCenter_s1e6_title',
+                        description: 'epicCenter_s1e6_desc',
+                        streamUrl: 'https://www.youtube.com/embed/E5ARuqv3EKM?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/E5ARuqv3EKM/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'epicCenter_s1e7_title',
+                        description: 'epicCenter_s1e7_desc',
+                        streamUrl: 'https://www.youtube.com/embed/Uuk15IywC_Y?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/Uuk15IywC_Y/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'epicCenter_s1e8_title',
+                        description: 'epicCenter_s1e8_desc',
+                        streamUrl: 'https://www.youtube.com/embed/dYKPSZuhqhE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/dYKPSZuhqhE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'epicCenter_s1e9_title',
+                        description: 'epicCenter_s1e9_desc',
+                        streamUrl: 'https://www.youtube.com/embed/ZZ1uRxOtWTE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/ZZ1uRxOtWTE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'epicCenter_s1e10_title',
+                        description: 'epicCenter_s1e10_desc',
+                        streamUrl: 'https://www.youtube.com/embed/6aSkyWeRhBM?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/6aSkyWeRhBM/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'epicCenter_s1e11_title',
+                        description: 'epicCenter_s1e11_desc',
+                        streamUrl: 'https://www.youtube.com/embed/_1HbUOJCBAo?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/_1HbUOJCBAo/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'epicCenter_s1e12_title',
+                        description: 'epicCenter_s1e12_desc',
+                        streamUrl: 'https://www.youtube.com/embed/OT65QV8vecA?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/OT65QV8vecA/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'epicCenter_s1e13_title',
+                        description: 'epicCenter_s1e13_desc',
+                        streamUrl: 'https://www.youtube.com/embed/XJPysr24guA?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/XJPysr24guA/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 14,
+                        title: 'epicCenter_s1e14_title',
+                        description: 'epicCenter_s1e14_desc',
+                        streamUrl: 'https://www.youtube.com/embed/HbIse2wA91w?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/HbIse2wA91w/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'epicCenter_s1e15_title',
+                        description: 'epicCenter_s1e15_desc',
+                        streamUrl: 'https://www.youtube.com/embed/Efmv1Py8hEQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/Efmv1Py8hEQ/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 16,
+                        title: 'epicCenter_s1e16_title',
+                        description: 'epicCenter_s1e16_desc',
+                        streamUrl: 'https://www.youtube.com/embed/k4H0PCBtwGE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/k4H0PCBtwGE/hqdefault.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -22736,6 +23007,46 @@ const C10SAT_REMOVED_CHANNEL_IDS = [
     'jadiria-minescope',
     'donstar-al-shabab'
 ];
+const MBC_CHANNEL_IDS = [
+    'mbc1',
+    'mbc2',
+    'mbc3',
+    'mbc4',
+    'mbc5',
+    'mbc6',
+    'mbc-drama',
+    'mbc-action',
+    'mbc-max',
+    'mbc-masr',
+    'mbc-masr-2',
+    'mbc-iraq',
+    'mbc-persia',
+    'mbc-plus-drama',
+    'mbc-plus-variety'
+];
+const MBC_CHANNEL_SET = new Set(MBC_CHANNEL_IDS);
+function getMbcChannels() {
+    return channels.filter((c)=>MBC_CHANNEL_SET.has(c.id));
+}
+const ROTANA_CHANNEL_IDS = [
+    'rotana-cinema-ksa',
+    'rotana-cinema-egy',
+    'rotana-khalejia',
+    'rotana-comedy',
+    'rotana-drama',
+    'rotana-classic',
+    'rotana-mousica',
+    'rotana-clip',
+    'rotana-al-shabab',
+    'rotana-bedaya',
+    'rotana-abu-dhabi',
+    'lbc-sat',
+    'al-resalah-tv'
+];
+const ROTANA_CHANNEL_SET = new Set(ROTANA_CHANNEL_IDS);
+function getRotanaChannels() {
+    return channels.filter((c)=>ROTANA_CHANNEL_SET.has(c.id));
+}
 function getOtherChannels() {
     const baseOther = channels.filter((c)=>c.category === 'OTHER');
     const extra = [
@@ -22743,10 +23054,10 @@ function getOtherChannels() {
         'nbn2'
     ].map((id)=>channels.find((c)=>c.id === id)).filter((c)=>Boolean(c));
     return [
-        ...baseOther.slice(0, 18),
+        ...baseOther.slice(0, 29),
         ...extra,
-        ...baseOther.slice(18)
-    ];
+        ...baseOther.slice(29)
+    ].filter((c)=>!MBC_CHANNEL_SET.has(c.id) && !ROTANA_CHANNEL_SET.has(c.id));
 }
 const C10SAT_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
 const C10SAT_VONIX_IDS = [
@@ -22762,9 +23073,11 @@ function getC10SatChannels() {
     const vonix = C10SAT_VONIX_IDS.map((id)=>base.find((c)=>c.id === id)).filter((c)=>Boolean(c));
     const rest = base.filter((c)=>!C10SAT_VONIX_SET.has(c.id));
     return [
-        ...rest.slice(0, 43),
-        ...vonix,
-        ...rest.slice(43)
+        ...rest.slice(0, 38),
+        ...vonix.slice(0, 4),
+        ...rest.slice(38, 39),
+        ...vonix.slice(4),
+        ...rest.slice(39)
     ];
 }
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
@@ -23153,19 +23466,31 @@ function ChannelsSidebar(param) {
                     type: 'image'
                 },
                 {
-                    name: "03. ".concat(t('other')),
-                    id: 'other',
+                    name: '03. MBC',
+                    id: 'mbc',
                     icon: 'https://a.top4top.io/p_37640qpys1.png',
                     type: 'image'
                 },
                 {
-                    name: '04. Yiv',
+                    name: '04. Rotana',
+                    id: 'rotana',
+                    icon: 'https://up6.cc/2026/12/179822720295781.png',
+                    type: 'image'
+                },
+                {
+                    name: "05. ".concat(t('other')),
+                    id: 'other',
+                    icon: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$app$2d$logo$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getAppLogo"])(),
+                    type: 'image'
+                },
+                {
+                    name: '06. Yiv',
                     id: 'yiv',
                     icon: 'https://a.top4top.io/p_39668objp1.png',
                     type: 'image'
                 },
                 {
-                    name: '05. C10SAT',
+                    name: '07. C10SAT',
                     id: 'c10sat',
                     icon: 'https://f.top4top.io/p_3690gy8zy1.png',
                     type: 'image'
@@ -23197,6 +23522,14 @@ function ChannelsSidebar(param) {
                     initialCat = 'favorites';
                 } else if (context === 'our-channels' && (currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'OUR_CHANNELS') {
                     initialCat = 'our-channels';
+                } else if (context === 'mbc' && (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getMbcChannels"])().some({
+                    "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
+                }["ChannelsSidebar.useEffect"])) {
+                    initialCat = 'mbc';
+                } else if (context === 'rotana' && (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getRotanaChannels"])().some({
+                    "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
+                }["ChannelsSidebar.useEffect"])) {
+                    initialCat = 'rotana';
                 } else if (context === 'other' && (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getOtherChannels"])().some({
                     "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
                 }["ChannelsSidebar.useEffect"])) {
@@ -23213,6 +23546,12 @@ function ChannelsSidebar(param) {
                     // Global Fallback priority
                     if (favs.has(currentChannelId)) initialCat = 'favorites';
                     else if ((currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'OUR_CHANNELS') initialCat = 'our-channels';
+                    else if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getMbcChannels"])().some({
+                        "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
+                    }["ChannelsSidebar.useEffect"])) initialCat = 'mbc';
+                    else if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getRotanaChannels"])().some({
+                        "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
+                    }["ChannelsSidebar.useEffect"])) initialCat = 'rotana';
                     else if ((currentChannel === null || currentChannel === void 0 ? void 0 : currentChannel.category) === 'OTHER') initialCat = 'other';
                     else if ((0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getC10SatChannels"])().some({
                         "ChannelsSidebar.useEffect": (c)=>c.id === currentChannelId
@@ -23292,6 +23631,12 @@ function ChannelsSidebar(param) {
                     "ChannelsSidebar.useMemo[filteredChannels]": (channel)=>favorites.has(channel.id)
                 }["ChannelsSidebar.useMemo[filteredChannels]"]);
             }
+            if (selectedCategory === 'mbc') {
+                return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getMbcChannels"])();
+            }
+            if (selectedCategory === 'rotana') {
+                return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getRotanaChannels"])();
+            }
             if (selectedCategory === 'other') {
                 return (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getOtherChannels"])();
             }
@@ -23329,6 +23674,16 @@ function ChannelsSidebar(param) {
         }
     };
     const getChannelSubtitle = (channel)=>{
+        if (selectedCategory === 'mbc') {
+            const mbcChannels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getMbcChannels"])();
+            const index = mbcChannels.findIndex((c)=>c.id === channel.id);
+            if (index !== -1) return (index + 1).toString().padStart(4, '0');
+        }
+        if (selectedCategory === 'rotana') {
+            const rotanaChannels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getRotanaChannels"])();
+            const index = rotanaChannels.findIndex((c)=>c.id === channel.id);
+            if (index !== -1) return (index + 1).toString().padStart(4, '0');
+        }
         if (selectedCategory === 'other') {
             const otherChannels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getOtherChannels"])();
             const index = otherChannels.findIndex((c)=>c.id === channel.id);
@@ -23358,7 +23713,7 @@ function ChannelsSidebar(param) {
                     children: t('categories')
                 }, void 0, false, {
                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                    lineNumber: 187,
+                    lineNumber: 211,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23383,13 +23738,13 @@ function ChannelsSidebar(param) {
                                                         className: "h-5 w-5 text-red-500 fill-current"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 210,
+                                                        lineNumber: 234,
                                                         columnNumber: 41
                                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(category.icon, {
                                                         className: "h-5 w-5 text-primary"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 211,
+                                                        lineNumber: 235,
                                                         columnNumber: 41
                                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         className: "relative w-full h-full p-1",
@@ -23400,17 +23755,17 @@ function ChannelsSidebar(param) {
                                                             className: "object-contain"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                            lineNumber: 214,
+                                                            lineNumber: 238,
                                                             columnNumber: 41
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 213,
+                                                        lineNumber: 237,
                                                         columnNumber: 37
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                    lineNumber: 207,
+                                                    lineNumber: 231,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23418,28 +23773,28 @@ function ChannelsSidebar(param) {
                                                     children: category.name
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                    lineNumber: 218,
+                                                    lineNumber: 242,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, category.id, true, {
                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                            lineNumber: 196,
+                                            lineNumber: 220,
                                             columnNumber: 25
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                    lineNumber: 194,
+                                    lineNumber: 218,
                                     columnNumber: 17
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                lineNumber: 193,
+                                lineNumber: 217,
                                 columnNumber: 16
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                            lineNumber: 192,
+                            lineNumber: 216,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23452,12 +23807,12 @@ function ChannelsSidebar(param) {
                                         length: 8
                                     }).map((_, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(ChannelItemSkeleton, {}, index, false, {
                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                            lineNumber: 235,
+                                            lineNumber: 259,
                                             columnNumber: 74
                                         }, this))
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                    lineNumber: 234,
+                                    lineNumber: 258,
                                     columnNumber: 25
                                 }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "flex flex-col py-2",
@@ -23477,12 +23832,12 @@ function ChannelsSidebar(param) {
                                                             className: "object-cover"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                            lineNumber: 251,
+                                                            lineNumber: 275,
                                                             columnNumber: 41
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 250,
+                                                        lineNumber: 274,
                                                         columnNumber: 37
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23493,7 +23848,7 @@ function ChannelsSidebar(param) {
                                                                 children: channel.name
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                                lineNumber: 257,
+                                                                lineNumber: 281,
                                                                 columnNumber: 41
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -23501,19 +23856,19 @@ function ChannelsSidebar(param) {
                                                                 children: getChannelSubtitle(channel)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                                lineNumber: 258,
+                                                                lineNumber: 282,
                                                                 columnNumber: 41
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 253,
+                                                        lineNumber: 277,
                                                         columnNumber: 37
                                                     }, this)
                                                 ]
                                             }, channel.id, true, {
                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                lineNumber: 240,
+                                                lineNumber: 264,
                                                 columnNumber: 33
                                             }, this)),
                                         !loadingCategory && filteredChannels.length === 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -23525,7 +23880,7 @@ function ChannelsSidebar(param) {
                                                         children: t('noFavoriteChannels')
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 268,
+                                                        lineNumber: 292,
                                                         columnNumber: 41
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -23533,7 +23888,7 @@ function ChannelsSidebar(param) {
                                                         children: t('addFavoriteChannels')
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                        lineNumber: 269,
+                                                        lineNumber: 293,
                                                         columnNumber: 41
                                                     }, this)
                                                 ]
@@ -23542,45 +23897,45 @@ function ChannelsSidebar(param) {
                                                 children: t('noResultsFound')
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                                lineNumber: 272,
+                                                lineNumber: 296,
                                                 columnNumber: 41
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                                            lineNumber: 265,
+                                            lineNumber: 289,
                                             columnNumber: 33
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                                    lineNumber: 238,
+                                    lineNumber: 262,
                                     columnNumber: 25
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/channels-sidebar.tsx",
-                                lineNumber: 232,
+                                lineNumber: 256,
                                 columnNumber: 17
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/channels-sidebar.tsx",
-                            lineNumber: 231,
+                            lineNumber: 255,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/channels-sidebar.tsx",
-                    lineNumber: 189,
+                    lineNumber: 213,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/channels-sidebar.tsx",
-            lineNumber: 183,
+            lineNumber: 207,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/channels-sidebar.tsx",
-        lineNumber: 182,
+        lineNumber: 206,
         columnNumber: 5
     }, this);
 }
@@ -23789,7 +24144,31 @@ function CustomVideoPlayer(param) {
             setLogo((0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$app$2d$logo$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getAppLogo"])());
         }
     }["CustomVideoPlayer.useEffect"], []);
-    const isLive = src.toLowerCase().endsWith('.m3u8');
+    const isHlsUrl = (url)=>/\.m3u8($|[?#&])/i.test(url) || url.toLowerCase().includes('.m3u8') || url.includes('/api/hls-proxy');
+    const needsProxy = (url)=>{
+        try {
+            const host = new URL(url).hostname.toLowerCase();
+            return host.includes('rotana.hibridcdn.net') || host.endsWith('.rotana.net') || host === 'rotana.net';
+        } catch (e) {
+            return false;
+        }
+    };
+    const toProxyUrl = (url)=>"/api/hls-proxy?url=".concat(encodeURIComponent(url));
+    const [useProxy, setUseProxy] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
+        "CustomVideoPlayer.useState": ()=>needsProxy(src)
+    }["CustomVideoPlayer.useState"]);
+    const [streamError, setStreamError] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
+    const [retryToken, setRetryToken] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "CustomVideoPlayer.useEffect": ()=>{
+            setUseProxy(needsProxy(src));
+            setStreamError(null);
+        }
+    }["CustomVideoPlayer.useEffect"], [
+        src
+    ]);
+    const isLive = isHlsUrl(src);
+    const resolvedSrc = isLive && useProxy && !src.startsWith('/api/hls-proxy') ? toProxyUrl(src) : src;
     const handleMouseEnter = ()=>{
         if (hideControls) return;
         if (controlsTimeoutRef.current) {
@@ -23819,26 +24198,80 @@ function CustomVideoPlayer(param) {
             const video = videoRef.current;
             if (!video) return;
             let hls = null;
+            let networkRetries = 0;
             // Reset player state when source changes
             setIsPlaying(false);
             setProgress(0);
             setCurrentTime(0);
-            if (src.toLowerCase().endsWith('.m3u8')) {
+            setStreamError(null);
+            const attemptAutoPlay = {
+                "CustomVideoPlayer.useEffect.attemptAutoPlay": ()=>{
+                    video.play().catch({
+                        "CustomVideoPlayer.useEffect.attemptAutoPlay": ()=>{
+                            // Fallback to muted autoplay if browser blocks unmuted autoplay
+                            if (!video.muted) {
+                                video.muted = true;
+                                setIsMuted(true);
+                                video.play().catch({
+                                    "CustomVideoPlayer.useEffect.attemptAutoPlay": ()=>{}
+                                }["CustomVideoPlayer.useEffect.attemptAutoPlay"]);
+                            }
+                        }
+                    }["CustomVideoPlayer.useEffect.attemptAutoPlay"]);
+                }
+            }["CustomVideoPlayer.useEffect.attemptAutoPlay"];
+            if (isHlsUrl(resolvedSrc)) {
                 if (__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].isSupported()) {
                     hls = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"]({
                         autoStartLoad: true,
-                        startPosition: 0,
+                        startPosition: -1,
+                        enableWorker: true,
+                        lowLatencyMode: true,
+                        backBufferLength: 90,
                         debug: false
                     });
-                    hls.loadSource(src);
+                    hls.loadSource(resolvedSrc);
                     hls.attachMedia(video);
+                    hls.on(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].Events.MANIFEST_PARSED, {
+                        "CustomVideoPlayer.useEffect": ()=>{
+                            attemptAutoPlay();
+                        }
+                    }["CustomVideoPlayer.useEffect"]);
+                    hls.on(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].Events.ERROR, {
+                        "CustomVideoPlayer.useEffect": (_event, data)=>{
+                            if (!data.fatal) return;
+                            if (data.type === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].ErrorTypes.NETWORK_ERROR) {
+                                if (!useProxy && !src.startsWith('/api/hls-proxy')) {
+                                    setUseProxy(true);
+                                    return;
+                                }
+                                if (networkRetries < 3) {
+                                    networkRetries += 1;
+                                    hls === null || hls === void 0 ? void 0 : hls.startLoad();
+                                    return;
+                                }
+                                setStreamError(direction === 'rtl' ? 'تعذر تحميل هذا البث المباشر.' : 'Unable to load this live stream.');
+                                hls === null || hls === void 0 ? void 0 : hls.destroy();
+                            } else if (data.type === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].ErrorTypes.MEDIA_ERROR) {
+                                hls === null || hls === void 0 ? void 0 : hls.recoverMediaError();
+                            } else {
+                                setStreamError(direction === 'rtl' ? 'تعذر تشغيل هذا البث المباشر.' : 'Unable to play this live stream.');
+                                hls === null || hls === void 0 ? void 0 : hls.destroy();
+                            }
+                        }
+                    }["CustomVideoPlayer.useEffect"]);
                 } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
-                    video.src = src;
+                    video.src = resolvedSrc;
+                    video.addEventListener('loadedmetadata', attemptAutoPlay, {
+                        once: true
+                    });
+                } else {
+                    setStreamError('HLS playback is not supported in this browser.');
                 }
             } else {
                 // Only update src if it's different to prevent reset on re-render
-                if (video.src !== src) {
-                    video.src = src;
+                if (video.src !== resolvedSrc) {
+                    video.src = resolvedSrc;
                 }
             }
             const handlePlay = {
@@ -23849,7 +24282,7 @@ function CustomVideoPlayer(param) {
             }["CustomVideoPlayer.useEffect.handlePause"];
             const handleTimeUpdate = {
                 "CustomVideoPlayer.useEffect.handleTimeUpdate": ()=>{
-                    if (!isNaN(video.duration)) {
+                    if (!isNaN(video.duration) && isFinite(video.duration)) {
                         setCurrentTime(video.currentTime);
                         setProgress(video.currentTime / video.duration * 100);
                     }
@@ -23857,7 +24290,9 @@ function CustomVideoPlayer(param) {
             }["CustomVideoPlayer.useEffect.handleTimeUpdate"];
             const handleLoadedMetadata = {
                 "CustomVideoPlayer.useEffect.handleLoadedMetadata": ()=>{
-                    setDuration(video.duration);
+                    if (isFinite(video.duration)) {
+                        setDuration(video.duration);
+                    }
                 }
             }["CustomVideoPlayer.useEffect.handleLoadedMetadata"];
             const handleEnded = {
@@ -23886,7 +24321,11 @@ function CustomVideoPlayer(param) {
             })["CustomVideoPlayer.useEffect"];
         }
     }["CustomVideoPlayer.useEffect"], [
-        src
+        resolvedSrc,
+        src,
+        useProxy,
+        retryToken,
+        direction
     ]);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "CustomVideoPlayer.useEffect": ()=>{
@@ -24014,7 +24453,7 @@ function CustomVideoPlayer(param) {
                 loop: loop
             }, void 0, false, {
                 fileName: "[project]/src/components/custom-video-player.tsx",
-                lineNumber: 269,
+                lineNumber: 340,
                 columnNumber: 7
             }, this),
             !hideControls && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24030,7 +24469,7 @@ function CustomVideoPlayer(param) {
                                     children: formatTime(currentTime)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 290,
+                                    lineNumber: 361,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$slider$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Slider"], {
@@ -24043,20 +24482,20 @@ function CustomVideoPlayer(param) {
                                     className: "w-full"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 291,
+                                    lineNumber: 362,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: formatTime(duration)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 298,
+                                    lineNumber: 369,
                                     columnNumber: 21
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/custom-video-player.tsx",
-                            lineNumber: 289,
+                            lineNumber: 360,
                             columnNumber: 17
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24065,67 +24504,63 @@ function CustomVideoPlayer(param) {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "flex items-center gap-1 md:gap-2",
                                     children: [
-                                        !isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                    variant: "ghost",
-                                                    size: "icon",
-                                                    className: "text-white hover:bg-white/10",
-                                                    onClick: handleRewind,
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RewindIcon, {
-                                                        className: "w-5 h-5 md:w-6 md:h-6"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 307,
-                                                        columnNumber: 33
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 306,
-                                                    columnNumber: 29
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                    variant: "ghost",
-                                                    size: "icon",
-                                                    className: "text-white hover:bg-white/10",
-                                                    onClick: togglePlayPause,
-                                                    children: isPlaying ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {
-                                                        className: "w-6 h-6 md:w-8 md:h-8"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 310,
-                                                        columnNumber: 46
-                                                    }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
-                                                        className: "w-6 h-6 md:w-8 md:h-8"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 310,
-                                                        columnNumber: 92
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 309,
-                                                    columnNumber: 29
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                    variant: "ghost",
-                                                    size: "icon",
-                                                    className: "text-white hover:bg-white/10",
-                                                    onClick: handleFastForward,
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FastForwardIcon, {
-                                                        className: "w-5 h-5 md:w-6 md:h-6"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 313,
-                                                        columnNumber: 33
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 312,
-                                                    columnNumber: 29
-                                                }, this)
-                                            ]
-                                        }, void 0, true),
+                                        !isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                                            variant: "ghost",
+                                            size: "icon",
+                                            className: "text-white hover:bg-white/10",
+                                            onClick: handleRewind,
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RewindIcon, {
+                                                className: "w-5 h-5 md:w-6 md:h-6"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 377,
+                                                columnNumber: 33
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/custom-video-player.tsx",
+                                            lineNumber: 376,
+                                            columnNumber: 29
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                                            variant: "ghost",
+                                            size: "icon",
+                                            className: "text-white hover:bg-white/10",
+                                            onClick: togglePlayPause,
+                                            children: isPlaying ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {
+                                                className: "w-6 h-6 md:w-8 md:h-8"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 381,
+                                                columnNumber: 42
+                                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
+                                                className: "w-6 h-6 md:w-8 md:h-8"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 381,
+                                                columnNumber: 88
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/custom-video-player.tsx",
+                                            lineNumber: 380,
+                                            columnNumber: 25
+                                        }, this),
+                                        !isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                                            variant: "ghost",
+                                            size: "icon",
+                                            className: "text-white hover:bg-white/10",
+                                            onClick: handleFastForward,
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FastForwardIcon, {
+                                                className: "w-5 h-5 md:w-6 md:h-6"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 385,
+                                                columnNumber: 33
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/custom-video-player.tsx",
+                                            lineNumber: 384,
+                                            columnNumber: 29
+                                        }, this),
                                         isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "flex items-center gap-2 px-2",
                                             children: [
@@ -24133,7 +24568,7 @@ function CustomVideoPlayer(param) {
                                                     className: "w-2 h-2 rounded-full bg-red-600 animate-pulse"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 319,
+                                                    lineNumber: 390,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -24141,19 +24576,19 @@ function CustomVideoPlayer(param) {
                                                     children: "Live"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 320,
+                                                    lineNumber: 391,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 318,
+                                            lineNumber: 389,
                                             columnNumber: 25
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 303,
+                                    lineNumber: 374,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24169,12 +24604,12 @@ function CustomVideoPlayer(param) {
                                                     onClick: toggleMute,
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(VolumeIcon, {}, void 0, false, {
                                                         fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 328,
+                                                        lineNumber: 399,
                                                         columnNumber: 33
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 327,
+                                                    lineNumber: 398,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$slider$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Slider"], {
@@ -24187,13 +24622,13 @@ function CustomVideoPlayer(param) {
                                                     className: "w-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 330,
+                                                    lineNumber: 401,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 326,
+                                            lineNumber: 397,
                                             columnNumber: 25
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$popover$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Popover"], {
@@ -24210,17 +24645,17 @@ function CustomVideoPlayer(param) {
                                                         className: "text-white hover:bg-white/10",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$settings$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Settings$3e$__["Settings"], {}, void 0, false, {
                                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                                            lineNumber: 342,
+                                                            lineNumber: 413,
                                                             columnNumber: 37
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 341,
+                                                        lineNumber: 412,
                                                         columnNumber: 33
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 340,
+                                                    lineNumber: 411,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$popover$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PopoverContent"], {
@@ -24235,7 +24670,7 @@ function CustomVideoPlayer(param) {
                                                                 children: t('speed')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                lineNumber: 347,
+                                                                lineNumber: 418,
                                                                 columnNumber: 37
                                                             }, this),
                                                             playbackRates.map((rate)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
@@ -24247,7 +24682,7 @@ function CustomVideoPlayer(param) {
                                                                             className: "w-4 h-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                            lineNumber: 350,
+                                                                            lineNumber: 421,
                                                                             columnNumber: 71
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -24255,13 +24690,13 @@ function CustomVideoPlayer(param) {
                                                                             children: rate === 1 ? t('normal') : "".concat(rate, "x")
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                            lineNumber: 351,
+                                                                            lineNumber: 422,
                                                                             columnNumber: 45
                                                                         }, this)
                                                                     ]
                                                                 }, rate, true, {
                                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                    lineNumber: 349,
+                                                                    lineNumber: 420,
                                                                     columnNumber: 41
                                                                 }, this)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24269,7 +24704,7 @@ function CustomVideoPlayer(param) {
                                                                 children: t('quality')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                lineNumber: 354,
+                                                                lineNumber: 425,
                                                                 columnNumber: 37
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24277,24 +24712,24 @@ function CustomVideoPlayer(param) {
                                                                 children: t('captions')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                lineNumber: 355,
+                                                                lineNumber: 426,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 346,
+                                                        lineNumber: 417,
                                                         columnNumber: 29
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 345,
+                                                    lineNumber: 416,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 339,
+                                            lineNumber: 410,
                                             columnNumber: 25
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$safe$2d$image$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -24306,33 +24741,33 @@ function CustomVideoPlayer(param) {
                                             "data-ai-hint": "app logo"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 360,
+                                            lineNumber: 431,
                                             columnNumber: 25
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 325,
+                                    lineNumber: 396,
                                     columnNumber: 21
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/custom-video-player.tsx",
-                            lineNumber: 302,
+                            lineNumber: 373,
                             columnNumber: 17
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/custom-video-player.tsx",
-                    lineNumber: 287,
+                    lineNumber: 358,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/custom-video-player.tsx",
-                lineNumber: 279,
+                lineNumber: 350,
                 columnNumber: 9
             }, this),
-            !isPlaying && !hideControls && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            !isPlaying && !streamError && !hideControls && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "absolute inset-0 flex items-center justify-center pointer-events-none bg-black/20",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "bg-black/50 rounded-full p-4",
@@ -24340,27 +24775,58 @@ function CustomVideoPlayer(param) {
                         className: "h-12 w-12 md:h-16 md:h-16 text-white"
                     }, void 0, false, {
                         fileName: "[project]/src/components/custom-video-player.tsx",
-                        lineNumber: 370,
+                        lineNumber: 441,
                         columnNumber: 17
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/custom-video-player.tsx",
-                    lineNumber: 369,
+                    lineNumber: 440,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/custom-video-player.tsx",
-                lineNumber: 368,
+                lineNumber: 439,
+                columnNumber: 10
+            }, this),
+            streamError && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "absolute inset-0 flex flex-col items-center justify-center gap-3 bg-black/80 px-6 text-center z-20",
+                onClick: handleControlsInteraction,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: "text-sm font-medium text-white",
+                        children: streamError
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/custom-video-player.tsx",
+                        lineNumber: 448,
+                        columnNumber: 13
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                        size: "sm",
+                        variant: "secondary",
+                        onClick: ()=>{
+                            setStreamError(null);
+                            setRetryToken((prev)=>prev + 1);
+                        },
+                        children: "Retry"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/custom-video-player.tsx",
+                        lineNumber: 449,
+                        columnNumber: 13
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/custom-video-player.tsx",
+                lineNumber: 447,
                 columnNumber: 10
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/custom-video-player.tsx",
-        lineNumber: 262,
+        lineNumber: 333,
         columnNumber: 5
     }, this);
 }
-_s(CustomVideoPlayer, "TvV9L0bgKYC1p+12+XJq9siwWZw=", false, function() {
+_s(CustomVideoPlayer, "D4+XKEAZm+EXqUD5HSM1EZInaTs=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$contexts$2f$language$2d$context$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLanguage"]
     ];
@@ -24534,7 +25000,19 @@ function ChannelPlayerPage() {
         if (channel.category === 'OUR_CHANNELS') {
             return channel.number;
         }
-        // 2. If browsing context was Other, use Other localized numbering
+        // 2. If browsing context was MBC, use MBC localized numbering
+        if (context === 'mbc') {
+            const mbcChannels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getMbcChannels"])();
+            const index = mbcChannels.findIndex((c)=>c.id === channel.id);
+            if (index !== -1) return (index + 1).toString().padStart(4, '0');
+        }
+        // 3. If browsing context was Rotana, use Rotana localized numbering
+        if (context === 'rotana') {
+            const rotanaChannels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getRotanaChannels"])();
+            const index = rotanaChannels.findIndex((c)=>c.id === channel.id);
+            if (index !== -1) return (index + 1).toString().padStart(4, '0');
+        }
+        // 4. If browsing context was Other, use Other localized numbering
         if (context === 'other') {
             const otherChannels = (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$data$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getOtherChannels"])();
             const index = otherChannels.findIndex((c)=>c.id === channel.id);
@@ -24567,7 +25045,7 @@ function ChannelPlayerPage() {
                         hideControls: isOurChannel
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                        lineNumber: 181,
+                        lineNumber: 195,
                         columnNumber: 13
                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("iframe", {
                         src: streamUrl,
@@ -24578,7 +25056,7 @@ function ChannelPlayerPage() {
                         allowFullScreen: true
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                        lineNumber: 187,
+                        lineNumber: 201,
                         columnNumber: 13
                     }, this)),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24591,12 +25069,12 @@ function ChannelPlayerPage() {
                                     className: "h-6 w-6"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                    lineNumber: 204,
+                                    lineNumber: 218,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                lineNumber: 203,
+                                lineNumber: 217,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24611,7 +25089,7 @@ function ChannelPlayerPage() {
                                                 children: currentChannel.name
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                                lineNumber: 212,
+                                                lineNumber: 226,
                                                 columnNumber: 19
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -24619,13 +25097,13 @@ function ChannelPlayerPage() {
                                                 children: getLocalizedChannelNumber(currentChannel)
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                                lineNumber: 213,
+                                                lineNumber: 227,
                                                 columnNumber: 19
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                        lineNumber: 211,
+                                        lineNumber: 225,
                                         columnNumber: 15
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24637,30 +25115,30 @@ function ChannelPlayerPage() {
                                             className: "object-cover"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                            lineNumber: 216,
+                                            lineNumber: 230,
                                             columnNumber: 17
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                        lineNumber: 215,
+                                        lineNumber: 229,
                                         columnNumber: 15
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                                lineNumber: 207,
+                                lineNumber: 221,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                        lineNumber: 198,
+                        lineNumber: 212,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                lineNumber: 174,
+                lineNumber: 188,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$channels$2d$sidebar$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -24669,7 +25147,7 @@ function ChannelPlayerPage() {
                 currentChannelId: currentChannel.id
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/channels/[id]/page.tsx",
-                lineNumber: 221,
+                lineNumber: 235,
                 columnNumber: 7
             }, this)
         ]

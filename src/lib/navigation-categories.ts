@@ -16,9 +16,11 @@ export const CHANNELS_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'our-channels', labelKey: 'ourChannels' },
   { id: 'favorites', labelKey: 'favorites', numbered: true },
   { id: 'all', labelKey: 'all', numbered: true },
+  { id: 'mbc', staticLabel: 'MBC', numbered: true },
+  { id: 'rotana', staticLabel: 'Rotana', numbered: true },
   { id: 'other', labelKey: 'other', numbered: true },
-  { id: 'yiv', staticLabel: '04. Yiv' },
-  { id: 'c10sat', staticLabel: '05. C10SAT' },
+  { id: 'yiv', staticLabel: '06. Yiv' },
+  { id: 'c10sat', staticLabel: '07. C10SAT' },
 ];
 
 export const MOVIES_PAGE_CHIPS: NavigationChipDef[] = [
