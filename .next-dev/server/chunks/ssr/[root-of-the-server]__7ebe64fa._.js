@@ -2643,6 +2643,10 @@ const movies = [
         ],
         description: 'qessatHobPlot',
         category: 'أفلام مصرية',
+        subCategories: [
+            'أفلام مصرية',
+            'أفلام رومانسية'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-gicgcmdspdi4.html',
         audioTracks: [
             'Arabic'
@@ -11967,6 +11971,14 @@ const series = [
                         description: 'd4_s3e15_desc',
                         streamUrl: 'https://www.youtube.com/embed/M9P6xIYq4W0?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/M9P6xIYq4W0/0.jpg',
+                        ageRating: 7
+                    },
+                    {
+                        episodeNumber: 16,
+                        title: 'd4_s3e16_title',
+                        description: 'd4_s3e16_desc',
+                        streamUrl: 'https://www.youtube.com/embed/w5Z9DnimrJQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/w5Z9DnimrJQ/0.jpg',
                         ageRating: 7
                     }
                 ]
@@ -22903,6 +22915,94 @@ const series = [
                         description: 'epicCenter_s1e5_desc',
                         streamUrl: 'https://www.youtube.com/embed/EmhSlZlcKIE?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/EmhSlZlcKIE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'epicCenter_s1e6_title',
+                        description: 'epicCenter_s1e6_desc',
+                        streamUrl: 'https://www.youtube.com/embed/E5ARuqv3EKM?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/E5ARuqv3EKM/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'epicCenter_s1e7_title',
+                        description: 'epicCenter_s1e7_desc',
+                        streamUrl: 'https://www.youtube.com/embed/Uuk15IywC_Y?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/Uuk15IywC_Y/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'epicCenter_s1e8_title',
+                        description: 'epicCenter_s1e8_desc',
+                        streamUrl: 'https://www.youtube.com/embed/dYKPSZuhqhE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/dYKPSZuhqhE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'epicCenter_s1e9_title',
+                        description: 'epicCenter_s1e9_desc',
+                        streamUrl: 'https://www.youtube.com/embed/ZZ1uRxOtWTE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/ZZ1uRxOtWTE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'epicCenter_s1e10_title',
+                        description: 'epicCenter_s1e10_desc',
+                        streamUrl: 'https://www.youtube.com/embed/6aSkyWeRhBM?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/6aSkyWeRhBM/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'epicCenter_s1e11_title',
+                        description: 'epicCenter_s1e11_desc',
+                        streamUrl: 'https://www.youtube.com/embed/_1HbUOJCBAo?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/_1HbUOJCBAo/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'epicCenter_s1e12_title',
+                        description: 'epicCenter_s1e12_desc',
+                        streamUrl: 'https://www.youtube.com/embed/OT65QV8vecA?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/OT65QV8vecA/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'epicCenter_s1e13_title',
+                        description: 'epicCenter_s1e13_desc',
+                        streamUrl: 'https://www.youtube.com/embed/XJPysr24guA?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/XJPysr24guA/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 14,
+                        title: 'epicCenter_s1e14_title',
+                        description: 'epicCenter_s1e14_desc',
+                        streamUrl: 'https://www.youtube.com/embed/HbIse2wA91w?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/HbIse2wA91w/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'epicCenter_s1e15_title',
+                        description: 'epicCenter_s1e15_desc',
+                        streamUrl: 'https://www.youtube.com/embed/Efmv1Py8hEQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/Efmv1Py8hEQ/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 16,
+                        title: 'epicCenter_s1e16_title',
+                        description: 'epicCenter_s1e16_desc',
+                        streamUrl: 'https://www.youtube.com/embed/k4H0PCBtwGE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/k4H0PCBtwGE/hqdefault.jpg',
                         ageRating: 16
                     }
                 ]
