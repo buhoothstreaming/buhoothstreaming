@@ -842,9 +842,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-crime',
+        name: 'Buhooth Crime',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
+        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0014',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -888,7 +896,8 @@ const channels = [
         logo: 'https://up6.cc/2026/12/179788840656061.png',
         streamUrl: [
             'https://canva.link/jk4ov3dxrmea2an',
-            'https://canva.link/ulloxf8ty840fs5'
+            'https://canva.link/ulloxf8ty840fs5',
+            'https://canva.link/ctlffms96unqewm'
         ],
         category: 'C10SAT'
     },
@@ -957,7 +966,10 @@ const channels = [
         name: 'Verta',
         number: '0013',
         logo: 'https://up6.cc/2026/12/179795316023251.png',
-        streamUrl: 'https://canva.link/nbyv16bampq52g3',
+        streamUrl: [
+            'https://canva.link/nbyv16bampq52g3',
+            'https://canva.link/nw1kiezgiluumop'
+        ],
         category: 'C10SAT'
     },
     {
@@ -2114,6 +2126,14 @@ const channels = [
         logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
         streamUrl: 'https://canva.link/248w38aluzv0s5g',
         category: 'C10SAT'
+    },
+    {
+        id: 'on-music-tv',
+        name: 'ON Music TV',
+        number: '0158',
+        logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
+        streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
+        category: 'C10SAT'
     }
 ];
 const movies = [
@@ -3116,6 +3136,10 @@ const movies = [
         ],
         description: 'qessatHobPlot',
         category: 'أفلام مصرية',
+        subCategories: [
+            'أفلام مصرية',
+            'أفلام رومانسية'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-gicgcmdspdi4.html',
         audioTracks: [
             'Arabic'
@@ -23216,6 +23240,171 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'first-love',
+        title: 'firstLoveTitle',
+        year: '2022',
+        posterUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+        ageRating: 18,
+        rating: 8.4,
+        genres: [
+            'Drama',
+            'Romance'
+        ],
+        description: 'firstLovePlot',
+        category: 'Netflix',
+        subCategories: [
+            'Netflix',
+            'Drama Series',
+            'مسلسلات درامية',
+            'Romantic Series',
+            'مسلسلات رومانسية',
+            'Japanese Series',
+            'مسلسلات يابانية',
+            'Adult Content'
+        ],
+        audioTracks: [
+            'Japanese'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDZAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDdAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDhAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMDlAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTFAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTJAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTNAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTRAQEAyMDEw',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
+                        ageRating: 18
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'epic-center',
+        title: 'epicCenterTitle',
+        year: '2025-',
+        posterUrl: 'https://up6.cc/2026/12/179814297587571.jpeg',
+        ageRating: 16,
+        rating: 8.2,
+        genres: [
+            'Entertainment',
+            'Gaming',
+            'Youth',
+            'Animation',
+            'Comedy'
+        ],
+        description: 'epicCenterPlot',
+        category: 'VirginsOne',
+        subCategories: [
+            'VirginsOne',
+            'D Television',
+            'VIVA',
+            'Viva'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'epicCenter_s1e1_title',
+                        description: 'epicCenter_s1e1_desc',
+                        streamUrl: 'https://www.youtube.com/embed/C53QhDA9EQI?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/C53QhDA9EQI/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'epicCenter_s1e2_title',
+                        description: 'epicCenter_s1e2_desc',
+                        streamUrl: 'https://www.youtube.com/embed/yZeaXQviTos?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/yZeaXQviTos/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'epicCenter_s1e3_title',
+                        description: 'epicCenter_s1e3_desc',
+                        streamUrl: 'https://www.youtube.com/embed/5Npgvlsnx4U?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/5Npgvlsnx4U/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'epicCenter_s1e4_title',
+                        description: 'epicCenter_s1e4_desc',
+                        streamUrl: 'https://www.youtube.com/embed/x1N8FZJvud0?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/x1N8FZJvud0/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'epicCenter_s1e5_title',
+                        description: 'epicCenter_s1e5_desc',
+                        streamUrl: 'https://www.youtube.com/embed/EmhSlZlcKIE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/EmhSlZlcKIE/hqdefault.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -23704,6 +23893,11 @@ const SERIES_PAGE_CHIPS = [
         numbered: true
     },
     {
+        id: 'japanese',
+        labelKey: 'japaneseSeries',
+        numbered: true
+    },
+    {
         id: 'telenovelas',
         staticLabel: 'Telenovelas',
         numbered: true
@@ -24136,7 +24330,7 @@ function MoviesPage() {
                 filteredMovies = shuffledMovies.filter((movie)=>movie.category === 'أفلام العائلة' || movie.category === 'أفلام عائلية' || movie.subCategories?.includes('أفلام العائلة') || movie.genres.includes('Family') || movie.id === 'al-hareefa' || movie.id === 'al-hareefa-2');
                 break;
             case 'romantic':
-                filteredMovies = shuffledMovies.filter((movie)=>movie.category === 'أفلام رومانسية' || movie.subCategories?.includes('أفلام رومانسية') || movie.id === 'qessat-hob' || movie.id === 'tendencia');
+                filteredMovies = shuffledMovies.filter((movie)=>movie.category === 'أفلام رومانسية' || movie.subCategories?.includes('أفلام رومانسية') || movie.id === 'qessatHob' || movie.id === 'tendencia');
                 break;
             case 'action':
                 filteredMovies = shuffledMovies.filter((movie)=>!ACTION_EXCLUDED_IDS.has(movie.id) && (movie.category === 'أفلام الأكشن' || movie.subCategories?.includes('أفلام الأكشن') || movie.genres.includes('Action')));

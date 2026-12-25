@@ -71,6 +71,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'kuu-kuu-harajuku',
   'xo-kitty',
   'boyfriend-on-demand',
+  'epic-center',
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
@@ -195,7 +196,7 @@ export default function SeriesPage() {
 
     if (activeCategory === 'd-television') {
       filteredSeries = shuffledSeries.filter(item =>
-        ['yomyat-cn-johnny-al-jameel', 'yomyat-daaboul-wa-alishko', 'yomyat-d-television-x-al-jameel', 'yomyat-hamody-saif', 'garteam', 'ace-food-anime-kitchen'].includes(item.id)
+        ['yomyat-cn-johnny-al-jameel', 'yomyat-daaboul-wa-alishko', 'yomyat-d-television-x-al-jameel', 'yomyat-hamody-saif', 'garteam', 'ace-food-anime-kitchen', 'd4', 'epic-center'].includes(item.id)
       );
     } else if (activeCategory === '4entertainment') {
       filteredSeries = shuffledSeries.filter(item => 
@@ -223,7 +224,7 @@ export default function SeriesPage() {
     } else if (activeCategory === 'r-plus') {
       filteredSeries = shuffledSeries.filter(item => item.category === 'R+' || item.subCategories?.includes('R+') || item.id === 'valeria-and-erick');
     } else if (activeCategory === 'verta') {
-      filteredSeries = shuffledSeries.filter(item => item.category === 'Verta' || item.category === 'VIVA');
+      filteredSeries = shuffledSeries.filter(item => item.category === 'Verta' || item.category === 'VIVA' || item.subCategories?.includes('VIVA') || item.subCategories?.includes('Viva'));
     } else if (activeCategory === 'kidztoonz') {
       filteredSeries = shuffledSeries.filter(item => ['d4', 'ahmad-hero', 'yomyat-daaboul-wa-alishko'].includes(item.id));
     } else if (activeCategory === 'virginsone') {

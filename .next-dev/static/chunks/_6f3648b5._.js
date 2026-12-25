@@ -380,9 +380,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-crime',
+        name: 'Buhooth Crime',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
+        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0014',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -22853,6 +22861,80 @@ const series = [
                         streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTRAQEAyMDEw',
                         thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg',
                         ageRating: 18
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'epic-center',
+        title: 'epicCenterTitle',
+        year: '2025-',
+        posterUrl: 'https://up6.cc/2026/12/179814297587571.jpeg',
+        ageRating: 16,
+        rating: 8.2,
+        genres: [
+            'Entertainment',
+            'Gaming',
+            'Youth',
+            'Animation',
+            'Comedy'
+        ],
+        description: 'epicCenterPlot',
+        category: 'VirginsOne',
+        subCategories: [
+            'VirginsOne',
+            'D Television',
+            'VIVA',
+            'Viva'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'epicCenter_s1e1_title',
+                        description: 'epicCenter_s1e1_desc',
+                        streamUrl: 'https://www.youtube.com/embed/C53QhDA9EQI?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/C53QhDA9EQI/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'epicCenter_s1e2_title',
+                        description: 'epicCenter_s1e2_desc',
+                        streamUrl: 'https://www.youtube.com/embed/yZeaXQviTos?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/yZeaXQviTos/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'epicCenter_s1e3_title',
+                        description: 'epicCenter_s1e3_desc',
+                        streamUrl: 'https://www.youtube.com/embed/5Npgvlsnx4U?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/5Npgvlsnx4U/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'epicCenter_s1e4_title',
+                        description: 'epicCenter_s1e4_desc',
+                        streamUrl: 'https://www.youtube.com/embed/x1N8FZJvud0?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/x1N8FZJvud0/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'epicCenter_s1e5_title',
+                        description: 'epicCenter_s1e5_desc',
+                        streamUrl: 'https://www.youtube.com/embed/EmhSlZlcKIE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/EmhSlZlcKIE/hqdefault.jpg',
+                        ageRating: 16
                     }
                 ]
             }

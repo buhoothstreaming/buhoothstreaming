@@ -342,7 +342,7 @@ export default function MoviesPage() {
         );
         break;
       case 'romantic':
-        filteredMovies = shuffledMovies.filter(movie => movie.category === 'أفلام رومانسية' || movie.subCategories?.includes('أفلام رومانسية') || movie.id === 'qessat-hob' || movie.id === 'tendencia');
+        filteredMovies = shuffledMovies.filter(movie => movie.category === 'أفلام رومانسية' || movie.subCategories?.includes('أفلام رومانسية') || movie.id === 'qessatHob' || movie.id === 'tendencia');
         break;
       case 'action':
         filteredMovies = shuffledMovies.filter(movie => 

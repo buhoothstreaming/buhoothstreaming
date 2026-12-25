@@ -1,6 +1,4 @@
 {
-  "/(main)/channels/[id]/page": "app/(main)/channels/[id]/page.js",
-  "/(main)/channels/page": "app/(main)/channels/page.js",
-  "/api/image-proxy/route": "app/api/image-proxy/route.js",
-  "/page": "app/page.js"
+  "/(main)/movies/[id]/page": "app/(main)/movies/[id]/page.js",
+  "/(main)/movies/page": "app/(main)/movies/page.js"
 }

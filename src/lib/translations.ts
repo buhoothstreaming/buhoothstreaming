@@ -1756,7 +1756,20 @@ export const translations: Record<Language, Record<string, string>> = {
         "japanese": "اليابانية",
         "Japanese": "اليابانية",
         "firstLoveTitle": "ألحان الحب الأول",
-        "firstLovePlot": "مستلهم من أغنيتي هيكارو أوتادا الشهيرتين، يمتد المسلسل على مدار أكثر من عقدين بين أواخر التسعينيات والحاضر، ليروي قصة ياي نوغوتشي وهاروميتشي ناميكي اللذين عاشا حبًا أولًا لا يُنسى في شبابهما، قبل أن تفرّقهما حادثة غيّرت مسار حياتيهما وتفقد ياي على إثرها ذكريات مهمّة. وبعد سنوات طويلة من البعد وخيبة الآمال، تتقاطع طرقهما مجددًا بالصدفة لتعود المشاعر والذكريات الضائعة وتطرح سؤالًا مؤثرًا: هل يمكن استعادة الحب الأول؟"
+        "firstLovePlot": "مستلهم من أغنيتي هيكارو أوتادا الشهيرتين، يمتد المسلسل على مدار أكثر من عقدين بين أواخر التسعينيات والحاضر، ليروي قصة ياي نوغوتشي وهاروميتشي ناميكي اللذين عاشا حبًا أولًا لا يُنسى في شبابهما، قبل أن تفرّقهما حادثة غيّرت مسار حياتيهما وتفقد ياي على إثرها ذكريات مهمّة. وبعد سنوات طويلة من البعد وخيبة الآمال، تتقاطع طرقهما مجددًا بالصدفة لتعود المشاعر والذكريات الضائعة وتطرح سؤالًا مؤثرًا: هل يمكن استعادة الحب الأول؟",
+        "2025-": "2025-",
+        "epicCenterTitle": "EpicCenter",
+        "epicCenterPlot": "إستعدوا لهذا الحدث من الألعاب الألكترونية الرهبية، والكثير من الأعمال في برنامج EpicCenter، تابعونا!",
+        "epicCenter_s1e1_title": "الجولة #1: اللعب بـ BCW 6.5.6.",
+        "epicCenter_s1e1_desc": "الجولة #1: اللعب بـ BCW 6.5.6.",
+        "epicCenter_s1e2_title": "الجولة #2: تجربة لعب Josicrack Manía",
+        "epicCenter_s1e2_desc": "الجولة #2: تجربة لعب Josicrack Manía",
+        "epicCenter_s1e3_title": "الجولة #3: التحدث مع المتابعين",
+        "epicCenter_s1e3_desc": "الجولة #3: التحدث مع المتابعين",
+        "epicCenter_s1e4_title": "الجولة #4: اختبار بث StreamYard",
+        "epicCenter_s1e4_desc": "الجولة #4: اختبار بث StreamYard",
+        "epicCenter_s1e5_title": "الجولة #5: اللعب بـ BCW مع Mod Menú X",
+        "epicCenter_s1e5_desc": "الجولة #5: اللعب بـ BCW مع Mod Menú X"
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3515,6 +3528,19 @@ export const translations: Record<Language, Record<string, string>> = {
         "japanese": "Japanese",
         "Japanese": "Japanese",
         "firstLoveTitle": "First Love",
-        "firstLovePlot": "Inspired by Hikaru Utada's iconic songs, this sweeping romance spans over two decades from the late 1990s to the present day. Yae Noguchi and Harumichi Namiki fall deeply in love as teenagers, only to be torn apart by a life-altering accident that leaves Yae with fragmented memories. Years later, a chance encounter brings them back into each other's lives, forcing them to confront lost dreams, lingering longing, and whether a first love can be reclaimed."
+        "firstLovePlot": "Inspired by Hikaru Utada's iconic songs, this sweeping romance spans over two decades from the late 1990s to the present day. Yae Noguchi and Harumichi Namiki fall deeply in love as teenagers, only to be torn apart by a life-altering accident that leaves Yae with fragmented memories. Years later, a chance encounter brings them back into each other's lives, forcing them to confront lost dreams, lingering longing, and whether a first love can be reclaimed.",
+        "2025-": "2025-",
+        "epicCenterTitle": "EpicCenter",
+        "epicCenterPlot": "Get ready for this epic electronic gaming event, plus lots more action on EpicCenter. Stay tuned!",
+        "epicCenter_s1e1_title": "Round #1: Jugando BCW 6.5.6.",
+        "epicCenter_s1e1_desc": "Round #1: Jugando BCW 6.5.6.",
+        "epicCenter_s1e2_title": "Round #2: Josicrack Manía Gameplay",
+        "epicCenter_s1e2_desc": "Round #2: Josicrack Manía Gameplay",
+        "epicCenter_s1e3_title": "Round #3: Talking With My Subs",
+        "epicCenter_s1e3_desc": "Round #3: Talking With My Subs",
+        "epicCenter_s1e4_title": "Round #4: StreamYard broadcast test",
+        "epicCenter_s1e4_desc": "Round #4: StreamYard broadcast test",
+        "epicCenter_s1e5_title": "Round #5: Jugando BCW Con Mod Menú X",
+        "epicCenter_s1e5_desc": "Round #5: Jugando BCW Con Mod Menú X"
     }
 };

@@ -2475,6 +2475,11 @@ body {
   color: rgba(0, 136, 255, var(--tw-text-opacity, 1));
 }
 
+.text-\[\#8a0020\] {
+  --tw-text-opacity: 1;
+  color: rgba(138, 0, 32, var(--tw-text-opacity, 1));
+}
+
 .text-\[\#FF5500\] {
   --tw-text-opacity: 1;
   color: rgba(255, 85, 0, var(--tw-text-opacity, 1));

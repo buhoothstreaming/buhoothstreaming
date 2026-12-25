@@ -988,9 +988,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-crime',
+        name: 'Buhooth Crime',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
+        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0014',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -23465,6 +23473,72 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'epic-center',
+        title: 'epicCenterTitle',
+        year: '2025-',
+        posterUrl: 'https://up6.cc/2026/12/179814297587571.jpeg',
+        ageRating: 16,
+        rating: 8.2,
+        genres: [
+            'Entertainment',
+            'Gaming',
+            'Youth',
+            'Animation',
+            'Comedy'
+        ],
+        description: 'epicCenterPlot',
+        category: 'VirginsOne',
+        subCategories: [
+            'VirginsOne',
+            'D Television',
+            'VIVA',
+            'Viva'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'epicCenter_s1e1_title',
+                        description: 'epicCenter_s1e1_desc',
+                        streamUrl: 'https://www.youtube.com/embed/C53QhDA9EQI?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/C53QhDA9EQI/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'epicCenter_s1e2_title',
+                        description: 'epicCenter_s1e2_desc',
+                        streamUrl: 'https://www.youtube.com/embed/yZeaXQviTos?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/yZeaXQviTos/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'epicCenter_s1e3_title',
+                        description: 'epicCenter_s1e3_desc',
+                        streamUrl: 'https://www.youtube.com/embed/5Npgvlsnx4U?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/5Npgvlsnx4U/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'epicCenter_s1e4_title',
+                        description: 'epicCenter_s1e4_desc',
+                        streamUrl: 'https://www.youtube.com/embed/x1N8FZJvud0?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/x1N8FZJvud0/hqdefault.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -24185,7 +24259,8 @@ const COMEDY_EXCLUDED_IDS = new Set([
     'criminart',
     'kuu-kuu-harajuku',
     'xo-kitty',
-    'boyfriend-on-demand'
+    'boyfriend-on-demand',
+    'epic-center'
 ]);
 const DRAMA_EXCLUDED_IDS = new Set([
     'yeni-sunucu',
@@ -24332,7 +24407,9 @@ function SeriesPage() {
                             'yomyat-d-television-x-al-jameel',
                             'yomyat-hamody-saif',
                             'garteam',
-                            'ace-food-anime-kitchen'
+                            'ace-food-anime-kitchen',
+                            'd4',
+                            'epic-center'
                         ].includes(item.id)
                 }["SeriesPage.useMemo[displayedSeries]"]);
             } else if (activeCategory === '4entertainment') {
@@ -24351,7 +24428,10 @@ function SeriesPage() {
                 }["SeriesPage.useMemo[displayedSeries]"]);
             } else if (activeCategory === 'verta') {
                 filteredSeries = shuffledSeries.filter({
-                    "SeriesPage.useMemo[displayedSeries]": (item)=>item.category === 'Verta' || item.category === 'VIVA'
+                    "SeriesPage.useMemo[displayedSeries]": (item)=>{
+                        var _item_subCategories, _item_subCategories1;
+                        return item.category === 'Verta' || item.category === 'VIVA' || ((_item_subCategories = item.subCategories) === null || _item_subCategories === void 0 ? void 0 : _item_subCategories.includes('VIVA')) || ((_item_subCategories1 = item.subCategories) === null || _item_subCategories1 === void 0 ? void 0 : _item_subCategories1.includes('Viva'));
+                    }
                 }["SeriesPage.useMemo[displayedSeries]"]);
             } else if (activeCategory === 'kidztoonz') {
                 filteredSeries = shuffledSeries.filter({
@@ -24501,7 +24581,7 @@ function SeriesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 290,
+                lineNumber: 291,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24529,28 +24609,28 @@ function SeriesPage() {
                                     children: chip.label
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/series/page.tsx",
-                                    lineNumber: 329,
+                                    lineNumber: 330,
                                     columnNumber: 17
                                 }, this) : chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                                lineNumber: 294,
+                                lineNumber: 295,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 292,
+                        lineNumber: 293,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 345,
+                        lineNumber: 346,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 291,
+                lineNumber: 292,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24561,7 +24641,7 @@ function SeriesPage() {
                         type: "series"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 350,
+                        lineNumber: 351,
                         columnNumber: 15
                     }, this)) : displayedSeries.map((item)=>{
                     const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
@@ -24577,13 +24657,13 @@ function SeriesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, item.id, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 359,
+                        lineNumber: 360,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 347,
+                lineNumber: 348,
                 columnNumber: 7
             }, this),
             !loading && displayedSeries.length === 0 && ((_chips_find = chips.find((c)=>c.label === activeChip)) === null || _chips_find === void 0 ? void 0 : _chips_find.id) === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24593,26 +24673,26 @@ function SeriesPage() {
                         children: t('noFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 375,
+                        lineNumber: 376,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 376,
+                        lineNumber: 377,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 374,
+                lineNumber: 375,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/page.tsx",
-        lineNumber: 289,
+        lineNumber: 290,
         columnNumber: 5
     }, this);
 }

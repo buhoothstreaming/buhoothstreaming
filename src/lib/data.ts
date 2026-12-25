@@ -2114,6 +2114,7 @@ export const movies: Movie[] = [
     genres: ['Romance', 'Drama', 'Arabic'],
     description: 'qessatHobPlot',
     category: 'أفلام مصرية',
+    subCategories: ['أفلام مصرية', 'أفلام رومانسية'],
     streamUrl: 'https://vipserver.liiivideo.com/embed-gicgcmdspdi4.html',
     audioTracks: ['Arabic'],
     subtitleTracks: [],
@@ -9115,6 +9116,32 @@ export const series: Series[] = [
           { episodeNumber: 6, title: 'Episode 6', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTJAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
           { episodeNumber: 7, title: 'Episode 7', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTNAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 },
           { episodeNumber: 8, title: 'Episode 8', streamUrl: 'https://www.arab-drama.me/embed?m=MjgwMTRAQEAyMDEw', thumbnailUrl: 'https://up6.cc/2026/12/179799166800351.jpg', ageRating: 18 }
+        ]
+      }
+    ]
+  },
+  {
+    id: 'epic-center',
+    title: 'epicCenterTitle',
+    year: '2025-',
+    posterUrl: 'https://up6.cc/2026/12/179814297587571.jpeg',
+    ageRating: 16,
+    rating: 8.2,
+    genres: ['Entertainment', 'Gaming', 'Youth', 'Animation', 'Comedy'],
+    description: 'epicCenterPlot',
+    category: 'VirginsOne',
+    subCategories: ['VirginsOne', 'D Television', 'VIVA', 'Viva'],
+    audioTracks: ['Arabic'],
+    subtitleTracks: [],
+    seasons: [
+      {
+        seasonNumber: 1,
+        episodes: [
+          { episodeNumber: 1, title: 'epicCenter_s1e1_title', description: 'epicCenter_s1e1_desc', streamUrl: 'https://www.youtube.com/embed/C53QhDA9EQI?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/C53QhDA9EQI/hqdefault.jpg', ageRating: 16 },
+          { episodeNumber: 2, title: 'epicCenter_s1e2_title', description: 'epicCenter_s1e2_desc', streamUrl: 'https://www.youtube.com/embed/yZeaXQviTos?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/yZeaXQviTos/hqdefault.jpg', ageRating: 16 },
+          { episodeNumber: 3, title: 'epicCenter_s1e3_title', description: 'epicCenter_s1e3_desc', streamUrl: 'https://www.youtube.com/embed/5Npgvlsnx4U?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/5Npgvlsnx4U/hqdefault.jpg', ageRating: 16 },
+          { episodeNumber: 4, title: 'epicCenter_s1e4_title', description: 'epicCenter_s1e4_desc', streamUrl: 'https://www.youtube.com/embed/x1N8FZJvud0?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/x1N8FZJvud0/hqdefault.jpg', ageRating: 16 },
+          { episodeNumber: 5, title: 'epicCenter_s1e5_title', description: 'epicCenter_s1e5_desc', streamUrl: 'https://www.youtube.com/embed/EmhSlZlcKIE?autoplay=1', thumbnailUrl: 'https://img.youtube.com/vi/EmhSlZlcKIE/hqdefault.jpg', ageRating: 16 }
         ]
       }
     ]

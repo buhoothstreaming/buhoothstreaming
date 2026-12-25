@@ -13,7 +13,6 @@ import { cn } from "@/lib/utils";
 import { Separator } from "@/components/ui/separator";
 
 import { getAppLogo } from '@/lib/app-logo';
-import { translations } from '@/lib/translations';
 import {
   CHANNELS_PAGE_CHIPS,
   MOVIES_PAGE_CHIPS,
@@ -45,14 +44,7 @@ export default function AboutPage() {
       }, 0);
     }, 0);
     
-    // 1. Extract unique categories and subcategories defined in data.ts
-    const dataCategories = new Set([
-      ...channels.map(c => c.category),
-      ...movies.flatMap(m => [m.category, ...(m.subCategories || [])]),
-      ...series.flatMap(s => [s.category, ...(s.subCategories || [])]),
-    ].filter(Boolean));
-
-    // 2. Count all UI Navigation Chips & Sections across Channels, Movies, Series, and Search pages
+    // Count all UI Navigation Chips & Sections across Channels, Movies, Series, and Search pages
     const uiNavigationCategories = new Set([
       ...CHANNELS_PAGE_CHIPS.map(c => `channels-chip:${c.id}`),
       ...MOVIES_PAGE_CHIPS.map(c => `movies-chip:${c.id}`),
@@ -61,10 +53,7 @@ export default function AboutPage() {
       ...SEARCH_PAGE_SECTIONS.map(s => `search-section:${s.id}`),
     ]);
 
-    // 3. Thematic Categories dynamically extracted from translations.ts
-    const thematicCategories = Object.keys(translations.en).filter(key => key.startsWith('thematic'));
-
-    const categoriesCount = dataCategories.size + uiNavigationCategories.size + thematicCategories.length;
+    const categoriesCount = uiNavigationCategories.size;
     
     // Count Adverts: Images from Banner + Videos from Player
     const adImagesCount = PlaceHolderImages.filter(img => img.id.startsWith('ad_')).length;

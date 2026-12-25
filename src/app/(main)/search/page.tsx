@@ -346,10 +346,10 @@ export default function SearchPage() {
     const regularMoviesResults = moviesResults;
 
     const vivaOriginalResults = is4Ent
-      ? results.filter(r => (r.category === 'Verta' || r.category === 'VIVA') && r.id !== 'love-island-minescope')
+      ? results.filter(r => (r.category === 'Verta' || r.category === 'VIVA' || ('subCategories' in r && Boolean(r.subCategories?.includes('VIVA') || r.subCategories?.includes('Viva')))) && r.id !== 'love-island-minescope')
       : [];
 
-    const dTelevisionIds = ['yomyat-cn-johnny-al-jameel', 'yomyat-daaboul-wa-alishko', 'yomyat-d-television-x-al-jameel', 'yomyat-hamody-saif', 'garteam', 'ace-food-anime-kitchen'];
+    const dTelevisionIds = ['yomyat-cn-johnny-al-jameel', 'yomyat-daaboul-wa-alishko', 'yomyat-d-television-x-al-jameel', 'yomyat-hamody-saif', 'garteam', 'ace-food-anime-kitchen', 'd4', 'epic-center'];
     const dTelevisionResults = is4Ent
       ? seriesResults.filter(s => dTelevisionIds.includes(s.id))
       : [];
