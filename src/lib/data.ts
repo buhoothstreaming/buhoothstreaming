@@ -4759,7 +4759,7 @@ export const series: Series[] = [
     id: 'chloe-the-butterfly-girl',
     title: 'chloeTheButterflyGirl',
     year: '2025-2026',
-    posterUrl: 'https://g.top4top.io/p_39000du4z1.png',
+    posterUrl: 'https://up6.cc/2026/12/179838573712661.png',
     ageRating: 12,
     rating: 7.5,
     genres: ['Comedy', 'Fantasy', 'Drama', 'Romance', 'Animation', 'Adventure'],
@@ -5231,7 +5231,7 @@ export const series: Series[] = [
     id: 'hammer-crew',
     title: 'hammerCrewTitle',
     year: '2026-',
-    posterUrl: 'https://l.top4top.io/p_3741kjmss1.jpeg',
+    posterUrl: 'https://up6.cc/2026/12/179838573726882.jpeg',
     ageRating: 12,
     rating: 8.5,
     genres: ["Reality-Show", "Entertainment", "Men's interest", "Youth"],
@@ -5254,8 +5254,8 @@ export const series: Series[] = [
           {
             episodeNumber: 2,
             title: 'hammerCrew_s1e2_title',
-            streamUrl: 'https://www.youtube.com/embed/iZqkGzsOHl0?autoplay=1',
-            thumbnailUrl: 'https://img.youtube.com/vi/iZqkGzsOHl0/0.jpg',
+            streamUrl: 'https://www.youtube.com/embed/ZOXa-xBmSzw?autoplay=1',
+            thumbnailUrl: 'https://img.youtube.com/vi/ZOXa-xBmSzw/0.jpg',
             description: 'hammerCrew_s1e2_title',
             ageRating: 12
           },
@@ -5289,6 +5289,38 @@ export const series: Series[] = [
             streamUrl: 'https://www.youtube.com/embed/1wFGvg_vXaY?autoplay=1',
             thumbnailUrl: 'https://img.youtube.com/vi/1wFGvg_vXaY/0.jpg',
             description: 'hammerCrew_s1e6_title',
+            ageRating: 12
+          },
+          {
+            episodeNumber: 7,
+            title: 'hammerCrew_s1e7_title',
+            streamUrl: 'https://www.youtube.com/embed/0Oc_s6G5A0o?autoplay=1',
+            thumbnailUrl: 'https://img.youtube.com/vi/0Oc_s6G5A0o/0.jpg',
+            description: 'hammerCrew_s1e7_desc',
+            ageRating: 12
+          },
+          {
+            episodeNumber: 8,
+            title: 'hammerCrew_s1e8_title',
+            streamUrl: 'https://www.youtube.com/embed/KM9pREjuje8?autoplay=1',
+            thumbnailUrl: 'https://img.youtube.com/vi/KM9pREjuje8/0.jpg',
+            description: 'hammerCrew_s1e8_desc',
+            ageRating: 12
+          },
+          {
+            episodeNumber: 9,
+            title: 'hammerCrew_s1e9_title',
+            streamUrl: 'https://www.youtube.com/embed/uqGw7IuCWB8?autoplay=1',
+            thumbnailUrl: 'https://img.youtube.com/vi/uqGw7IuCWB8/0.jpg',
+            description: 'hammerCrew_s1e9_desc',
+            ageRating: 12
+          },
+          {
+            episodeNumber: 10,
+            title: 'hammerCrew_s1e10_title',
+            streamUrl: 'https://www.youtube.com/embed/9TCeE753Ar0?autoplay=1',
+            thumbnailUrl: 'https://img.youtube.com/vi/9TCeE753Ar0/0.jpg',
+            description: 'hammerCrew_s1e10_desc',
             ageRating: 12
           }
         ]
@@ -5330,7 +5362,7 @@ export const series: Series[] = [
     id: 'telegachers',
     title: 'telegachersTitle',
     year: '2023',
-    posterUrl: 'https://d.top4top.io/p_3766byzqc1.jpeg',
+    posterUrl: 'https://up6.cc/2026/12/179838573734443.jpeg',
     ageRating: 12,
     rating: 7.5,
     genres: ["Animation", "Adventure", "Comedy", "Fantasy", "Youth", "Teen-Drama"],
@@ -6846,7 +6878,7 @@ export const series: Series[] = [
     id: 'the-purge',
     title: 'thePurgeTitle',
     year: '2016-2020',
-    posterUrl: 'https://l.top4top.io/p_3939atu5v1.jpg',
+    posterUrl: 'https://up6.cc/2026/12/179838573745064.jpg',
     ageRating: 18,
     rating: 8.0,
     genres: ['Horror', 'Drama', 'Crime', 'Sci-Fi', 'Comedy', 'Action', 'Animation'],
@@ -8117,7 +8149,7 @@ export const series: Series[] = [
     "id": "al-fashla",
     "title": "alFashlaTitle",
     "year": "2021",
-    "posterUrl": "https://j.top4top.io/p_3957hotab1.jpeg",
+    "posterUrl": "https://up6.cc/2026/12/179838580508482.jpeg",
     "ageRating": 14,
     "rating": 8,
     "genres": [
@@ -8252,7 +8284,7 @@ export const series: Series[] = [
     id: 'garteam',
     title: 'garteamTitle',
     year: '2023-2024',
-    posterUrl: 'https://j.top4top.io/p_39833qntu1.jpeg',
+    posterUrl: 'https://up6.cc/2026/12/179838580499751.jpeg',
     ageRating: 16,
     rating: 8.5,
     genres: ['Comedy', 'Drama'],
@@ -9380,7 +9412,7 @@ export const series: Series[] = [
     id: 'sevdigim-sensin',
     title: 'sevdigimSensinTitle',
     year: '2026-',
-    posterUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+    posterUrl: 'https://up6.cc/2026/12/179838580516323.jpg',
     ageRating: 14,
     rating: 7.7,
     genres: ['Drama', 'Romance'],

@@ -320,7 +320,7 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 }),
 "[project]/src/lib/placeholder-images.json (json)", ((__turbopack_context__) => {
 
-__turbopack_context__.v(JSON.parse("{\"placeholderImages\":[{\"id\":\"app_icon\",\"description\":\"The main application icon.\",\"imageUrl\":\"https://l.top4top.io/p_3899p00zm1.png\",\"imageHint\":\"app icon\"},{\"id\":\"app_logo\",\"description\":\"The main application logo.\",\"imageUrl\":\"https://k.top4top.io/p_36885vv362.png\",\"imageHint\":\"app logo\"},{\"id\":\"mourning_logo\",\"description\":\"App logo for Mourning Day.\",\"imageUrl\":\"https://c.top4top.io/p_3917mkdmh1.png\",\"imageHint\":\"mourning logo\"},{\"id\":\"iraqi_independence_logo\",\"description\":\"App logo for Iraqi Independence Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_3928xkymg1.png\",\"imageHint\":\"iraqi logo\"},{\"id\":\"halloween_logo\",\"description\":\"App logo for Halloween Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_39540emg41.png\",\"imageHint\":\"halloween logo\"},{\"id\":\"ad_3\",\"imageUrl\":\"https://k.top4top.io/p_3688n8ctc1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_5\",\"imageUrl\":\"https://a.top4top.io/p_36889d96i3.jpeg\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_7\",\"imageUrl\":\"https://c.top4top.io/p_3688pkgai5.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_17\",\"imageUrl\":\"https://c.top4top.io/p_3688jvw4m6.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_22\",\"imageUrl\":\"https://g.top4top.io/p_36885ninz2.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_23\",\"imageUrl\":\"https://h.top4top.io/p_3688rqhtt3.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_24\",\"description\":\"Advertisement banner\",\"imageUrl\":\"https://k.top4top.io/p_37004bmzh1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_25\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://j.top4top.io/p_375155wl61.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_26\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3753msm2b1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_27\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://f.top4top.io/p_37537ph001.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_28\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_3758t6dng1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_29\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_37660iru21.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_30\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3778x2a7z1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_31\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3792nw45d1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_32\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_38550zkac1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_33\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://e.top4top.io/p_389277jgw1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_34\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3910cqwy91.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_35\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341046341.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_36\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341050912.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_37\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341055443.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_38\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341058364.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_39\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350194351.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_40\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350199872.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_41\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350203473.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_42\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350207934.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_43\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360005391.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_44\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360012942.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_45\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360018463.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_46\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360023694.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_47\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366166911.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_48\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366171422.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_49\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366177033.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_50\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/17971036618174.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_51\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374626891.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_52\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374631542.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_53\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374634453.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_54\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374640854.png\",\"imageHint\":\"advertisement banner\"}]}"));}),
+__turbopack_context__.v(JSON.parse("{\"placeholderImages\":[{\"id\":\"app_icon\",\"description\":\"The main application icon.\",\"imageUrl\":\"https://l.top4top.io/p_3899p00zm1.png\",\"imageHint\":\"app icon\"},{\"id\":\"app_logo\",\"description\":\"The main application logo.\",\"imageUrl\":\"https://k.top4top.io/p_36885vv362.png\",\"imageHint\":\"app logo\"},{\"id\":\"mourning_logo\",\"description\":\"App logo for Mourning Day.\",\"imageUrl\":\"https://c.top4top.io/p_3917mkdmh1.png\",\"imageHint\":\"mourning logo\"},{\"id\":\"iraqi_independence_logo\",\"description\":\"App logo for Iraqi Independence Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_3928xkymg1.png\",\"imageHint\":\"iraqi logo\"},{\"id\":\"halloween_logo\",\"description\":\"App logo for Halloween Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_39540emg41.png\",\"imageHint\":\"halloween logo\"},{\"id\":\"ad_3\",\"imageUrl\":\"https://k.top4top.io/p_3688n8ctc1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_5\",\"imageUrl\":\"https://a.top4top.io/p_36889d96i3.jpeg\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_7\",\"imageUrl\":\"https://c.top4top.io/p_3688pkgai5.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_17\",\"imageUrl\":\"https://c.top4top.io/p_3688jvw4m6.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_22\",\"imageUrl\":\"https://g.top4top.io/p_36885ninz2.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_23\",\"imageUrl\":\"https://h.top4top.io/p_3688rqhtt3.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_24\",\"description\":\"Advertisement banner\",\"imageUrl\":\"https://k.top4top.io/p_37004bmzh1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_25\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://j.top4top.io/p_375155wl61.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_26\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3753msm2b1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_27\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://f.top4top.io/p_37537ph001.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_28\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_3758t6dng1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_29\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_37660iru21.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_30\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3778x2a7z1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_31\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3792nw45d1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_32\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_38550zkac1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_33\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://e.top4top.io/p_389277jgw1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_34\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3910cqwy91.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_35\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341046341.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_36\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341050912.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_37\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341055443.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_38\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341058364.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_39\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350194351.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_40\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350199872.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_41\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350203473.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_42\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350207934.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_43\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360005391.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_44\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360012942.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_45\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360018463.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_46\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360023694.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_47\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366166911.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_48\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366171422.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_49\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366177033.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_50\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/17971036618174.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_51\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374626891.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_52\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374631542.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_53\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374634453.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_54\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374640854.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_55\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179833114956691.png\",\"imageHint\":\"advertisement banner\"}]}"));}),
 "[project]/src/lib/placeholder-images.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -905,17 +905,9 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-365',
-        name: 'Buhooth 365',
-        number: '0005',
-        logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
-        streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
-        category: 'OUR_CHANNELS'
-    },
-    {
         id: 'buhooth-comedy',
         name: 'Buhooth Comedy',
-        number: '0006',
+        number: '0005',
         logo: 'https://b.top4top.io/p_3782zr5c71.jpeg',
         streamUrl: [
             'https://canva.link/uev13hrrp4qoric',
@@ -926,7 +918,7 @@ const channels = [
     {
         id: 'buhooth-indigo',
         name: 'Buhooth Indigo',
-        number: '0007',
+        number: '0006',
         logo: 'https://b.top4top.io/p_3791luk581.jpeg',
         streamUrl: [
             'https://canva.link/i8g0lqa2iavorqq',
@@ -937,7 +929,7 @@ const channels = [
     {
         id: 'buhooth-kineko',
         name: 'Buhooth Kineko',
-        number: '0008',
+        number: '0007',
         logo: 'https://a.top4top.io/p_3924cjluj3.jpeg',
         streamUrl: [
             'https://canva.link/2zoxi27n3fbtak1',
@@ -946,17 +938,9 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-action',
-        name: 'Buhooth Action',
-        number: '0009',
-        logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
-        streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
-        category: 'OUR_CHANNELS'
-    },
-    {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0010',
+        number: '0008',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -967,7 +951,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0011',
+        number: '0009',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -978,7 +962,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0012',
+        number: '0010',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -986,25 +970,41 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0013',
+        number: '0011',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-replay',
-        name: 'Buhooth Replay',
-        number: '0014',
-        logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
-        streamUrl: 'https://canva.link/86hgc34nndku1vv',
+        id: 'buhooth-hikayat',
+        name: 'Buhooth Hikayat',
+        number: '0012',
+        logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
+        streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-hikayat',
-        name: 'Buhooth Hikayat',
+        id: 'buhooth-crime',
+        name: 'Buhooth Crime',
+        number: '0013',
+        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
+        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-romance',
+        name: 'Buhooth Romance',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
+        streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-action',
+        name: 'Buhooth Action',
         number: '0015',
-        logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
-        streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
+        logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
+        streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
         category: 'OUR_CHANNELS'
     },
     {
@@ -1016,27 +1016,27 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-romance',
-        name: 'Buhooth Romance',
-        number: '0017',
-        logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
-        streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
-        category: 'OUR_CHANNELS'
-    },
-    {
         id: 'buhooth-classic',
         name: 'Buhooth Classic',
-        number: '0018',
+        number: '0017',
         logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
         streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-crime',
-        name: 'Buhooth Crime',
+        id: 'buhooth-replay',
+        name: 'Buhooth Replay',
+        number: '0018',
+        logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
+        streamUrl: 'https://canva.link/86hgc34nndku1vv',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-365',
+        name: 'Buhooth 365',
         number: '0019',
-        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
-        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
+        streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
         category: 'OUR_CHANNELS'
     },
     {
@@ -5071,6 +5071,644 @@ const movies = [
             'Arabic'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'the-secret-life-of-wolves',
+        title: 'theSecretLifeOfWolvesTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833603700681.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Animation',
+            'Drama',
+            'Mystery',
+            'Youth'
+        ],
+        description: 'theSecretLifeOfWolvesPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/OlHOdg9A7Lg?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'forced-to-marry-the-vampire-king',
+        title: 'forcedToMarryTheVampireKingTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/17983362525041.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Animation',
+            'Drama',
+            'Supernatural'
+        ],
+        description: 'forcedToMarryTheVampireKingPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/QFdQY7UihvM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'life-with-my-crazy-yandere-boyfriend',
+        title: 'lifeWithMyCrazyYandereBoyfriendTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833648110141.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Thriller',
+            'Mystery',
+            'Romance',
+            'Drama',
+            'Animation'
+        ],
+        description: 'lifeWithMyCrazyYandereBoyfriendPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/8SwLDabvo8c?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'hes-dead-but-hes-still-here',
+        title: 'hesDeadButHesStillHereTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833670416231.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Horror',
+            'Mystery',
+            'Thriller',
+            'Drama',
+            'Animation'
+        ],
+        description: 'hesDeadButHesStillHerePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/UD_mPqdImQY?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'ai-girl-is-obsessed-now-hes-hers',
+        title: 'aiGirlIsObsessedNowHesHersTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833690103081.jpg',
+        ageRating: 12,
+        rating: 7.6,
+        genres: [
+            'Sci-Fi',
+            'Thriller',
+            'Romance',
+            'Drama',
+            'Animation'
+        ],
+        description: 'aiGirlIsObsessedNowHesHersPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/3A_vOiC6gtI?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'who-kissed-me-at-monster-high',
+        title: 'whoKissedMeAtMonsterHighTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833710183941.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Romance',
+            'Mystery',
+            'Fantasy',
+            'Comedy',
+            'Animation'
+        ],
+        description: 'whoKissedMeAtMonsterHighPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/wJR1akYLnrY?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'you-should-never-go-to-poppy-playtime',
+        title: 'youShouldNeverGoToPoppyPlaytimeTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833732736041.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Adventure',
+            'Animation'
+        ],
+        description: 'youShouldNeverGoToPoppyPlaytimePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/rlhuyk712oM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'alone-on-firewatch',
+        title: 'aloneOnFirewatchTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833750935241.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Drama',
+            'Animation'
+        ],
+        description: 'aloneOnFirewatchPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/1rGDGimOyz4?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'i-was-born-wicked-but-im-not-evil',
+        title: 'iWasBornWickedButImNotEvilTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833773177241.jpg',
+        ageRating: 12,
+        rating: 8.0,
+        genres: [
+            'Fantasy',
+            'Musical',
+            'Drama',
+            'Youth',
+            'Animation'
+        ],
+        description: 'iWasBornWickedButImNotEvilPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/j63lj5EFIY8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'im-the-prize-in-a-monster-love-war',
+        title: 'imThePrizeInAMonsterLoveWarTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833799701831.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Comedy',
+            'Youth',
+            'Animation'
+        ],
+        description: 'imThePrizeInAMonsterLoveWarPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/E5m53AtzvwM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'no-they-are-not-human',
+        title: 'noTheyAreNotHumanTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833822007511.jpg',
+        ageRating: 12,
+        rating: 8.0,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Sci-Fi',
+            'Animation'
+        ],
+        description: 'noTheyAreNotHumanPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/XFPlGBuHMKs?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'becoming-a-pink-soldier-in-squid-game',
+        title: 'becomingAPinkSoldierInSquidGameTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833842382251.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Thriller',
+            'Drama',
+            'Adventure',
+            'Mystery',
+            'Animation'
+        ],
+        description: 'becomingAPinkSoldierInSquidGamePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/P0bvZ8XzWMk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'my-eyes-are-cursed-so-i-live-alone',
+        title: 'myEyesAreCursedSoILiveAloneTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833864202031.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Drama',
+            'Supernatural',
+            'Mystery',
+            'Animation'
+        ],
+        description: 'myEyesAreCursedSoILiveAlonePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/XhwXmpNDNas?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'my-new-sister-controls-monster-high',
+        title: 'myNewSisterControlsMonsterHighTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/1798338989641.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Comedy',
+            'Youth',
+            'Animation'
+        ],
+        description: 'myNewSisterControlsMonsterHighPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/5bvdxWhCUAM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'cat-and-dog-forbidden-marriage',
+        title: 'catAndDogForbiddenMarriageTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833926160451.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Romance',
+            'Drama',
+            'Fantasy',
+            'Youth',
+            'Animation'
+        ],
+        description: 'catAndDogForbiddenMarriagePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/R3IlLHNYjZ8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'murder-at-monster-high',
+        title: 'murderAtMonsterHighTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179833949902811.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Mystery',
+            'Crime',
+            'Thriller',
+            'Fantasy',
+            'Animation'
+        ],
+        description: 'murderAtMonsterHighPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/INyKjHmXFYA?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'staying-five-nights-at-school',
+        title: 'stayingFiveNightsAtSchoolTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179833967756321.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Youth',
+            'Animation'
+        ],
+        description: 'stayingFiveNightsAtSchoolPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/s-8XSjBv6gk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'the-life-of-aphmau-the-movie',
+        title: 'theLifeOfAphmauTheMovieTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179833989103231.jpg',
+        ageRating: 12,
+        rating: 8.1,
+        genres: [
+            'Mystery',
+            'Drama',
+            'Adventure',
+            'Youth',
+            'Animation'
+        ],
+        description: 'theLifeOfAphmauTheMoviePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/VP7fivOZ6q8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'i-accidentally-summoned-a-demon-king',
+        title: 'iAccidentallySummonedADemonKingTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834007565241.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Supernatural',
+            'Adventure',
+            'Drama',
+            'Animation'
+        ],
+        description: 'iAccidentallySummonedADemonKingPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/AL_afwDHcSY?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'cat-and-dogs-forbidden-family',
+        title: 'catAndDogsForbiddenFamilyTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834033840051.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Romance',
+            'Drama',
+            'Fantasy',
+            'Adventure',
+            'Animation'
+        ],
+        description: 'catAndDogsForbiddenFamilyPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/vWNOz-1LgG0?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'yanderes-became-my-bodyguards',
+        title: 'yanderesBecameMyBodyguardsTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834069394131.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Thriller',
+            'Drama',
+            'Romance',
+            'Youth',
+            'Animation'
+        ],
+        description: 'yanderesBecameMyBodyguardsPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/4Tf8ZsJ5aEk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'my-werewolf-boyfriends-dark-secret',
+        title: 'myWerewolfBoyfriendsDarkSecretTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834083227791.jpg',
+        ageRating: 12,
+        rating: 8.0,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Supernatural',
+            'Drama',
+            'Animation'
+        ],
+        description: 'myWerewolfBoyfriendsDarkSecretPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/s1kKqgtz1G8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -7124,7 +7762,7 @@ const series = [
         id: 'chloe-the-butterfly-girl',
         title: 'chloeTheButterflyGirl',
         year: '2025-2026',
-        posterUrl: 'https://g.top4top.io/p_39000du4z1.png',
+        posterUrl: 'https://up6.cc/2026/12/179838573712661.png',
         ageRating: 12,
         rating: 7.5,
         genres: [
@@ -8091,7 +8729,7 @@ const series = [
         id: 'hammer-crew',
         title: 'hammerCrewTitle',
         year: '2026-',
-        posterUrl: 'https://l.top4top.io/p_3741kjmss1.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179838573726882.jpeg',
         ageRating: 12,
         rating: 8.5,
         genres: [
@@ -8121,8 +8759,8 @@ const series = [
                     {
                         episodeNumber: 2,
                         title: 'hammerCrew_s1e2_title',
-                        streamUrl: 'https://www.youtube.com/embed/iZqkGzsOHl0?autoplay=1',
-                        thumbnailUrl: 'https://img.youtube.com/vi/iZqkGzsOHl0/0.jpg',
+                        streamUrl: 'https://www.youtube.com/embed/ZOXa-xBmSzw?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/ZOXa-xBmSzw/0.jpg',
                         description: 'hammerCrew_s1e2_title',
                         ageRating: 12
                     },
@@ -8156,6 +8794,38 @@ const series = [
                         streamUrl: 'https://www.youtube.com/embed/1wFGvg_vXaY?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/1wFGvg_vXaY/0.jpg',
                         description: 'hammerCrew_s1e6_title',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'hammerCrew_s1e7_title',
+                        streamUrl: 'https://www.youtube.com/embed/0Oc_s6G5A0o?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/0Oc_s6G5A0o/0.jpg',
+                        description: 'hammerCrew_s1e7_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'hammerCrew_s1e8_title',
+                        streamUrl: 'https://www.youtube.com/embed/KM9pREjuje8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/KM9pREjuje8/0.jpg',
+                        description: 'hammerCrew_s1e8_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'hammerCrew_s1e9_title',
+                        streamUrl: 'https://www.youtube.com/embed/uqGw7IuCWB8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/uqGw7IuCWB8/0.jpg',
+                        description: 'hammerCrew_s1e9_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'hammerCrew_s1e10_title',
+                        streamUrl: 'https://www.youtube.com/embed/9TCeE753Ar0?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/9TCeE753Ar0/0.jpg',
+                        description: 'hammerCrew_s1e10_desc',
                         ageRating: 12
                     }
                 ]
@@ -8276,7 +8946,7 @@ const series = [
         id: 'telegachers',
         title: 'telegachersTitle',
         year: '2023',
-        posterUrl: 'https://d.top4top.io/p_3766byzqc1.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179838573734443.jpeg',
         ageRating: 12,
         rating: 7.5,
         genres: [
@@ -13710,7 +14380,7 @@ const series = [
         id: 'the-purge',
         title: 'thePurgeTitle',
         year: '2016-2020',
-        posterUrl: 'https://l.top4top.io/p_3939atu5v1.jpg',
+        posterUrl: 'https://up6.cc/2026/12/179838573745064.jpg',
         ageRating: 18,
         rating: 8.0,
         genres: [
@@ -17559,7 +18229,7 @@ const series = [
         "id": "al-fashla",
         "title": "alFashlaTitle",
         "year": "2021",
-        "posterUrl": "https://j.top4top.io/p_3957hotab1.jpeg",
+        "posterUrl": "https://up6.cc/2026/12/179838580508482.jpeg",
         "ageRating": 14,
         "rating": 8,
         "genres": [
@@ -17694,7 +18364,7 @@ const series = [
         id: 'garteam',
         title: 'garteamTitle',
         year: '2023-2024',
-        posterUrl: 'https://j.top4top.io/p_39833qntu1.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179838580499751.jpeg',
         ageRating: 16,
         rating: 8.5,
         genres: [
@@ -22888,7 +23558,7 @@ const series = [
         id: 'sevdigim-sensin',
         title: 'sevdigimSensinTitle',
         year: '2026-',
-        posterUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+        posterUrl: 'https://up6.cc/2026/12/179838580516323.jpg',
         ageRating: 14,
         rating: 7.7,
         genres: [

@@ -108,17 +108,9 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-365',
-        name: 'Buhooth 365',
-        number: '0005',
-        logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
-        streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
-        category: 'OUR_CHANNELS'
-    },
-    {
         id: 'buhooth-comedy',
         name: 'Buhooth Comedy',
-        number: '0006',
+        number: '0005',
         logo: 'https://b.top4top.io/p_3782zr5c71.jpeg',
         streamUrl: [
             'https://canva.link/uev13hrrp4qoric',
@@ -129,7 +121,7 @@ const channels = [
     {
         id: 'buhooth-indigo',
         name: 'Buhooth Indigo',
-        number: '0007',
+        number: '0006',
         logo: 'https://b.top4top.io/p_3791luk581.jpeg',
         streamUrl: [
             'https://canva.link/i8g0lqa2iavorqq',
@@ -140,7 +132,7 @@ const channels = [
     {
         id: 'buhooth-kineko',
         name: 'Buhooth Kineko',
-        number: '0008',
+        number: '0007',
         logo: 'https://a.top4top.io/p_3924cjluj3.jpeg',
         streamUrl: [
             'https://canva.link/2zoxi27n3fbtak1',
@@ -149,17 +141,9 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-action',
-        name: 'Buhooth Action',
-        number: '0009',
-        logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
-        streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
-        category: 'OUR_CHANNELS'
-    },
-    {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0010',
+        number: '0008',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -170,7 +154,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0011',
+        number: '0009',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -181,7 +165,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0012',
+        number: '0010',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -189,25 +173,41 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0013',
+        number: '0011',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-replay',
-        name: 'Buhooth Replay',
-        number: '0014',
-        logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
-        streamUrl: 'https://canva.link/86hgc34nndku1vv',
+        id: 'buhooth-hikayat',
+        name: 'Buhooth Hikayat',
+        number: '0012',
+        logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
+        streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-hikayat',
-        name: 'Buhooth Hikayat',
+        id: 'buhooth-crime',
+        name: 'Buhooth Crime',
+        number: '0013',
+        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
+        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-romance',
+        name: 'Buhooth Romance',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
+        streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-action',
+        name: 'Buhooth Action',
         number: '0015',
-        logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
-        streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
+        logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
+        streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
         category: 'OUR_CHANNELS'
     },
     {
@@ -219,27 +219,27 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-romance',
-        name: 'Buhooth Romance',
-        number: '0017',
-        logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
-        streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
-        category: 'OUR_CHANNELS'
-    },
-    {
         id: 'buhooth-classic',
         name: 'Buhooth Classic',
-        number: '0018',
+        number: '0017',
         logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
         streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-crime',
-        name: 'Buhooth Crime',
+        id: 'buhooth-replay',
+        name: 'Buhooth Replay',
+        number: '0018',
+        logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
+        streamUrl: 'https://canva.link/86hgc34nndku1vv',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-365',
+        name: 'Buhooth 365',
         number: '0019',
-        logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
-        streamUrl: 'https://canva.link/nxfiim4go1n6czl',
+        logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
+        streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
         category: 'OUR_CHANNELS'
     },
     {
@@ -4274,6 +4274,644 @@ const movies = [
             'Arabic'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'the-secret-life-of-wolves',
+        title: 'theSecretLifeOfWolvesTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833603700681.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Animation',
+            'Drama',
+            'Mystery',
+            'Youth'
+        ],
+        description: 'theSecretLifeOfWolvesPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/OlHOdg9A7Lg?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'forced-to-marry-the-vampire-king',
+        title: 'forcedToMarryTheVampireKingTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/17983362525041.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Animation',
+            'Drama',
+            'Supernatural'
+        ],
+        description: 'forcedToMarryTheVampireKingPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/QFdQY7UihvM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'life-with-my-crazy-yandere-boyfriend',
+        title: 'lifeWithMyCrazyYandereBoyfriendTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833648110141.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Thriller',
+            'Mystery',
+            'Romance',
+            'Drama',
+            'Animation'
+        ],
+        description: 'lifeWithMyCrazyYandereBoyfriendPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/8SwLDabvo8c?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'hes-dead-but-hes-still-here',
+        title: 'hesDeadButHesStillHereTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833670416231.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Horror',
+            'Mystery',
+            'Thriller',
+            'Drama',
+            'Animation'
+        ],
+        description: 'hesDeadButHesStillHerePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/UD_mPqdImQY?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'ai-girl-is-obsessed-now-hes-hers',
+        title: 'aiGirlIsObsessedNowHesHersTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833690103081.jpg',
+        ageRating: 12,
+        rating: 7.6,
+        genres: [
+            'Sci-Fi',
+            'Thriller',
+            'Romance',
+            'Drama',
+            'Animation'
+        ],
+        description: 'aiGirlIsObsessedNowHesHersPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/3A_vOiC6gtI?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'who-kissed-me-at-monster-high',
+        title: 'whoKissedMeAtMonsterHighTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833710183941.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Romance',
+            'Mystery',
+            'Fantasy',
+            'Comedy',
+            'Animation'
+        ],
+        description: 'whoKissedMeAtMonsterHighPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/wJR1akYLnrY?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'you-should-never-go-to-poppy-playtime',
+        title: 'youShouldNeverGoToPoppyPlaytimeTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833732736041.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Adventure',
+            'Animation'
+        ],
+        description: 'youShouldNeverGoToPoppyPlaytimePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/rlhuyk712oM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'alone-on-firewatch',
+        title: 'aloneOnFirewatchTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833750935241.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Drama',
+            'Animation'
+        ],
+        description: 'aloneOnFirewatchPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/1rGDGimOyz4?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'i-was-born-wicked-but-im-not-evil',
+        title: 'iWasBornWickedButImNotEvilTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833773177241.jpg',
+        ageRating: 12,
+        rating: 8.0,
+        genres: [
+            'Fantasy',
+            'Musical',
+            'Drama',
+            'Youth',
+            'Animation'
+        ],
+        description: 'iWasBornWickedButImNotEvilPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/j63lj5EFIY8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'im-the-prize-in-a-monster-love-war',
+        title: 'imThePrizeInAMonsterLoveWarTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833799701831.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Comedy',
+            'Youth',
+            'Animation'
+        ],
+        description: 'imThePrizeInAMonsterLoveWarPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/E5m53AtzvwM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'no-they-are-not-human',
+        title: 'noTheyAreNotHumanTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833822007511.jpg',
+        ageRating: 12,
+        rating: 8.0,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Sci-Fi',
+            'Animation'
+        ],
+        description: 'noTheyAreNotHumanPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/XFPlGBuHMKs?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'becoming-a-pink-soldier-in-squid-game',
+        title: 'becomingAPinkSoldierInSquidGameTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833842382251.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Thriller',
+            'Drama',
+            'Adventure',
+            'Mystery',
+            'Animation'
+        ],
+        description: 'becomingAPinkSoldierInSquidGamePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/P0bvZ8XzWMk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'my-eyes-are-cursed-so-i-live-alone',
+        title: 'myEyesAreCursedSoILiveAloneTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833864202031.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Drama',
+            'Supernatural',
+            'Mystery',
+            'Animation'
+        ],
+        description: 'myEyesAreCursedSoILiveAlonePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/XhwXmpNDNas?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'my-new-sister-controls-monster-high',
+        title: 'myNewSisterControlsMonsterHighTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/1798338989641.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Comedy',
+            'Youth',
+            'Animation'
+        ],
+        description: 'myNewSisterControlsMonsterHighPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/5bvdxWhCUAM?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'cat-and-dog-forbidden-marriage',
+        title: 'catAndDogForbiddenMarriageTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179833926160451.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Romance',
+            'Drama',
+            'Fantasy',
+            'Youth',
+            'Animation'
+        ],
+        description: 'catAndDogForbiddenMarriagePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/R3IlLHNYjZ8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'murder-at-monster-high',
+        title: 'murderAtMonsterHighTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179833949902811.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Mystery',
+            'Crime',
+            'Thriller',
+            'Fantasy',
+            'Animation'
+        ],
+        description: 'murderAtMonsterHighPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/INyKjHmXFYA?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'staying-five-nights-at-school',
+        title: 'stayingFiveNightsAtSchoolTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179833967756321.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Youth',
+            'Animation'
+        ],
+        description: 'stayingFiveNightsAtSchoolPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/s-8XSjBv6gk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'the-life-of-aphmau-the-movie',
+        title: 'theLifeOfAphmauTheMovieTitle',
+        year: 2024,
+        posterUrl: 'https://up6.cc/2026/12/179833989103231.jpg',
+        ageRating: 12,
+        rating: 8.1,
+        genres: [
+            'Mystery',
+            'Drama',
+            'Adventure',
+            'Youth',
+            'Animation'
+        ],
+        description: 'theLifeOfAphmauTheMoviePlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/VP7fivOZ6q8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'i-accidentally-summoned-a-demon-king',
+        title: 'iAccidentallySummonedADemonKingTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834007565241.jpg',
+        ageRating: 12,
+        rating: 7.8,
+        genres: [
+            'Fantasy',
+            'Supernatural',
+            'Adventure',
+            'Drama',
+            'Animation'
+        ],
+        description: 'iAccidentallySummonedADemonKingPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/AL_afwDHcSY?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'cat-and-dogs-forbidden-family',
+        title: 'catAndDogsForbiddenFamilyTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834033840051.jpg',
+        ageRating: 12,
+        rating: 7.9,
+        genres: [
+            'Romance',
+            'Drama',
+            'Fantasy',
+            'Adventure',
+            'Animation'
+        ],
+        description: 'catAndDogsForbiddenFamilyPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/vWNOz-1LgG0?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'yanderes-became-my-bodyguards',
+        title: 'yanderesBecameMyBodyguardsTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834069394131.jpg',
+        ageRating: 12,
+        rating: 7.7,
+        genres: [
+            'Thriller',
+            'Drama',
+            'Romance',
+            'Youth',
+            'Animation'
+        ],
+        description: 'yanderesBecameMyBodyguardsPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/4Tf8ZsJ5aEk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'my-werewolf-boyfriends-dark-secret',
+        title: 'myWerewolfBoyfriendsDarkSecretTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179834083227791.jpg',
+        ageRating: 12,
+        rating: 8.0,
+        genres: [
+            'Fantasy',
+            'Romance',
+            'Supernatural',
+            'Drama',
+            'Animation'
+        ],
+        description: 'myWerewolfBoyfriendsDarkSecretPlot',
+        category: 'MineScope Original',
+        subCategories: [
+            'MineScope Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/s1kKqgtz1G8?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -7324,8 +7962,8 @@ const series = [
                     {
                         episodeNumber: 2,
                         title: 'hammerCrew_s1e2_title',
-                        streamUrl: 'https://www.youtube.com/embed/iZqkGzsOHl0?autoplay=1',
-                        thumbnailUrl: 'https://img.youtube.com/vi/iZqkGzsOHl0/0.jpg',
+                        streamUrl: 'https://www.youtube.com/embed/ZOXa-xBmSzw?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/ZOXa-xBmSzw/0.jpg',
                         description: 'hammerCrew_s1e2_title',
                         ageRating: 12
                     },
@@ -7359,6 +7997,38 @@ const series = [
                         streamUrl: 'https://www.youtube.com/embed/1wFGvg_vXaY?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/1wFGvg_vXaY/0.jpg',
                         description: 'hammerCrew_s1e6_title',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'hammerCrew_s1e7_title',
+                        streamUrl: 'https://www.youtube.com/embed/0Oc_s6G5A0o?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/0Oc_s6G5A0o/0.jpg',
+                        description: 'hammerCrew_s1e7_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'hammerCrew_s1e8_title',
+                        streamUrl: 'https://www.youtube.com/embed/KM9pREjuje8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/KM9pREjuje8/0.jpg',
+                        description: 'hammerCrew_s1e8_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'hammerCrew_s1e9_title',
+                        streamUrl: 'https://www.youtube.com/embed/uqGw7IuCWB8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/uqGw7IuCWB8/0.jpg',
+                        description: 'hammerCrew_s1e9_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'hammerCrew_s1e10_title',
+                        streamUrl: 'https://www.youtube.com/embed/9TCeE753Ar0?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/9TCeE753Ar0/0.jpg',
+                        description: 'hammerCrew_s1e10_desc',
                         ageRating: 12
                     }
                 ]
