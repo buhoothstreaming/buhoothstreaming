@@ -320,7 +320,7 @@ if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelper
 }),
 "[project]/src/lib/placeholder-images.json (json)", ((__turbopack_context__) => {
 
-__turbopack_context__.v(JSON.parse("{\"placeholderImages\":[{\"id\":\"app_icon\",\"description\":\"The main application icon.\",\"imageUrl\":\"https://l.top4top.io/p_3899p00zm1.png\",\"imageHint\":\"app icon\"},{\"id\":\"app_logo\",\"description\":\"The main application logo.\",\"imageUrl\":\"https://k.top4top.io/p_36885vv362.png\",\"imageHint\":\"app logo\"},{\"id\":\"mourning_logo\",\"description\":\"App logo for Mourning Day.\",\"imageUrl\":\"https://c.top4top.io/p_3917mkdmh1.png\",\"imageHint\":\"mourning logo\"},{\"id\":\"iraqi_independence_logo\",\"description\":\"App logo for Iraqi Independence Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_3928xkymg1.png\",\"imageHint\":\"iraqi logo\"},{\"id\":\"halloween_logo\",\"description\":\"App logo for Halloween Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_39540emg41.png\",\"imageHint\":\"halloween logo\"},{\"id\":\"ad_3\",\"imageUrl\":\"https://k.top4top.io/p_3688n8ctc1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_5\",\"imageUrl\":\"https://a.top4top.io/p_36889d96i3.jpeg\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_7\",\"imageUrl\":\"https://c.top4top.io/p_3688pkgai5.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_17\",\"imageUrl\":\"https://c.top4top.io/p_3688jvw4m6.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_22\",\"imageUrl\":\"https://g.top4top.io/p_36885ninz2.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_23\",\"imageUrl\":\"https://h.top4top.io/p_3688rqhtt3.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_24\",\"description\":\"Advertisement banner\",\"imageUrl\":\"https://k.top4top.io/p_37004bmzh1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_25\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://j.top4top.io/p_375155wl61.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_26\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3753msm2b1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_27\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://f.top4top.io/p_37537ph001.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_28\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_3758t6dng1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_29\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_37660iru21.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_30\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3778x2a7z1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_31\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3792nw45d1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_32\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_38550zkac1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_33\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://e.top4top.io/p_389277jgw1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_34\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3910cqwy91.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_35\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341046341.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_36\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341050912.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_37\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341055443.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_38\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341058364.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_39\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350194351.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_40\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350199872.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_41\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350203473.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_42\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350207934.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_43\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360005391.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_44\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360012942.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_45\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360018463.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_46\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360023694.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_47\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366166911.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_48\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366171422.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_49\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366177033.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_50\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/17971036618174.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_51\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374626891.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_52\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374631542.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_53\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374634453.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_54\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374640854.png\",\"imageHint\":\"advertisement banner\"}]}"));}),
+__turbopack_context__.v(JSON.parse("{\"placeholderImages\":[{\"id\":\"app_icon\",\"description\":\"The main application icon.\",\"imageUrl\":\"https://l.top4top.io/p_3899p00zm1.png\",\"imageHint\":\"app icon\"},{\"id\":\"app_logo\",\"description\":\"The main application logo.\",\"imageUrl\":\"https://k.top4top.io/p_36885vv362.png\",\"imageHint\":\"app logo\"},{\"id\":\"mourning_logo\",\"description\":\"App logo for Mourning Day.\",\"imageUrl\":\"https://c.top4top.io/p_3917mkdmh1.png\",\"imageHint\":\"mourning logo\"},{\"id\":\"iraqi_independence_logo\",\"description\":\"App logo for Iraqi Independence Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_3928xkymg1.png\",\"imageHint\":\"iraqi logo\"},{\"id\":\"halloween_logo\",\"description\":\"App logo for Halloween Day 2026.\",\"imageUrl\":\"https://d.top4top.io/p_39540emg41.png\",\"imageHint\":\"halloween logo\"},{\"id\":\"ad_3\",\"imageUrl\":\"https://k.top4top.io/p_3688n8ctc1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_5\",\"imageUrl\":\"https://a.top4top.io/p_36889d96i3.jpeg\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_7\",\"imageUrl\":\"https://c.top4top.io/p_3688pkgai5.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_17\",\"imageUrl\":\"https://c.top4top.io/p_3688jvw4m6.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_22\",\"imageUrl\":\"https://g.top4top.io/p_36885ninz2.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_23\",\"imageUrl\":\"https://h.top4top.io/p_3688rqhtt3.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_24\",\"description\":\"Advertisement banner\",\"imageUrl\":\"https://k.top4top.io/p_37004bmzh1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_25\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://j.top4top.io/p_375155wl61.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_26\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3753msm2b1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_27\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://f.top4top.io/p_37537ph001.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_28\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_3758t6dng1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_29\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_37660iru21.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_30\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://a.top4top.io/p_3778x2a7z1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_31\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3792nw45d1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_32\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://b.top4top.io/p_38550zkac1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_33\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://e.top4top.io/p_389277jgw1.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_34\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://h.top4top.io/p_3910cqwy91.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_35\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341046341.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_36\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341050912.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_37\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341055443.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_38\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710341058364.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_39\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350194351.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_40\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350199872.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_41\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350203473.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_42\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710350207934.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_43\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360005391.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_44\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360012942.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_45\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360018463.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_46\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710360023694.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_47\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366166911.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_48\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366171422.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_49\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710366177033.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_50\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/17971036618174.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_51\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374626891.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_52\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374631542.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_53\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374634453.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_54\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179710374640854.png\",\"imageHint\":\"advertisement banner\"},{\"id\":\"ad_55\",\"description\":\"New advertisement banner\",\"imageUrl\":\"https://up6.cc/2026/12/179833114956691.png\",\"imageHint\":\"advertisement banner\"}]}"));}),
 "[project]/src/lib/placeholder-images.ts [app-client] (ecmascript)", ((__turbopack_context__) => {
 "use strict";
 
@@ -905,17 +905,9 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
-        id: 'buhooth-365',
-        name: 'Buhooth 365',
-        number: '0005',
-        logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
-        streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
-        category: 'OUR_CHANNELS'
-    },
-    {
         id: 'buhooth-comedy',
         name: 'Buhooth Comedy',
-        number: '0006',
+        number: '0005',
         logo: 'https://b.top4top.io/p_3782zr5c71.jpeg',
         streamUrl: [
             'https://canva.link/uev13hrrp4qoric',
@@ -926,7 +918,7 @@ const channels = [
     {
         id: 'buhooth-indigo',
         name: 'Buhooth Indigo',
-        number: '0007',
+        number: '0006',
         logo: 'https://b.top4top.io/p_3791luk581.jpeg',
         streamUrl: [
             'https://canva.link/i8g0lqa2iavorqq',
@@ -937,7 +929,7 @@ const channels = [
     {
         id: 'buhooth-kineko',
         name: 'Buhooth Kineko',
-        number: '0008',
+        number: '0007',
         logo: 'https://a.top4top.io/p_3924cjluj3.jpeg',
         streamUrl: [
             'https://canva.link/2zoxi27n3fbtak1',
@@ -948,7 +940,7 @@ const channels = [
     {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0009',
+        number: '0008',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -959,7 +951,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0010',
+        number: '0009',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -970,7 +962,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0011',
+        number: '0010',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -978,7 +970,7 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0012',
+        number: '0011',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
@@ -986,7 +978,7 @@ const channels = [
     {
         id: 'buhooth-hikayat',
         name: 'Buhooth Hikayat',
-        number: '0013',
+        number: '0012',
         logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
         streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
@@ -994,15 +986,63 @@ const channels = [
     {
         id: 'buhooth-crime',
         name: 'Buhooth Crime',
-        number: '0014',
+        number: '0013',
         logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
         streamUrl: 'https://canva.link/nxfiim4go1n6czl',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-romance',
+        name: 'Buhooth Romance',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
+        streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-action',
+        name: 'Buhooth Action',
+        number: '0015',
+        logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
+        streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-fantasy',
+        name: 'Buhooth Fantasy',
+        number: '0016',
+        logo: 'https://up6.cc/2026/12/179831178427961.jpeg',
+        streamUrl: 'https://canva.link/t8dq19yanhnqfym',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-classic',
+        name: 'Buhooth Classic',
+        number: '0017',
+        logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
+        streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-replay',
+        name: 'Buhooth Replay',
+        number: '0018',
+        logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
+        streamUrl: 'https://canva.link/86hgc34nndku1vv',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-365',
+        name: 'Buhooth 365',
+        number: '0019',
+        logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
+        streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0015',
+        number: '0020',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -6228,7 +6268,7 @@ const series = [
         id: 'demo-series',
         title: 'demoSeries',
         year: '2023-2026',
-        posterUrl: 'https://b.top4top.io/p_3695nbjbr1.png',
+        posterUrl: 'https://up6.cc/2026/12/179829757917761.png',
         ageRating: 18,
         rating: 8.0,
         genres: [
@@ -9264,7 +9304,7 @@ const series = [
         id: 'cimator',
         title: 'cimatorTitle',
         year: '2026',
-        posterUrl: 'https://f.top4top.io/p_3833fhgp81.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179829761830181.jpeg',
         ageRating: 18,
         rating: 8.2,
         genres: [
@@ -11998,7 +12038,7 @@ const series = [
     {
         id: 'd4',
         title: 'd4Title',
-        year: '2026-',
+        year: '2026-2027',
         posterUrl: 'https://e.top4top.io/p_38994g9z41.png',
         ageRating: 7,
         rating: 8.0,
@@ -23744,6 +23784,198 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'django',
+        title: 'djangoTitle',
+        year: '2023',
+        posterUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+        ageRating: 16,
+        rating: 6.6,
+        genres: [
+            'Drama',
+            'Western',
+            'Action'
+        ],
+        description: 'djangoPlot',
+        category: 'Canal+',
+        subCategories: [
+            'Canal+',
+            'Sky',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-hwo5aklgld41-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-b9ijco25hkl0-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-etrpwxdaxoxl-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-k98x26k2u7sp-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-zsphggoikukn-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-10hhp9ct5p1x-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-k2sem59a0x01-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-am7uyou2mcri-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-ptb5kxqinf4r-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-wmmgv9lfoph1-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'ghalaba-craft',
+        title: 'ghalabaCraftTitle',
+        year: '2020',
+        posterUrl: 'https://up6.cc/2026/12/17983269196531.jpg',
+        ageRating: 16,
+        rating: 7.5,
+        genres: [
+            'Drama',
+            'Animation',
+            'Comedy',
+            'Adventure',
+            'Crime',
+            'Thriller',
+            'Social'
+        ],
+        description: 'ghalabaCraftPlot',
+        category: 'Youth Classics',
+        subCategories: [
+            '4Entertainment',
+            'Youth Classics'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://www.youtube.com/embed/0ehDPItut_8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/0ehDPItut_8/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://www.youtube.com/embed/4wgadfOOzO4?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/4wgadfOOzO4/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://www.youtube.com/embed/KwpdVwO5KGI?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/KwpdVwO5KGI/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://www.youtube.com/embed/5pZzU3ASBZQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/5pZzU3ASBZQ/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://www.youtube.com/embed/_izr3igJQkk?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/_izr3igJQkk/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://www.youtube.com/embed/LFCwqv0dpdw?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/LFCwqv0dpdw/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://www.youtube.com/embed/qF8V7GlNsXQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/qF8V7GlNsXQ/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://www.youtube.com/embed/2YXUewDzclY?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/2YXUewDzclY/hqdefault.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -24253,6 +24485,16 @@ const SERIES_PAGE_CHIPS = [
     {
         id: 'netflix',
         staticLabel: 'Netflix',
+        numbered: true
+    },
+    {
+        id: 'canal-plus',
+        staticLabel: 'Canal+',
+        numbered: true
+    },
+    {
+        id: 'sky',
+        staticLabel: 'Sky',
         numbered: true
     },
     {

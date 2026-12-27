@@ -149,9 +149,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-action',
+        name: 'Buhooth Action',
+        number: '0009',
+        logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
+        streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0009',
+        number: '0010',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -162,7 +170,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0010',
+        number: '0011',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -173,7 +181,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0011',
+        number: '0012',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -181,23 +189,55 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0012',
+        number: '0013',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-replay',
+        name: 'Buhooth Replay',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
+        streamUrl: 'https://canva.link/86hgc34nndku1vv',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-hikayat',
         name: 'Buhooth Hikayat',
-        number: '0013',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
         streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-fantasy',
+        name: 'Buhooth Fantasy',
+        number: '0016',
+        logo: 'https://up6.cc/2026/12/179831178427961.jpeg',
+        streamUrl: 'https://canva.link/t8dq19yanhnqfym',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-romance',
+        name: 'Buhooth Romance',
+        number: '0017',
+        logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
+        streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-classic',
+        name: 'Buhooth Classic',
+        number: '0018',
+        logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
+        streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-crime',
         name: 'Buhooth Crime',
-        number: '0014',
+        number: '0019',
         logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
         streamUrl: 'https://canva.link/nxfiim4go1n6czl',
         category: 'OUR_CHANNELS'
@@ -205,7 +245,7 @@ const channels = [
     {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0015',
+        number: '0020',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -5431,7 +5471,7 @@ const series = [
         id: 'demo-series',
         title: 'demoSeries',
         year: '2023-2026',
-        posterUrl: 'https://b.top4top.io/p_3695nbjbr1.png',
+        posterUrl: 'https://up6.cc/2026/12/179829757917761.png',
         ageRating: 18,
         rating: 8.0,
         genres: [
@@ -8467,7 +8507,7 @@ const series = [
         id: 'cimator',
         title: 'cimatorTitle',
         year: '2026',
-        posterUrl: 'https://f.top4top.io/p_3833fhgp81.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179829761830181.jpeg',
         ageRating: 18,
         rating: 8.2,
         genres: [
@@ -22942,6 +22982,108 @@ const series = [
                         description: 'epicCenter_s1e16_desc',
                         streamUrl: 'https://www.youtube.com/embed/k4H0PCBtwGE?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/k4H0PCBtwGE/hqdefault.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'django',
+        title: 'djangoTitle',
+        year: '2023',
+        posterUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+        ageRating: 16,
+        rating: 6.6,
+        genres: [
+            'Drama',
+            'Western',
+            'Action'
+        ],
+        description: 'djangoPlot',
+        category: 'Canal+',
+        subCategories: [
+            'Canal+',
+            'Sky',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-hwo5aklgld41-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-b9ijco25hkl0-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-etrpwxdaxoxl-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-k98x26k2u7sp-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-zsphggoikukn-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-10hhp9ct5p1x-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-k2sem59a0x01-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-am7uyou2mcri-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-ptb5kxqinf4r-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-wmmgv9lfoph1-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
                         ageRating: 16
                     }
                 ]

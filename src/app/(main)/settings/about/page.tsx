@@ -55,10 +55,17 @@ export default function AboutPage() {
 
     const categoriesCount = uiNavigationCategories.size;
     
-    // Count Adverts: Images from Banner + Videos from Player
+    // Count Adverts: Images from Banner + unique Videos from Player & Movie/Series Trailers
     const adImagesCount = PlaceHolderImages.filter(img => img.id.startsWith('ad_')).length;
-    const adVideosCount = adVideos.length;
-    const advertsCount = adImagesCount + adVideosCount;
+    const trailerUrls = [
+      ...movies.map(m => m.trailerUrl).filter((url): url is string => Boolean(url?.trim())),
+      ...series.map(s => s.trailerUrl).filter((url): url is string => Boolean(url?.trim())),
+    ];
+    const uniqueAdAndTrailerVideosCount = new Set([
+      ...adVideos.map(url => url.trim()),
+      ...trailerUrls.map(url => url.trim()),
+    ]).size;
+    const advertsCount = adImagesCount + uniqueAdAndTrailerVideosCount;
 
     const items = [
       { id: 'channels', label: t('countOfChannelsLabel'), value: channelsCount, type: t('channels') },

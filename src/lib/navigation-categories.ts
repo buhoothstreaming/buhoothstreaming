@@ -62,6 +62,8 @@ export const SERIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'kidztoonz', staticLabel: 'KidzToonz', numbered: true },
   { id: 'virginsone', staticLabel: 'VirginsOne', numbered: true },
   { id: 'netflix', staticLabel: 'Netflix', numbered: true },
+  { id: 'canal-plus', staticLabel: 'Canal+', numbered: true },
+  { id: 'sky', staticLabel: 'Sky', numbered: true },
   { id: 'mbc-shahid', labelKey: 'mbcShahid', numbered: true },
   { id: 'youth-classics', labelKey: 'youthClassics', numbered: true },
   { id: 'animation', labelKey: 'animationCategory', numbered: true },

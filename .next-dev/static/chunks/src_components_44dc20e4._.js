@@ -1571,7 +1571,31 @@ function CustomVideoPlayer(param) {
             setLogo((0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$app$2d$logo$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["getAppLogo"])());
         }
     }["CustomVideoPlayer.useEffect"], []);
-    const isLive = src.toLowerCase().endsWith('.m3u8');
+    const isHlsUrl = (url)=>/\.m3u8($|[?#&])/i.test(url) || url.toLowerCase().includes('.m3u8') || url.includes('/api/hls-proxy');
+    const needsProxy = (url)=>{
+        try {
+            const host = new URL(url).hostname.toLowerCase();
+            return host.includes('rotana.hibridcdn.net') || host.endsWith('.rotana.net') || host === 'rotana.net';
+        } catch (e) {
+            return false;
+        }
+    };
+    const toProxyUrl = (url)=>"/api/hls-proxy?url=".concat(encodeURIComponent(url));
+    const [useProxy, setUseProxy] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
+        "CustomVideoPlayer.useState": ()=>needsProxy(src)
+    }["CustomVideoPlayer.useState"]);
+    const [streamError, setStreamError] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
+    const [retryToken, setRetryToken] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(0);
+    (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
+        "CustomVideoPlayer.useEffect": ()=>{
+            setUseProxy(needsProxy(src));
+            setStreamError(null);
+        }
+    }["CustomVideoPlayer.useEffect"], [
+        src
+    ]);
+    const isLive = isHlsUrl(src);
+    const resolvedSrc = isLive && useProxy && !src.startsWith('/api/hls-proxy') ? toProxyUrl(src) : src;
     const handleMouseEnter = ()=>{
         if (hideControls) return;
         if (controlsTimeoutRef.current) {
@@ -1601,26 +1625,80 @@ function CustomVideoPlayer(param) {
             const video = videoRef.current;
             if (!video) return;
             let hls = null;
+            let networkRetries = 0;
             // Reset player state when source changes
             setIsPlaying(false);
             setProgress(0);
             setCurrentTime(0);
-            if (src.toLowerCase().endsWith('.m3u8')) {
+            setStreamError(null);
+            const attemptAutoPlay = {
+                "CustomVideoPlayer.useEffect.attemptAutoPlay": ()=>{
+                    video.play().catch({
+                        "CustomVideoPlayer.useEffect.attemptAutoPlay": ()=>{
+                            // Fallback to muted autoplay if browser blocks unmuted autoplay
+                            if (!video.muted) {
+                                video.muted = true;
+                                setIsMuted(true);
+                                video.play().catch({
+                                    "CustomVideoPlayer.useEffect.attemptAutoPlay": ()=>{}
+                                }["CustomVideoPlayer.useEffect.attemptAutoPlay"]);
+                            }
+                        }
+                    }["CustomVideoPlayer.useEffect.attemptAutoPlay"]);
+                }
+            }["CustomVideoPlayer.useEffect.attemptAutoPlay"];
+            if (isHlsUrl(resolvedSrc)) {
                 if (__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].isSupported()) {
                     hls = new __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"]({
                         autoStartLoad: true,
-                        startPosition: 0,
+                        startPosition: -1,
+                        enableWorker: true,
+                        lowLatencyMode: true,
+                        backBufferLength: 90,
                         debug: false
                     });
-                    hls.loadSource(src);
+                    hls.loadSource(resolvedSrc);
                     hls.attachMedia(video);
+                    hls.on(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].Events.MANIFEST_PARSED, {
+                        "CustomVideoPlayer.useEffect": ()=>{
+                            attemptAutoPlay();
+                        }
+                    }["CustomVideoPlayer.useEffect"]);
+                    hls.on(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].Events.ERROR, {
+                        "CustomVideoPlayer.useEffect": (_event, data)=>{
+                            if (!data.fatal) return;
+                            if (data.type === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].ErrorTypes.NETWORK_ERROR) {
+                                if (!useProxy && !src.startsWith('/api/hls-proxy')) {
+                                    setUseProxy(true);
+                                    return;
+                                }
+                                if (networkRetries < 3) {
+                                    networkRetries += 1;
+                                    hls === null || hls === void 0 ? void 0 : hls.startLoad();
+                                    return;
+                                }
+                                setStreamError(direction === 'rtl' ? 'تعذر تحميل هذا البث المباشر.' : 'Unable to load this live stream.');
+                                hls === null || hls === void 0 ? void 0 : hls.destroy();
+                            } else if (data.type === __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$hls$2e$js$2f$dist$2f$hls$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"].ErrorTypes.MEDIA_ERROR) {
+                                hls === null || hls === void 0 ? void 0 : hls.recoverMediaError();
+                            } else {
+                                setStreamError(direction === 'rtl' ? 'تعذر تشغيل هذا البث المباشر.' : 'Unable to play this live stream.');
+                                hls === null || hls === void 0 ? void 0 : hls.destroy();
+                            }
+                        }
+                    }["CustomVideoPlayer.useEffect"]);
                 } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
-                    video.src = src;
+                    video.src = resolvedSrc;
+                    video.addEventListener('loadedmetadata', attemptAutoPlay, {
+                        once: true
+                    });
+                } else {
+                    setStreamError('HLS playback is not supported in this browser.');
                 }
             } else {
                 // Only update src if it's different to prevent reset on re-render
-                if (video.src !== src) {
-                    video.src = src;
+                if (video.src !== resolvedSrc) {
+                    video.src = resolvedSrc;
                 }
             }
             const handlePlay = {
@@ -1631,7 +1709,7 @@ function CustomVideoPlayer(param) {
             }["CustomVideoPlayer.useEffect.handlePause"];
             const handleTimeUpdate = {
                 "CustomVideoPlayer.useEffect.handleTimeUpdate": ()=>{
-                    if (!isNaN(video.duration)) {
+                    if (!isNaN(video.duration) && isFinite(video.duration)) {
                         setCurrentTime(video.currentTime);
                         setProgress(video.currentTime / video.duration * 100);
                     }
@@ -1639,7 +1717,9 @@ function CustomVideoPlayer(param) {
             }["CustomVideoPlayer.useEffect.handleTimeUpdate"];
             const handleLoadedMetadata = {
                 "CustomVideoPlayer.useEffect.handleLoadedMetadata": ()=>{
-                    setDuration(video.duration);
+                    if (isFinite(video.duration)) {
+                        setDuration(video.duration);
+                    }
                 }
             }["CustomVideoPlayer.useEffect.handleLoadedMetadata"];
             const handleEnded = {
@@ -1668,7 +1748,11 @@ function CustomVideoPlayer(param) {
             })["CustomVideoPlayer.useEffect"];
         }
     }["CustomVideoPlayer.useEffect"], [
-        src
+        resolvedSrc,
+        src,
+        useProxy,
+        retryToken,
+        direction
     ]);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useEffect"])({
         "CustomVideoPlayer.useEffect": ()=>{
@@ -1796,7 +1880,7 @@ function CustomVideoPlayer(param) {
                 loop: loop
             }, void 0, false, {
                 fileName: "[project]/src/components/custom-video-player.tsx",
-                lineNumber: 269,
+                lineNumber: 340,
                 columnNumber: 7
             }, this),
             !hideControls && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1812,7 +1896,7 @@ function CustomVideoPlayer(param) {
                                     children: formatTime(currentTime)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 290,
+                                    lineNumber: 361,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$slider$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Slider"], {
@@ -1825,20 +1909,20 @@ function CustomVideoPlayer(param) {
                                     className: "w-full"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 291,
+                                    lineNumber: 362,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     children: formatTime(duration)
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 298,
+                                    lineNumber: 369,
                                     columnNumber: 21
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/custom-video-player.tsx",
-                            lineNumber: 289,
+                            lineNumber: 360,
                             columnNumber: 17
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1847,67 +1931,63 @@ function CustomVideoPlayer(param) {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "flex items-center gap-1 md:gap-2",
                                     children: [
-                                        !isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
-                                            children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                    variant: "ghost",
-                                                    size: "icon",
-                                                    className: "text-white hover:bg-white/10",
-                                                    onClick: handleRewind,
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RewindIcon, {
-                                                        className: "w-5 h-5 md:w-6 md:h-6"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 307,
-                                                        columnNumber: 33
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 306,
-                                                    columnNumber: 29
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                    variant: "ghost",
-                                                    size: "icon",
-                                                    className: "text-white hover:bg-white/10",
-                                                    onClick: togglePlayPause,
-                                                    children: isPlaying ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {
-                                                        className: "w-6 h-6 md:w-8 md:h-8"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 310,
-                                                        columnNumber: 46
-                                                    }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
-                                                        className: "w-6 h-6 md:w-8 md:h-8"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 310,
-                                                        columnNumber: 92
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 309,
-                                                    columnNumber: 29
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
-                                                    variant: "ghost",
-                                                    size: "icon",
-                                                    className: "text-white hover:bg-white/10",
-                                                    onClick: handleFastForward,
-                                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FastForwardIcon, {
-                                                        className: "w-5 h-5 md:w-6 md:h-6"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 313,
-                                                        columnNumber: 33
-                                                    }, this)
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 312,
-                                                    columnNumber: 29
-                                                }, this)
-                                            ]
-                                        }, void 0, true),
+                                        !isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                                            variant: "ghost",
+                                            size: "icon",
+                                            className: "text-white hover:bg-white/10",
+                                            onClick: handleRewind,
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(RewindIcon, {
+                                                className: "w-5 h-5 md:w-6 md:h-6"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 377,
+                                                columnNumber: 33
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/custom-video-player.tsx",
+                                            lineNumber: 376,
+                                            columnNumber: 29
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                                            variant: "ghost",
+                                            size: "icon",
+                                            className: "text-white hover:bg-white/10",
+                                            onClick: togglePlayPause,
+                                            children: isPlaying ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$pause$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Pause$3e$__["Pause"], {
+                                                className: "w-6 h-6 md:w-8 md:h-8"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 381,
+                                                columnNumber: 42
+                                            }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$play$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Play$3e$__["Play"], {
+                                                className: "w-6 h-6 md:w-8 md:h-8"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 381,
+                                                columnNumber: 88
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/custom-video-player.tsx",
+                                            lineNumber: 380,
+                                            columnNumber: 25
+                                        }, this),
+                                        !isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                                            variant: "ghost",
+                                            size: "icon",
+                                            className: "text-white hover:bg-white/10",
+                                            onClick: handleFastForward,
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(FastForwardIcon, {
+                                                className: "w-5 h-5 md:w-6 md:h-6"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/custom-video-player.tsx",
+                                                lineNumber: 385,
+                                                columnNumber: 33
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/custom-video-player.tsx",
+                                            lineNumber: 384,
+                                            columnNumber: 29
+                                        }, this),
                                         isLive && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "flex items-center gap-2 px-2",
                                             children: [
@@ -1915,7 +1995,7 @@ function CustomVideoPlayer(param) {
                                                     className: "w-2 h-2 rounded-full bg-red-600 animate-pulse"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 319,
+                                                    lineNumber: 390,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1923,19 +2003,19 @@ function CustomVideoPlayer(param) {
                                                     children: "Live"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 320,
+                                                    lineNumber: 391,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 318,
+                                            lineNumber: 389,
                                             columnNumber: 25
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 303,
+                                    lineNumber: 374,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1951,12 +2031,12 @@ function CustomVideoPlayer(param) {
                                                     onClick: toggleMute,
                                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(VolumeIcon, {}, void 0, false, {
                                                         fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 328,
+                                                        lineNumber: 399,
                                                         columnNumber: 33
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 327,
+                                                    lineNumber: 398,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$slider$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Slider"], {
@@ -1969,13 +2049,13 @@ function CustomVideoPlayer(param) {
                                                     className: "w-full"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 330,
+                                                    lineNumber: 401,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 326,
+                                            lineNumber: 397,
                                             columnNumber: 25
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$popover$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Popover"], {
@@ -1992,17 +2072,17 @@ function CustomVideoPlayer(param) {
                                                         className: "text-white hover:bg-white/10",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$settings$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Settings$3e$__["Settings"], {}, void 0, false, {
                                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                                            lineNumber: 342,
+                                                            lineNumber: 413,
                                                             columnNumber: 37
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 341,
+                                                        lineNumber: 412,
                                                         columnNumber: 33
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 340,
+                                                    lineNumber: 411,
                                                     columnNumber: 29
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$popover$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["PopoverContent"], {
@@ -2017,7 +2097,7 @@ function CustomVideoPlayer(param) {
                                                                 children: t('speed')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                lineNumber: 347,
+                                                                lineNumber: 418,
                                                                 columnNumber: 37
                                                             }, this),
                                                             playbackRates.map((rate)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
@@ -2029,7 +2109,7 @@ function CustomVideoPlayer(param) {
                                                                             className: "w-4 h-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                            lineNumber: 350,
+                                                                            lineNumber: 421,
                                                                             columnNumber: 71
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2037,13 +2117,13 @@ function CustomVideoPlayer(param) {
                                                                             children: rate === 1 ? t('normal') : "".concat(rate, "x")
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                            lineNumber: 351,
+                                                                            lineNumber: 422,
                                                                             columnNumber: 45
                                                                         }, this)
                                                                     ]
                                                                 }, rate, true, {
                                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                    lineNumber: 349,
+                                                                    lineNumber: 420,
                                                                     columnNumber: 41
                                                                 }, this)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2051,7 +2131,7 @@ function CustomVideoPlayer(param) {
                                                                 children: t('quality')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                lineNumber: 354,
+                                                                lineNumber: 425,
                                                                 columnNumber: 37
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2059,24 +2139,24 @@ function CustomVideoPlayer(param) {
                                                                 children: t('captions')
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/custom-video-player.tsx",
-                                                                lineNumber: 355,
+                                                                lineNumber: 426,
                                                                 columnNumber: 37
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/custom-video-player.tsx",
-                                                        lineNumber: 346,
+                                                        lineNumber: 417,
                                                         columnNumber: 29
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                                    lineNumber: 345,
+                                                    lineNumber: 416,
                                                     columnNumber: 29
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 339,
+                                            lineNumber: 410,
                                             columnNumber: 25
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$safe$2d$image$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -2088,33 +2168,33 @@ function CustomVideoPlayer(param) {
                                             "data-ai-hint": "app logo"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/custom-video-player.tsx",
-                                            lineNumber: 360,
+                                            lineNumber: 431,
                                             columnNumber: 25
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/custom-video-player.tsx",
-                                    lineNumber: 325,
+                                    lineNumber: 396,
                                     columnNumber: 21
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/custom-video-player.tsx",
-                            lineNumber: 302,
+                            lineNumber: 373,
                             columnNumber: 17
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/custom-video-player.tsx",
-                    lineNumber: 287,
+                    lineNumber: 358,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/custom-video-player.tsx",
-                lineNumber: 279,
+                lineNumber: 350,
                 columnNumber: 9
             }, this),
-            !isPlaying && !hideControls && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            !isPlaying && !streamError && !hideControls && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "absolute inset-0 flex items-center justify-center pointer-events-none bg-black/20",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "bg-black/50 rounded-full p-4",
@@ -2122,27 +2202,58 @@ function CustomVideoPlayer(param) {
                         className: "h-12 w-12 md:h-16 md:h-16 text-white"
                     }, void 0, false, {
                         fileName: "[project]/src/components/custom-video-player.tsx",
-                        lineNumber: 370,
+                        lineNumber: 441,
                         columnNumber: 17
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/custom-video-player.tsx",
-                    lineNumber: 369,
+                    lineNumber: 440,
                     columnNumber: 13
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/custom-video-player.tsx",
-                lineNumber: 368,
+                lineNumber: 439,
+                columnNumber: 10
+            }, this),
+            streamError && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "absolute inset-0 flex flex-col items-center justify-center gap-3 bg-black/80 px-6 text-center z-20",
+                onClick: handleControlsInteraction,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: "text-sm font-medium text-white",
+                        children: streamError
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/custom-video-player.tsx",
+                        lineNumber: 448,
+                        columnNumber: 13
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                        size: "sm",
+                        variant: "secondary",
+                        onClick: ()=>{
+                            setStreamError(null);
+                            setRetryToken((prev)=>prev + 1);
+                        },
+                        children: "Retry"
+                    }, void 0, false, {
+                        fileName: "[project]/src/components/custom-video-player.tsx",
+                        lineNumber: 449,
+                        columnNumber: 13
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/src/components/custom-video-player.tsx",
+                lineNumber: 447,
                 columnNumber: 10
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/custom-video-player.tsx",
-        lineNumber: 262,
+        lineNumber: 333,
         columnNumber: 5
     }, this);
 }
-_s(CustomVideoPlayer, "TvV9L0bgKYC1p+12+XJq9siwWZw=", false, function() {
+_s(CustomVideoPlayer, "D4+XKEAZm+EXqUD5HSM1EZInaTs=", false, function() {
     return [
         __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$contexts$2f$language$2d$context$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useLanguage"]
     ];

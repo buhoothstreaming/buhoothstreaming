@@ -260,7 +260,7 @@ export default function MoviesPage() {
       case 'youth-cinema':
         filteredMovies = shuffledMovies.filter(movie => 
           movie.category === 'سينما الشباب' || 
-          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes', 'yomyat-oka-wal-iphone', 'yomyat-oka-wal-playstation'].includes(movie.id)
+          ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes', 'yomyat-oka-wal-iphone', 'yomyat-oka-wal-playstation', 'the-secret-life-of-wolves', 'forced-to-marry-the-vampire-king', 'life-with-my-crazy-yandere-boyfriend', 'hes-dead-but-hes-still-here', 'ai-girl-is-obsessed-now-hes-hers', 'who-kissed-me-at-monster-high', 'you-should-never-go-to-poppy-playtime', 'alone-on-firewatch', 'i-was-born-wicked-but-im-not-evil', 'im-the-prize-in-a-monster-love-war', 'no-they-are-not-human', 'becoming-a-pink-soldier-in-squid-game', 'my-eyes-are-cursed-so-i-live-alone', 'my-new-sister-controls-monster-high', 'cat-and-dog-forbidden-marriage', 'murder-at-monster-high', 'staying-five-nights-at-school', 'the-life-of-aphmau-the-movie', 'i-accidentally-summoned-a-demon-king', 'cat-and-dogs-forbidden-family', 'yanderes-became-my-bodyguards', 'my-werewolf-boyfriends-dark-secret'].includes(movie.id)
         );
         break;
       case 'hits-originals':

@@ -662,8 +662,12 @@ __turbopack_context__.s([
     ()=>channels,
     "getC10SatChannels",
     ()=>getC10SatChannels,
+    "getMbcChannels",
+    ()=>getMbcChannels,
     "getOtherChannels",
     ()=>getOtherChannels,
+    "getRotanaChannels",
+    ()=>getRotanaChannels,
     "movies",
     ()=>movies,
     "series",
@@ -796,9 +800,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-action',
+        name: 'Buhooth Action',
+        number: '0009',
+        logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
+        streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0009',
+        number: '0010',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -809,7 +821,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0010',
+        number: '0011',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -820,7 +832,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0011',
+        number: '0012',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -828,23 +840,55 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0012',
+        number: '0013',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-replay',
+        name: 'Buhooth Replay',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
+        streamUrl: 'https://canva.link/86hgc34nndku1vv',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-hikayat',
         name: 'Buhooth Hikayat',
-        number: '0013',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
         streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-fantasy',
+        name: 'Buhooth Fantasy',
+        number: '0016',
+        logo: 'https://up6.cc/2026/12/179831178427961.jpeg',
+        streamUrl: 'https://canva.link/t8dq19yanhnqfym',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-romance',
+        name: 'Buhooth Romance',
+        number: '0017',
+        logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
+        streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-classic',
+        name: 'Buhooth Classic',
+        number: '0018',
+        logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
+        streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-crime',
         name: 'Buhooth Crime',
-        number: '0014',
+        number: '0019',
         logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
         streamUrl: 'https://canva.link/nxfiim4go1n6czl',
         category: 'OUR_CHANNELS'
@@ -852,7 +896,7 @@ const channels = [
     {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0015',
+        number: '0020',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -1704,9 +1748,73 @@ const channels = [
         category: 'C10SAT'
     },
     {
+        id: 'rotana-cinema-ksa',
+        name: 'Rotana Cinema KSA',
+        number: '0105',
+        logo: 'https://up6.cc/2026/12/179823257065781.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/rotana/cinema_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-cinema-egy',
+        name: 'Rotana Cinema EGY',
+        number: '0106',
+        logo: 'https://up6.cc/2026/12/179823257075642.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/rotana/cinemamasr_240p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-khalejia',
+        name: 'Rotana Khalejia',
+        number: '0107',
+        logo: 'https://up6.cc/2026/12/179823257080993.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/rotana/khaleejiya_360p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-comedy',
+        name: 'Rotana Comedy',
+        number: '0108',
+        logo: 'https://up6.cc/2026/12/179823257088334.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/rotana/comedy_240p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-drama',
+        name: 'Rotana Drama',
+        number: '0109',
+        logo: 'https://up6.cc/2026/12/179823363810461.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/rotana/drama_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-classic',
+        name: 'Rotana Classic',
+        number: '0110',
+        logo: 'https://up6.cc/2026/12/179823467710691.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/rotana/classical_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-mousica',
+        name: 'Rotana Mousica',
+        number: '0111',
+        logo: 'https://up6.cc/2026/12/179823598974311.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/rotana/music_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'rotana-clip',
+        name: 'Rotana Clip',
+        number: '0112',
+        logo: 'https://up6.cc/2026/12/179823598983072.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/rotana/clip_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
         id: 'rotana-al-shabab',
         name: 'Rotana Al Shabab',
-        number: '0105',
+        number: '0113',
         logo: 'https://i.top4top.io/p_3692pcpn11.jpg',
         streamUrl: 'https://drive.google.com/file/d/14wxowlzh1PqMbeuMFc3vei33yvRBFNo9/view?usp=drive_link',
         category: 'OTHER'
@@ -1714,7 +1822,7 @@ const channels = [
     {
         id: 'rotana-bedaya',
         name: 'Rotana Bedaya',
-        number: '0106',
+        number: '0114',
         logo: 'https://j.top4top.io/p_36925yy992.jpg',
         streamUrl: 'https://drive.google.com/file/d/18C1xit7RAyF61rcTksYLqkNYYSdiSYgL/view?usp=drive_link',
         category: 'OTHER'
@@ -1722,15 +1830,31 @@ const channels = [
     {
         id: 'rotana-abu-dhabi',
         name: 'Rotana Abu Dhabi',
-        number: '0107',
+        number: '0115',
         logo: 'https://e.top4top.io/p_36920mj9x1.png',
         streamUrl: 'https://drive.google.com/file/d/1zpzqlzJ6erjjKA-bArHTZZ7mFQU6VHjN/view?usp=drive_link',
         category: 'OTHER'
     },
     {
+        id: 'lbc-sat',
+        name: 'LBC SAT',
+        number: '0116',
+        logo: 'https://up6.cc/2026/12/17982362849181.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/lbc_net-7Y83PP5adWixDF93/rotana/lbc_720p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
+        id: 'al-resalah-tv',
+        name: 'Al-Resalah TV',
+        number: '0117',
+        logo: 'https://up6.cc/2026/12/179823628501442.png',
+        streamUrl: 'https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/rotana/risala_480p/chunks.m3u8',
+        category: 'OTHER'
+    },
+    {
         id: 'kharim-1',
         name: 'Kharim 1',
-        number: '0108',
+        number: '0118',
         logo: 'https://k.top4top.io/p_3692r0eo93.jpg',
         streamUrl: 'https://drive.google.com/file/d/12ueTvycIaHgK6ErNZ97i63T7TsZ8Le2o/view?usp=drive_link',
         category: 'OTHER'
@@ -1738,7 +1862,7 @@ const channels = [
     {
         id: 'mbc1',
         name: 'MBC1',
-        number: '0109',
+        number: '0119',
         logo: 'https://h.top4top.io/p_3764ohazr1.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-1-link01/',
         category: 'OTHER'
@@ -1746,7 +1870,7 @@ const channels = [
     {
         id: 'mbc2',
         name: 'MBC2',
-        number: '0110',
+        number: '0120',
         logo: 'https://i.top4top.io/p_3764x66rq2.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-2-link01/',
         category: 'OTHER'
@@ -1754,7 +1878,7 @@ const channels = [
     {
         id: 'mbc3',
         name: 'MBC3',
-        number: '0111',
+        number: '0121',
         logo: 'https://j.top4top.io/p_376441iu83.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-3-link01/',
         category: 'OTHER'
@@ -1762,7 +1886,7 @@ const channels = [
     {
         id: 'mbc4',
         name: 'MBC4',
-        number: '0112',
+        number: '0122',
         logo: 'https://k.top4top.io/p_37648kw2k4.png',
         streamUrl: 'https://babaktv.com/embed/mbc-4-link01/',
         category: 'OTHER'
@@ -1770,15 +1894,28 @@ const channels = [
     {
         id: 'mbc5',
         name: 'MBC5',
-        number: '0113',
+        number: '0123',
         logo: 'https://l.top4top.io/p_3764t5x105.png',
         streamUrl: 'https://babaktv.com/embed/mbc-5-link01/',
         category: 'OTHER'
     },
     {
+        id: 'mbc6',
+        name: 'MBC6',
+        number: '0124',
+        logo: 'https://up6.cc/2026/12/179822431255441.jpeg',
+        streamUrl: [
+            'https://youtu.be/XHYgm-nfX7g',
+            'https://youtu.be/xZKKH47HfB4',
+            'https://youtu.be/J2l-o1EUyLs',
+            'https://youtu.be/9NUvniJ6kyw'
+        ],
+        category: 'OTHER'
+    },
+    {
         id: 'mbc-drama',
         name: 'MBC Drama',
-        number: '0114',
+        number: '0125',
         logo: 'https://b.top4top.io/p_376424h6s1.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-drama-ksa-link03/',
         category: 'OTHER'
@@ -1786,7 +1923,7 @@ const channels = [
     {
         id: 'mbc-action',
         name: 'MBC Action',
-        number: '0115',
+        number: '0126',
         logo: 'https://c.top4top.io/p_3764yue4y2.jpg',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_33.html',
         category: 'OTHER'
@@ -1794,7 +1931,7 @@ const channels = [
     {
         id: 'mbc-max',
         name: 'MBC MAX',
-        number: '0116',
+        number: '0127',
         logo: 'https://d.top4top.io/p_3764jwo7c3.png',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_0.html',
         category: 'OTHER'
@@ -1802,7 +1939,7 @@ const channels = [
     {
         id: 'mbc-masr',
         name: 'MBC Masr',
-        number: '0117',
+        number: '0128',
         logo: 'https://b.top4top.io/p_3764l8ncl1.jpg',
         streamUrl: 'https://babaktv.com/embed/mbc-masr-1-link01/',
         category: 'OTHER'
@@ -1810,7 +1947,7 @@ const channels = [
     {
         id: 'mbc-masr-2',
         name: 'MBC Masr 2',
-        number: '0118',
+        number: '0129',
         logo: 'https://e.top4top.io/p_3764jvjt74.jpg',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/2.html',
         category: 'OTHER'
@@ -1818,7 +1955,7 @@ const channels = [
     {
         id: 'mbc-iraq',
         name: 'MBC Iraq',
-        number: '0119',
+        number: '0130',
         logo: 'https://f.top4top.io/p_3764lf67w5.jpg',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_47.html',
         category: 'OTHER'
@@ -1826,7 +1963,7 @@ const channels = [
     {
         id: 'mbc-persia',
         name: 'MBC Persia',
-        number: '0120',
+        number: '0131',
         logo: 'https://e.top4top.io/p_3764hu8c21.png',
         streamUrl: 'https://www.irtv.website/embed.php?name=MBC-Persia',
         category: 'OTHER'
@@ -1834,7 +1971,7 @@ const channels = [
     {
         id: 'mbc-plus-drama',
         name: 'MBC+ Drama',
-        number: '0121',
+        number: '0132',
         logo: 'https://f.top4top.io/p_3764kch172.png',
         streamUrl: 'https://babaktv.com/embed/mbc-drama-plus-link01/',
         category: 'OTHER'
@@ -1842,7 +1979,7 @@ const channels = [
     {
         id: 'mbc-plus-variety',
         name: 'MBC+ Variety',
-        number: '0122',
+        number: '0133',
         logo: 'https://g.top4top.io/p_37645xpyh3.jpg',
         streamUrl: 'https://mbc-variety.catsbengal.com/tv.php',
         category: 'OTHER'
@@ -1850,7 +1987,7 @@ const channels = [
     {
         id: 'siyan',
         name: 'Siyan',
-        number: '0123',
+        number: '0134',
         logo: 'https://d.top4top.io/p_36928ha1s1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGwMhFjD0g/iS15NlkQd4uOeJj7o27KYw/watch',
         category: 'OTHER'
@@ -1858,7 +1995,7 @@ const channels = [
     {
         id: 'siyan-2',
         name: 'Siyan 2',
-        number: '0124',
+        number: '0135',
         logo: 'https://e.top4top.io/p_3692pksw02.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG3Dl3qm-Q/seAbx8h8VTL06fPow34PTw/watch',
         category: 'OTHER'
@@ -1866,7 +2003,7 @@ const channels = [
     {
         id: 'siyan-news',
         name: 'Siyan News',
-        number: '0125',
+        number: '0136',
         logo: 'https://f.top4top.io/p_3692yxd4s3.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGvc_lkQSs/C-Cmh3lLSLW3dsQS0ekzyw/watch',
         category: 'OTHER'
@@ -1874,7 +2011,7 @@ const channels = [
     {
         id: 'siyan-kids',
         name: 'Siyan Kids',
-        number: '0126',
+        number: '0137',
         logo: 'https://g.top4top.io/p_3692mbh6i4.jpeg',
         streamUrl: 'https://drive.google.com/file/d/1qtfmtNWnGncEXMnCxqv7N9evMd4iKv6t/view?usp=drive_link',
         category: 'OTHER'
@@ -1882,7 +2019,7 @@ const channels = [
     {
         id: 'siyan-clip',
         name: 'Siyan Clip',
-        number: '0127',
+        number: '0138',
         logo: 'https://k.top4top.io/p_39037mchw1.jpeg',
         streamUrl: 'https://c.top4top.io/m_3692yoa6e1.mp4',
         category: 'OTHER'
@@ -1890,7 +2027,7 @@ const channels = [
     {
         id: 'siyan-drama',
         name: 'Siyan Drama',
-        number: '0128',
+        number: '0139',
         logo: 'https://b.top4top.io/p_3942nrkhu2.jpeg',
         streamUrl: 'https://j.top4top.io/m_3942ue7191.mp4',
         category: 'OTHER'
@@ -1898,7 +2035,7 @@ const channels = [
     {
         id: 'siyan-classic',
         name: 'Siyan Classic',
-        number: '0129',
+        number: '0140',
         logo: 'https://a.top4top.io/p_3942nqkbg1.jpeg',
         streamUrl: 'https://c.top4top.io/m_39425114l1.mp4',
         category: 'OTHER'
@@ -1906,7 +2043,7 @@ const channels = [
     {
         id: 'siyan-cinema',
         name: 'Siyan Cinema',
-        number: '0130',
+        number: '0141',
         logo: 'https://i.top4top.io/p_36926wvkh6.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGwkTqponw/knbPAyw_ckT-rmjt7GVzA/watch',
         category: 'OTHER'
@@ -1914,7 +2051,7 @@ const channels = [
     {
         id: 'siyan-comedy',
         name: 'Siyan Comedy',
-        number: '0131',
+        number: '0142',
         logo: 'https://j.top4top.io/p_3692x6gfz7.jpeg',
         streamUrl: 'https://a.top4top.io/m_36920luc21.mp4',
         category: 'OTHER'
@@ -1922,7 +2059,7 @@ const channels = [
     {
         id: 'siyan-sports',
         name: 'Siyan Sports',
-        number: '0132',
+        number: '0143',
         logo: 'https://k.top4top.io/p_36929jlt88.jpeg',
         streamUrl: 'https://c.top4top.io/m_36922szwj1.mp4',
         category: 'OTHER'
@@ -1930,7 +2067,7 @@ const channels = [
     {
         id: 'siyan-sports-plus-1',
         name: 'Siyan Sports +1',
-        number: '0133',
+        number: '0144',
         logo: 'https://c.top4top.io/p_38549762b1.jpeg',
         streamUrl: 'https://l.top4top.io/m_3692ohtpi1.mp4',
         category: 'OTHER'
@@ -1938,7 +2075,7 @@ const channels = [
     {
         id: 'siyan-sports-al-akhbaria',
         name: 'Siyan Sports Al Akhbaria',
-        number: '0134',
+        number: '0145',
         logo: 'https://a.top4top.io/p_3692o3ryh10.jpeg',
         streamUrl: 'https://e.top4top.io/m_3692fwtaw1.mp4',
         category: 'OTHER'
@@ -1946,7 +2083,7 @@ const channels = [
     {
         id: 'siyan-sofra',
         name: 'Siyan Sofra',
-        number: '0135',
+        number: '0146',
         logo: 'https://j.top4top.io/p_3734l7wk91.png',
         streamUrl: 'https://k.top4top.io/m_3734jzrx52.mp4',
         category: 'OTHER'
@@ -1954,7 +2091,7 @@ const channels = [
     {
         id: 'sk1-hd',
         name: 'SK1 HD',
-        number: '0136',
+        number: '0147',
         logo: 'https://g.top4top.io/p_3692u62tj1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
         category: 'OTHER'
@@ -1962,7 +2099,7 @@ const channels = [
     {
         id: 'sk1-sd',
         name: 'SK1 SD',
-        number: '0137',
+        number: '0148',
         logo: 'https://b.top4top.io/p_37323uwmh1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8YpJnJCA/rJspFuGdzsEP5gSzv7f0vQ/watch',
         category: 'OTHER'
@@ -1970,7 +2107,7 @@ const channels = [
     {
         id: 'sk4-hd',
         name: 'SK4 HD',
-        number: '0138',
+        number: '0149',
         logo: 'https://i.top4top.io/p_3692bwtkg3.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG9AriHSiM/-Xn9DgOZkeO61JaSsqiOeg/watch',
         category: 'OTHER'
@@ -1978,7 +2115,7 @@ const channels = [
     {
         id: 'sk4-sd',
         name: 'SK4 SD',
-        number: '0139',
+        number: '0150',
         logo: 'https://j.top4top.io/p_3692l7vwh4.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG9CGujypQ/YghEoEWJKdt_XpdZtpV4kA/watch',
         category: 'OTHER'
@@ -1986,7 +2123,7 @@ const channels = [
     {
         id: 'sk7-hd',
         name: 'SK7 HD',
-        number: '0140',
+        number: '0151',
         logo: 'https://l.top4top.io/p_3903dqqsd2.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
         category: 'OTHER'
@@ -1994,7 +2131,7 @@ const channels = [
     {
         id: 'sk7-sd',
         name: 'SK7 SD',
-        number: '0141',
+        number: '0152',
         logo: 'https://e.top4top.io/p_37018yn3q1.jpeg',
         streamUrl: 'https://www.canva.com/design/Ubg1d0--F0b5rU7kvY1snA/watch',
         category: 'OTHER'
@@ -2002,7 +2139,7 @@ const channels = [
     {
         id: 'balwanaala',
         name: 'BalwaNaala',
-        number: '0142',
+        number: '0153',
         logo: 'https://c.top4top.io/p_3956565z01.jpeg',
         streamUrl: 'https://canva.link/2rt2tvl3icy7a5m',
         category: 'OTHER'
@@ -2010,7 +2147,7 @@ const channels = [
     {
         id: 'balwanaala-2',
         name: 'BalwaNaala 2',
-        number: '0143',
+        number: '0154',
         logo: 'https://d.top4top.io/p_3956yyqet2.jpeg',
         streamUrl: 'https://canva.link/wo7xiljikv3dzjo',
         category: 'OTHER'
@@ -2018,7 +2155,7 @@ const channels = [
     {
         id: 'balwanaala-humor',
         name: 'BalwaNaala Humor',
-        number: '0144',
+        number: '0155',
         logo: 'https://e.top4top.io/p_39568ejc43.jpeg',
         streamUrl: 'https://canva.link/qjd6z7wo5jk9u67',
         category: 'OTHER'
@@ -2026,7 +2163,7 @@ const channels = [
     {
         id: 'balwanaala-kids',
         name: 'BalwaNaala Kids',
-        number: '0145',
+        number: '0156',
         logo: 'https://f.top4top.io/p_3956174nq4.jpeg',
         streamUrl: 'https://canva.link/dsrm7yj1tnreksb',
         category: 'OTHER'
@@ -2034,7 +2171,7 @@ const channels = [
     {
         id: 'balwanaala-4k',
         name: 'BalwaNaala 4K',
-        number: '0146',
+        number: '0157',
         logo: 'https://g.top4top.io/p_3956mwcuo5.jpeg',
         streamUrl: 'https://canva.link/d0apnajecyy7i12',
         category: 'OTHER'
@@ -2042,7 +2179,7 @@ const channels = [
     {
         id: 'tv8-ms',
         name: 'TV8 MS',
-        number: '0147',
+        number: '0158',
         logo: 'https://h.top4top.io/p_3970ycpl21.jpeg',
         streamUrl: 'https://canva.link/a1bpzryfbpj469x',
         category: 'C10SAT'
@@ -2050,7 +2187,7 @@ const channels = [
     {
         id: 'tv8-plus',
         name: 'TV8 Plus',
-        number: '0148',
+        number: '0159',
         logo: 'https://c.top4top.io/p_39724k9e21.jpeg',
         streamUrl: 'https://canva.link/t5ra5yfwrvcy9pz',
         category: 'C10SAT'
@@ -2058,7 +2195,7 @@ const channels = [
     {
         id: 'tv8-action',
         name: 'TV8 Action',
-        number: '0149',
+        number: '0160',
         logo: 'https://e.top4top.io/p_3973oypcm1.jpeg',
         streamUrl: 'https://canva.link/u06k2z0mmz87prr',
         category: 'C10SAT'
@@ -2066,7 +2203,7 @@ const channels = [
     {
         id: 'tv8-crime',
         name: 'TV8 Crime',
-        number: '0150',
+        number: '0161',
         logo: 'https://g.top4top.io/p_3976w9r2w1.jpeg',
         streamUrl: 'https://canva.link/0yeiy8qny1xjyjk',
         category: 'C10SAT'
@@ -2074,7 +2211,7 @@ const channels = [
     {
         id: 'tv8-comedy',
         name: 'TV8 Comedy',
-        number: '0151',
+        number: '0162',
         logo: 'https://k.top4top.io/p_3979qho311.jpeg',
         streamUrl: 'https://canva.link/gwoq1sq9lurf9ub',
         category: 'C10SAT'
@@ -2082,7 +2219,7 @@ const channels = [
     {
         id: 'tv8-drama',
         name: 'TV8 Drama',
-        number: '0152',
+        number: '0163',
         logo: 'https://b.top4top.io/p_3982zlak91.jpeg',
         streamUrl: 'https://canva.link/6fwifecx98bjff0',
         category: 'C10SAT'
@@ -2090,7 +2227,7 @@ const channels = [
     {
         id: 'tv8-select',
         name: 'TV8 Select',
-        number: '0153',
+        number: '0164',
         logo: 'https://j.top4top.io/p_3983s8l9c1.jpeg',
         streamUrl: 'https://canva.link/6kjsqqj8l6w4mo8',
         category: 'C10SAT'
@@ -2098,7 +2235,7 @@ const channels = [
     {
         id: 'tv8-classic',
         name: 'TV8 Classic',
-        number: '0154',
+        number: '0165',
         logo: 'https://k.top4top.io/p_3983ppool2.jpeg',
         streamUrl: 'https://canva.link/6trm95isuihi9hx',
         category: 'C10SAT'
@@ -2106,7 +2243,7 @@ const channels = [
     {
         id: 'tv8-movies',
         name: 'TV8 Movies',
-        number: '0155',
+        number: '0166',
         logo: 'https://l.top4top.io/p_39837qksa3.jpeg',
         streamUrl: 'https://canva.link/0w60fnym7e3tgk7',
         category: 'C10SAT'
@@ -2114,7 +2251,7 @@ const channels = [
     {
         id: 'tv8-massia',
         name: 'TV8 Massia',
-        number: '0156',
+        number: '0167',
         logo: 'https://a.top4top.io/p_3983yk6jr4.jpeg',
         streamUrl: 'https://canva.link/1n6pkx0vg9swzub',
         category: 'C10SAT'
@@ -2122,7 +2259,7 @@ const channels = [
     {
         id: 'tv8-verta',
         name: 'TV8 Verta',
-        number: '0157',
+        number: '0168',
         logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
         streamUrl: 'https://canva.link/248w38aluzv0s5g',
         category: 'C10SAT'
@@ -2130,7 +2267,7 @@ const channels = [
     {
         id: 'on-music-tv',
         name: 'ON Music TV',
-        number: '0158',
+        number: '0169',
         logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
         streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
         category: 'C10SAT'
@@ -3136,6 +3273,10 @@ const movies = [
         ],
         description: 'qessatHobPlot',
         category: 'أفلام مصرية',
+        subCategories: [
+            'أفلام مصرية',
+            'أفلام رومانسية'
+        ],
         streamUrl: 'https://vipserver.liiivideo.com/embed-gicgcmdspdi4.html',
         audioTracks: [
             'Arabic'
@@ -5981,7 +6122,7 @@ const series = [
         id: 'demo-series',
         title: 'demoSeries',
         year: '2023-2026',
-        posterUrl: 'https://b.top4top.io/p_3695nbjbr1.png',
+        posterUrl: 'https://up6.cc/2026/12/179829757917761.png',
         ageRating: 18,
         rating: 8.0,
         genres: [
@@ -9017,7 +9158,7 @@ const series = [
         id: 'cimator',
         title: 'cimatorTitle',
         year: '2026',
-        posterUrl: 'https://f.top4top.io/p_3833fhgp81.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179829761830181.jpeg',
         ageRating: 18,
         rating: 8.2,
         genres: [
@@ -11751,7 +11892,7 @@ const series = [
     {
         id: 'd4',
         title: 'd4Title',
-        year: '2026-',
+        year: '2026-2027',
         posterUrl: 'https://e.top4top.io/p_38994g9z41.png',
         ageRating: 7,
         rating: 8.0,
@@ -12460,6 +12601,14 @@ const series = [
                         description: 'd4_s3e15_desc',
                         streamUrl: 'https://www.youtube.com/embed/M9P6xIYq4W0?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/M9P6xIYq4W0/0.jpg',
+                        ageRating: 7
+                    },
+                    {
+                        episodeNumber: 16,
+                        title: 'd4_s3e16_title',
+                        description: 'd4_s3e16_desc',
+                        streamUrl: 'https://www.youtube.com/embed/w5Z9DnimrJQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/w5Z9DnimrJQ/0.jpg',
                         ageRating: 7
                     }
                 ]
@@ -23389,6 +23538,294 @@ const series = [
                         streamUrl: 'https://www.youtube.com/embed/x1N8FZJvud0?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/x1N8FZJvud0/hqdefault.jpg',
                         ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'epicCenter_s1e5_title',
+                        description: 'epicCenter_s1e5_desc',
+                        streamUrl: 'https://www.youtube.com/embed/EmhSlZlcKIE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/EmhSlZlcKIE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'epicCenter_s1e6_title',
+                        description: 'epicCenter_s1e6_desc',
+                        streamUrl: 'https://www.youtube.com/embed/E5ARuqv3EKM?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/E5ARuqv3EKM/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'epicCenter_s1e7_title',
+                        description: 'epicCenter_s1e7_desc',
+                        streamUrl: 'https://www.youtube.com/embed/Uuk15IywC_Y?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/Uuk15IywC_Y/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'epicCenter_s1e8_title',
+                        description: 'epicCenter_s1e8_desc',
+                        streamUrl: 'https://www.youtube.com/embed/dYKPSZuhqhE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/dYKPSZuhqhE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'epicCenter_s1e9_title',
+                        description: 'epicCenter_s1e9_desc',
+                        streamUrl: 'https://www.youtube.com/embed/ZZ1uRxOtWTE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/ZZ1uRxOtWTE/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'epicCenter_s1e10_title',
+                        description: 'epicCenter_s1e10_desc',
+                        streamUrl: 'https://www.youtube.com/embed/6aSkyWeRhBM?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/6aSkyWeRhBM/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'epicCenter_s1e11_title',
+                        description: 'epicCenter_s1e11_desc',
+                        streamUrl: 'https://www.youtube.com/embed/_1HbUOJCBAo?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/_1HbUOJCBAo/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'epicCenter_s1e12_title',
+                        description: 'epicCenter_s1e12_desc',
+                        streamUrl: 'https://www.youtube.com/embed/OT65QV8vecA?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/OT65QV8vecA/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 13,
+                        title: 'epicCenter_s1e13_title',
+                        description: 'epicCenter_s1e13_desc',
+                        streamUrl: 'https://www.youtube.com/embed/XJPysr24guA?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/XJPysr24guA/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 14,
+                        title: 'epicCenter_s1e14_title',
+                        description: 'epicCenter_s1e14_desc',
+                        streamUrl: 'https://www.youtube.com/embed/HbIse2wA91w?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/HbIse2wA91w/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'epicCenter_s1e15_title',
+                        description: 'epicCenter_s1e15_desc',
+                        streamUrl: 'https://www.youtube.com/embed/Efmv1Py8hEQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/Efmv1Py8hEQ/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 16,
+                        title: 'epicCenter_s1e16_title',
+                        description: 'epicCenter_s1e16_desc',
+                        streamUrl: 'https://www.youtube.com/embed/k4H0PCBtwGE?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/k4H0PCBtwGE/hqdefault.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'django',
+        title: 'djangoTitle',
+        year: '2023',
+        posterUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+        ageRating: 16,
+        rating: 6.6,
+        genres: [
+            'Drama',
+            'Western',
+            'Action'
+        ],
+        description: 'djangoPlot',
+        category: 'Canal+',
+        subCategories: [
+            'Canal+',
+            'Sky',
+            'Drama Series',
+            'مسلسلات درامية'
+        ],
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://updown.cam/embed-hwo5aklgld41-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://updown.cam/embed-b9ijco25hkl0-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://updown.cam/embed-etrpwxdaxoxl-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://updown.cam/embed-k98x26k2u7sp-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://updown.cam/embed-zsphggoikukn-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://updown.cam/embed-10hhp9ct5p1x-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://updown.cam/embed-k2sem59a0x01-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://updown.cam/embed-am7uyou2mcri-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'Episode 9',
+                        streamUrl: 'https://updown.cam/embed-ptb5kxqinf4r-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'Episode 10',
+                        streamUrl: 'https://updown.cam/embed-wmmgv9lfoph1-1280x640.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17982962588431.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'ghalaba-craft',
+        title: 'ghalabaCraftTitle',
+        year: '2020',
+        posterUrl: 'https://up6.cc/2026/12/17983269196531.jpg',
+        ageRating: 16,
+        rating: 7.5,
+        genres: [
+            'Drama',
+            'Animation',
+            'Comedy',
+            'Adventure',
+            'Crime',
+            'Thriller',
+            'Social'
+        ],
+        description: 'ghalabaCraftPlot',
+        category: 'Youth Classics',
+        subCategories: [
+            '4Entertainment',
+            'Youth Classics'
+        ],
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://www.youtube.com/embed/0ehDPItut_8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/0ehDPItut_8/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://www.youtube.com/embed/4wgadfOOzO4?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/4wgadfOOzO4/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://www.youtube.com/embed/KwpdVwO5KGI?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/KwpdVwO5KGI/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://www.youtube.com/embed/5pZzU3ASBZQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/5pZzU3ASBZQ/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://www.youtube.com/embed/_izr3igJQkk?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/_izr3igJQkk/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://www.youtube.com/embed/LFCwqv0dpdw?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/LFCwqv0dpdw/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'Episode 7',
+                        streamUrl: 'https://www.youtube.com/embed/qF8V7GlNsXQ?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/qF8V7GlNsXQ/hqdefault.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'Episode 8',
+                        streamUrl: 'https://www.youtube.com/embed/2YXUewDzclY?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/2YXUewDzclY/hqdefault.jpg',
+                        ageRating: 16
                     }
                 ]
             }
@@ -23453,6 +23890,46 @@ const C10SAT_REMOVED_CHANNEL_IDS = [
     'jadiria-minescope',
     'donstar-al-shabab'
 ];
+const MBC_CHANNEL_IDS = [
+    'mbc1',
+    'mbc2',
+    'mbc3',
+    'mbc4',
+    'mbc5',
+    'mbc6',
+    'mbc-drama',
+    'mbc-action',
+    'mbc-max',
+    'mbc-masr',
+    'mbc-masr-2',
+    'mbc-iraq',
+    'mbc-persia',
+    'mbc-plus-drama',
+    'mbc-plus-variety'
+];
+const MBC_CHANNEL_SET = new Set(MBC_CHANNEL_IDS);
+function getMbcChannels() {
+    return channels.filter((c)=>MBC_CHANNEL_SET.has(c.id));
+}
+const ROTANA_CHANNEL_IDS = [
+    'rotana-cinema-ksa',
+    'rotana-cinema-egy',
+    'rotana-khalejia',
+    'rotana-comedy',
+    'rotana-drama',
+    'rotana-classic',
+    'rotana-mousica',
+    'rotana-clip',
+    'rotana-al-shabab',
+    'rotana-bedaya',
+    'rotana-abu-dhabi',
+    'lbc-sat',
+    'al-resalah-tv'
+];
+const ROTANA_CHANNEL_SET = new Set(ROTANA_CHANNEL_IDS);
+function getRotanaChannels() {
+    return channels.filter((c)=>ROTANA_CHANNEL_SET.has(c.id));
+}
 function getOtherChannels() {
     const baseOther = channels.filter((c)=>c.category === 'OTHER');
     const extra = [
@@ -23460,10 +23937,10 @@ function getOtherChannels() {
         'nbn2'
     ].map((id)=>channels.find((c)=>c.id === id)).filter((c)=>Boolean(c));
     return [
-        ...baseOther.slice(0, 18),
+        ...baseOther.slice(0, 29),
         ...extra,
-        ...baseOther.slice(18)
-    ];
+        ...baseOther.slice(29)
+    ].filter((c)=>!MBC_CHANNEL_SET.has(c.id) && !ROTANA_CHANNEL_SET.has(c.id));
 }
 const C10SAT_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);
 const C10SAT_VONIX_IDS = [
@@ -23479,9 +23956,11 @@ function getC10SatChannels() {
     const vonix = C10SAT_VONIX_IDS.map((id)=>base.find((c)=>c.id === id)).filter((c)=>Boolean(c));
     const rest = base.filter((c)=>!C10SAT_VONIX_SET.has(c.id));
     return [
-        ...rest.slice(0, 43),
-        ...vonix,
-        ...rest.slice(43)
+        ...rest.slice(0, 38),
+        ...vonix.slice(0, 4),
+        ...rest.slice(38, 39),
+        ...vonix.slice(4),
+        ...rest.slice(39)
     ];
 }
 }),
@@ -23632,17 +24111,27 @@ const CHANNELS_PAGE_CHIPS = [
         numbered: true
     },
     {
+        id: 'mbc',
+        staticLabel: 'MBC',
+        numbered: true
+    },
+    {
+        id: 'rotana',
+        staticLabel: 'Rotana',
+        numbered: true
+    },
+    {
         id: 'other',
         labelKey: 'other',
         numbered: true
     },
     {
         id: 'yiv',
-        staticLabel: '04. Yiv'
+        staticLabel: '06. Yiv'
     },
     {
         id: 'c10sat',
-        staticLabel: '05. C10SAT'
+        staticLabel: '07. C10SAT'
     }
 ];
 const MOVIES_PAGE_CHIPS = [
@@ -23823,6 +24312,16 @@ const SERIES_PAGE_CHIPS = [
     {
         id: 'netflix',
         staticLabel: 'Netflix',
+        numbered: true
+    },
+    {
+        id: 'canal-plus',
+        staticLabel: 'Canal+',
+        numbered: true
+    },
+    {
+        id: 'sky',
+        staticLabel: 'Sky',
         numbered: true
     },
     {
@@ -24222,6 +24721,10 @@ function SeriesPage() {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'VirginsOne');
         } else if (activeCategory === 'netflix') {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'Netflix');
+        } else if (activeCategory === 'canal-plus') {
+            filteredSeries = shuffledSeries.filter((item)=>item.category === 'Canal+' || item.subCategories?.includes('Canal+'));
+        } else if (activeCategory === 'sky') {
+            filteredSeries = shuffledSeries.filter((item)=>item.category === 'Sky' || item.subCategories?.includes('Sky'));
         } else if (activeCategory === 'mbc-shahid') {
             filteredSeries = shuffledSeries.filter((item)=>item.category === 'MBC Shahid');
         } else if (activeCategory === 'youth-classics') {
@@ -24298,7 +24801,7 @@ function SeriesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 291,
+                lineNumber: 295,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24313,8 +24816,12 @@ function SeriesPage() {
                                     background: 'linear-gradient(to right, #6912ff, #12d4ff, #ff1231, #4912ff)',
                                     color: 'white',
                                     border: 'none'
+                                } : activeChip === chip.label && chip.id === 'sky' ? {
+                                    background: 'linear-gradient(to right, #FF8201, #FF5C11, #FE1F36, #EF0091, #AB00D2, #0C41FF, #0477FF)',
+                                    color: 'white',
+                                    border: 'none'
                                 } : {},
-                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === 'd-television' && "bg-[#AA00FF] hover:bg-[#AA00FF]/90 text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent", activeChip === chip.label && chip.id === 'japanese' && "bg-white hover:bg-white/90 text-[#8a0020] border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
+                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === 'd-television' && "bg-[#AA00FF] hover:bg-[#AA00FF]/90 text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'canal-plus' && "bg-black hover:bg-black/90 text-white border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent", activeChip === chip.label && chip.id === 'japanese' && "bg-white hover:bg-white/90 text-[#8a0020] border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
                                 onClick: ()=>handleChipClick(chip.label),
                                 children: activeChip === chip.label && chip.id === 'korean' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     style: {
@@ -24326,28 +24833,28 @@ function SeriesPage() {
                                     children: chip.label
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/series/page.tsx",
-                                    lineNumber: 330,
+                                    lineNumber: 339,
                                     columnNumber: 17
                                 }, this) : chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                                lineNumber: 295,
+                                lineNumber: 299,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 293,
+                        lineNumber: 297,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 346,
+                        lineNumber: 355,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 292,
+                lineNumber: 296,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24358,7 +24865,7 @@ function SeriesPage() {
                         type: "series"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 351,
+                        lineNumber: 360,
                         columnNumber: 15
                     }, this)) : displayedSeries.map((item)=>{
                     const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
@@ -24374,13 +24881,13 @@ function SeriesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, item.id, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 360,
+                        lineNumber: 369,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 348,
+                lineNumber: 357,
                 columnNumber: 7
             }, this),
             !loading && displayedSeries.length === 0 && chips.find((c)=>c.label === activeChip)?.id === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -24390,26 +24897,26 @@ function SeriesPage() {
                         children: t('noFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 376,
+                        lineNumber: 385,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 377,
+                        lineNumber: 386,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 375,
+                lineNumber: 384,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/page.tsx",
-        lineNumber: 290,
+        lineNumber: 294,
         columnNumber: 5
     }, this);
 }

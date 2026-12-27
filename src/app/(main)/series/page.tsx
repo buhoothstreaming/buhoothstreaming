@@ -231,6 +231,10 @@ export default function SeriesPage() {
         filteredSeries = shuffledSeries.filter(item => item.category === 'VirginsOne');
     } else if (activeCategory === 'netflix') {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Netflix');
+    } else if (activeCategory === 'canal-plus') {
+        filteredSeries = shuffledSeries.filter(item => item.category === 'Canal+' || item.subCategories?.includes('Canal+'));
+    } else if (activeCategory === 'sky') {
+        filteredSeries = shuffledSeries.filter(item => item.category === 'Sky' || item.subCategories?.includes('Sky'));
     } else if (activeCategory === 'mbc-shahid') {
         filteredSeries = shuffledSeries.filter(item => item.category === 'MBC Shahid');
     } else if (activeCategory === 'youth-classics') {
@@ -300,6 +304,10 @@ export default function SeriesPage() {
                   background: 'linear-gradient(to right, #6912ff, #12d4ff, #ff1231, #4912ff)',
                   color: 'white',
                   border: 'none'
+              } : activeChip === chip.label && chip.id === 'sky' ? {
+                  background: 'linear-gradient(to right, #FF8201, #FF5C11, #FE1F36, #EF0091, #AB00D2, #0C41FF, #0477FF)',
+                  color: 'white',
+                  border: 'none'
               } : {}}
               className={cn("rounded-full h-7 px-3 shrink-0",
                 activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent",
@@ -310,6 +318,7 @@ export default function SeriesPage() {
                 activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent",
                 activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90",
                 activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent",
+                activeChip === chip.label && chip.id === 'canal-plus' && "bg-black hover:bg-black/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white",
                 activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent",
