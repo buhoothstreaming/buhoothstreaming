@@ -7231,7 +7231,7 @@ const series = [
     {
         id: 'chloe-the-butterfly-girl',
         title: 'chloeTheButterflyGirl',
-        year: '2025-2026',
+        year: '2025-',
         posterUrl: 'https://up6.cc/2026/12/179838573712661.png',
         ageRating: 12,
         rating: 7.5,
@@ -7330,6 +7330,14 @@ const series = [
                         description: 'chloe_s1e10_desc',
                         ageRating: 12,
                         thumbnailUrl: 'https://b.top4top.io/p_3971r92841.png'
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'chloe_s1e11_title',
+                        streamUrl: 'https://files.catbox.moe/wed97d.mp4',
+                        description: 'chloe_s1e11_desc',
+                        ageRating: 12,
+                        thumbnailUrl: 'https://up6.cc/2026/12/179848523974821.png'
                     }
                 ]
             }
@@ -24183,6 +24191,53 @@ const series = [
                         episodeNumber: 6,
                         title: 'Episode 6',
                         streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-06.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    }
+                ]
+            },
+            {
+                seasonNumber: 2,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0zfilehn73zk.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-5bqsl5pumztv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-6h5hxvx72grp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-pzfhe1lxt0ub.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-cbqpp75juoes.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0150tdfjvvjq.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
                         ageRating: 16
                     }
