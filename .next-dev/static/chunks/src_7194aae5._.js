@@ -5717,6 +5717,99 @@ const movies = [
             'English'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'scream-a-short-gacha-horror-film',
+        title: 'screamShortGachaTitle',
+        year: 2018,
+        posterUrl: 'https://up6.cc/2026/12/179842154591081.jpg',
+        ageRating: 18,
+        rating: 7.4,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'screamShortGachaPlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/H_PFxhBH7jk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'scream-2-revenge-of-the-ghost',
+        title: 'scream2RevengeOfTheGhostTitle',
+        year: 2020,
+        posterUrl: 'https://up6.cc/2026/12/179842185430091.jpg',
+        ageRating: 18,
+        rating: 7.5,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'scream2RevengeOfTheGhostPlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/RU9WWooxsUo?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'scream-3-the-last-scare',
+        title: 'scream3TheLastScareTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179842192672931.jpg',
+        ageRating: 18,
+        rating: 7.6,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'scream3TheLastScarePlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/GQ_0omL5Liw?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -6903,6 +6996,14 @@ const series = [
                         streamUrl: 'https://files.catbox.moe/dfz0g6.mp4',
                         thumbnailUrl: 'https://up6.cc/2026/12/179791069789641.jpeg',
                         description: 'voices_s1e19_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 20,
+                        title: 'voices_s1e20_title',
+                        streamUrl: 'https://files.catbox.moe/jws95x.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/1798418902651.jpeg',
+                        description: 'voices_s1e20_desc',
                         ageRating: 12
                     }
                 ]
@@ -17470,7 +17571,7 @@ const series = [
     {
         id: 'speedpaint',
         title: 'speedpaintTitle',
-        year: '2023-',
+        year: '2023-2026',
         posterUrl: '/images/speedpaint.jpg',
         ageRating: 12,
         rating: 8.5,
@@ -23565,7 +23666,7 @@ const series = [
     {
         id: 'sevdigim-sensin',
         title: 'sevdigimSensinTitle',
-        year: '2026-',
+        year: '2026',
         posterUrl: 'https://up6.cc/2026/12/179838580516323.jpg',
         ageRating: 14,
         rating: 7.7,
@@ -23795,6 +23896,13 @@ const series = [
                         episodeNumber: 14,
                         title: 'Episode 14',
                         streamUrl: 'https://arabhd.onl/embed-56zpj70bq798.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'Episode 15',
+                        streamUrl: 'https://arabhd.onl/embed-f7p4y1eublls.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
                         ageRating: 14
                     }
@@ -25504,7 +25612,9 @@ const COMEDY_EXCLUDED_IDS = new Set([
     'kuu-kuu-harajuku',
     'xo-kitty',
     'boyfriend-on-demand',
-    'epic-center'
+    'epic-center',
+    'ghalaba-craft',
+    'django'
 ]);
 const DRAMA_EXCLUDED_IDS = new Set([
     'yeni-sunucu',
@@ -25530,7 +25640,9 @@ const DRAMA_EXCLUDED_IDS = new Set([
     'valeria-and-erick',
     'boyfriend-on-demand',
     'chasing-shadows',
-    'the-remarried-empress'
+    'the-remarried-empress',
+    'ghalaba-craft',
+    'django'
 ]);
 function SeriesPage() {
     var _chips_find;
@@ -25727,7 +25839,10 @@ function SeriesPage() {
                             'karusel-disney-9',
                             'speedpaint',
                             'in-your-arms',
-                            'big-brother-minescope'
+                            'big-brother-minescope',
+                            'minescope-music',
+                            'minescope-creative-series',
+                            'deviantart-arabic'
                         ].includes(item.id)
                 }["SeriesPage.useMemo[displayedSeries]"]);
             } else if (activeCategory === 'animation') {
@@ -25839,7 +25954,7 @@ function SeriesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 295,
+                lineNumber: 299,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -25871,28 +25986,28 @@ function SeriesPage() {
                                     children: chip.label
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/series/page.tsx",
-                                    lineNumber: 339,
+                                    lineNumber: 343,
                                     columnNumber: 17
                                 }, this) : chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                                lineNumber: 299,
+                                lineNumber: 303,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 297,
+                        lineNumber: 301,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 355,
+                        lineNumber: 359,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 296,
+                lineNumber: 300,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -25903,7 +26018,7 @@ function SeriesPage() {
                         type: "series"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 360,
+                        lineNumber: 364,
                         columnNumber: 15
                     }, this)) : displayedSeries.map((item)=>{
                     const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
@@ -25919,13 +26034,13 @@ function SeriesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, item.id, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 369,
+                        lineNumber: 373,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 357,
+                lineNumber: 361,
                 columnNumber: 7
             }, this),
             !loading && displayedSeries.length === 0 && ((_chips_find = chips.find((c)=>c.label === activeChip)) === null || _chips_find === void 0 ? void 0 : _chips_find.id) === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -25935,26 +26050,26 @@ function SeriesPage() {
                         children: t('noFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 385,
+                        lineNumber: 389,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 386,
+                        lineNumber: 390,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 384,
+                lineNumber: 388,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/page.tsx",
-        lineNumber: 294,
+        lineNumber: 298,
         columnNumber: 5
     }, this);
 }

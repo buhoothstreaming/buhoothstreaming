@@ -72,6 +72,8 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'xo-kitty',
   'boyfriend-on-demand',
   'epic-center',
+  'ghalaba-craft',
+  'django',
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
@@ -99,6 +101,8 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'boyfriend-on-demand',
   'chasing-shadows',
   'the-remarried-empress',
+  'ghalaba-craft',
+  'django',
 ]);
 
 export default function SeriesPage() {
@@ -240,7 +244,7 @@ export default function SeriesPage() {
     } else if (activeCategory === 'youth-classics') {
         filteredSeries = shuffledSeries.filter(item => 
           item.category === 'Youth Classics' || 
-          ['mystery-lies', 'the-music-freaks', 'telegachers', 'love-island-minescope', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint', 'in-your-arms', 'big-brother-minescope'].includes(item.id)
+          ['mystery-lies', 'the-music-freaks', 'telegachers', 'love-island-minescope', 'bobby-world', 'the-purge', 'kvgd69', 'blades-magic', 'mystreet', 'yuzumi-rinelia', 'karusel-disney-9', 'speedpaint', 'in-your-arms', 'big-brother-minescope', 'minescope-music', 'minescope-creative-series', 'deviantart-arabic'].includes(item.id)
         );
     } else if (activeCategory === 'animation') {
       filteredSeries = shuffledSeries.filter(item => item.category === 'رسوم متحركة');

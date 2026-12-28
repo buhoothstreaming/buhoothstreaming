@@ -25588,8 +25588,37 @@ const ACTION_EXCLUDED_IDS = new Set([
     'sonic-unleashed-the-movie',
     'booty-heroes'
 ]);
+const APHMAU_GENRE_EXCLUDED_IDS = [
+    'the-secret-life-of-wolves',
+    'forced-to-marry-the-vampire-king',
+    'life-with-my-crazy-yandere-boyfriend',
+    'hes-dead-but-hes-still-here',
+    'ai-girl-is-obsessed-now-hes-hers',
+    'who-kissed-me-at-monster-high',
+    'you-should-never-go-to-poppy-playtime',
+    'alone-on-firewatch',
+    'i-was-born-wicked-but-im-not-evil',
+    'im-the-prize-in-a-monster-love-war',
+    'no-they-are-not-human',
+    'becoming-a-pink-soldier-in-squid-game',
+    'my-eyes-are-cursed-so-i-live-alone',
+    'my-new-sister-controls-monster-high',
+    'cat-and-dog-forbidden-marriage',
+    'murder-at-monster-high',
+    'staying-five-nights-at-school',
+    'the-life-of-aphmau-the-movie',
+    'i-accidentally-summoned-a-demon-king',
+    'cat-and-dogs-forbidden-family',
+    'yanderes-became-my-bodyguards',
+    'my-werewolf-boyfriends-dark-secret'
+];
 const HORROR_EXCLUDED_IDS = new Set([
-    'last-modded-vs-mostafa-game-over'
+    'last-modded-vs-mostafa-game-over',
+    ...APHMAU_GENRE_EXCLUDED_IDS
+]);
+const MUSICAL_EXCLUDED_IDS = new Set([
+    'tendencia',
+    ...APHMAU_GENRE_EXCLUDED_IDS
 ]);
 const DRAMA_EXCLUDED_IDS = new Set([
     'enemies-to-lovers',
@@ -25617,7 +25646,8 @@ const DRAMA_EXCLUDED_IDS = new Set([
     'part-duke',
     'bad-santa',
     'bad-santa-2',
-    'tendencia'
+    'tendencia',
+    ...APHMAU_GENRE_EXCLUDED_IDS
 ]);
 const COMEDY_EXCLUDED_IDS = new Set([
     'hamoudi-saif-and-friends',
@@ -25674,7 +25704,8 @@ const COMEDY_EXCLUDED_IDS = new Set([
     'sonic-the-hedgehog-3',
     'bad-santa',
     'bad-santa-2',
-    'booty-heroes'
+    'booty-heroes',
+    ...APHMAU_GENRE_EXCLUDED_IDS
 ]);
 const FANTASY_EXCLUDED_IDS = new Set([
     'demo-ahmed-the-disbeliever',
@@ -25698,7 +25729,8 @@ const FANTASY_EXCLUDED_IDS = new Set([
     'mad-hound',
     'love-and-crime',
     'sonic-unleashed-the-movie',
-    'booty-heroes'
+    'booty-heroes',
+    ...APHMAU_GENRE_EXCLUDED_IDS
 ]);
 function MoviesPage() {
     var _chips_find;
@@ -25911,7 +25943,7 @@ function MoviesPage() {
                     filteredMovies = shuffledMovies.filter({
                         "MoviesPage.useMemo[displayedMovies]": (movie)=>{
                             var _movie_subCategories, _movie_subCategories1;
-                            return movie.id !== 'tendencia' && (movie.category === 'Musical' || movie.category === 'أفلام موسيقية' || ((_movie_subCategories = movie.subCategories) === null || _movie_subCategories === void 0 ? void 0 : _movie_subCategories.includes('أفلام موسيقية')) || ((_movie_subCategories1 = movie.subCategories) === null || _movie_subCategories1 === void 0 ? void 0 : _movie_subCategories1.includes('Musical')) || movie.genres.includes('Musical') || movie.genres.includes('Music') || [
+                            return !MUSICAL_EXCLUDED_IDS.has(movie.id) && (movie.category === 'Musical' || movie.category === 'أفلام موسيقية' || ((_movie_subCategories = movie.subCategories) === null || _movie_subCategories === void 0 ? void 0 : _movie_subCategories.includes('أفلام موسيقية')) || ((_movie_subCategories1 = movie.subCategories) === null || _movie_subCategories1 === void 0 ? void 0 : _movie_subCategories1.includes('Musical')) || movie.genres.includes('Musical') || movie.genres.includes('Music') || [
                                 'kpop-demon-hunters',
                                 'blackpink-the-movie',
                                 'always-lalisa',
@@ -26058,7 +26090,7 @@ function MoviesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 430,
+                lineNumber: 464,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26074,23 +26106,23 @@ function MoviesPage() {
                                 children: chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                                lineNumber: 434,
+                                lineNumber: 468,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 432,
+                        lineNumber: 466,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 470,
+                        lineNumber: 504,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 431,
+                lineNumber: 465,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26101,7 +26133,7 @@ function MoviesPage() {
                         type: "movie"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 475,
+                        lineNumber: 509,
                         columnNumber: 15
                     }, this)) : displayedMovies.map((movie)=>{
                     const isFuture = movie.premiereDate && new Date(movie.premiereDate) > new Date();
@@ -26117,13 +26149,13 @@ function MoviesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, movie.id, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 484,
+                        lineNumber: 518,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 472,
+                lineNumber: 506,
                 columnNumber: 7
             }, this),
             !loading && displayedMovies.length === 0 && ((_chips_find = chips.find((c)=>c.label === activeChip)) === null || _chips_find === void 0 ? void 0 : _chips_find.id) === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26133,26 +26165,26 @@ function MoviesPage() {
                         children: t('noFavoriteMovies')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 500,
+                        lineNumber: 534,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteMovies')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 501,
+                        lineNumber: 535,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 499,
+                lineNumber: 533,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/movies/page.tsx",
-        lineNumber: 429,
+        lineNumber: 463,
         columnNumber: 5
     }, this);
 }

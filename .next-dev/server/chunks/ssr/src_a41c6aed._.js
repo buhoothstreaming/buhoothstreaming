@@ -25655,7 +25655,10 @@ function SearchPage() {
                     'speedpaint',
                     'in-your-arms',
                     'big-brother-minescope',
-                    'ghalaba-craft'
+                    'ghalaba-craft',
+                    'minescope-music',
+                    'minescope-creative-series',
+                    'deviantart-arabic'
                 ];
                 const youthClassicsSeries = allSeriesPool.filter((s)=>youthClassicsIds.includes(s.id));
                 allContent.push(...getFiltered(youthClassicsSeries).map((s)=>({
@@ -25821,12 +25824,12 @@ function SearchPage() {
                         type: "movie"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                        lineNumber: 310,
+                        lineNumber: 313,
                         columnNumber: 21
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                lineNumber: 308,
+                lineNumber: 311,
                 columnNumber: 13
             }, this);
         }
@@ -25837,12 +25840,12 @@ function SearchPage() {
                     children: t('noResultsFound')
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 319,
+                    lineNumber: 322,
                     columnNumber: 17
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                lineNumber: 318,
+                lineNumber: 321,
                 columnNumber: 13
             }, this);
         }
@@ -25937,7 +25940,7 @@ function SearchPage() {
                     children: activeChip === virginsOneChip || activeChip === joyt1Chip ? t('channels') : t('allChannels')
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 393,
+                    lineNumber: 396,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26002,24 +26005,24 @@ function SearchPage() {
                                 onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'channel')
                             }, void 0, false, {
                                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                                lineNumber: 421,
+                                lineNumber: 424,
                                 columnNumber: 19
                             }, this)
                         }, `${item.type}-${item.id}`, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 420,
+                            lineNumber: 423,
                             columnNumber: 17
                         }, this);
                     })
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 394,
+                    lineNumber: 397,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/(main)/search/page.tsx",
-            lineNumber: 392,
+            lineNumber: 395,
             columnNumber: 7
         }, this);
         const moviesBlock = regularMoviesResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26029,7 +26032,7 @@ function SearchPage() {
                     children: moviesHeader
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 439,
+                    lineNumber: 442,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26050,24 +26053,24 @@ function SearchPage() {
                                 onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'movie')
                             }, void 0, false, {
                                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                                lineNumber: 449,
+                                lineNumber: 452,
                                 columnNumber: 19
                             }, this)
                         }, `${item.type}-${item.id}`, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 448,
+                            lineNumber: 451,
                             columnNumber: 17
                         }, this);
                     })
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 440,
+                    lineNumber: 443,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/(main)/search/page.tsx",
-            lineNumber: 438,
+            lineNumber: 441,
             columnNumber: 7
         }, this);
         const pepinOriginalBlock = isAdult && pepinOriginalResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26077,7 +26080,7 @@ function SearchPage() {
                     children: "Pepin Original"
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 468,
+                    lineNumber: 471,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26097,24 +26100,24 @@ function SearchPage() {
                                 onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'movie')
                             }, void 0, false, {
                                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                                lineNumber: 474,
+                                lineNumber: 477,
                                 columnNumber: 19
                             }, this)
                         }, `${item.type}-${item.id}-pepin`, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 473,
+                            lineNumber: 476,
                             columnNumber: 17
                         }, this);
                     })
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 469,
+                    lineNumber: 472,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/(main)/search/page.tsx",
-            lineNumber: 467,
+            lineNumber: 470,
             columnNumber: 7
         }, this);
         const seriesBlock = seriesResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26124,7 +26127,7 @@ function SearchPage() {
                     children: seriesHeader
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 493,
+                    lineNumber: 496,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26145,24 +26148,24 @@ function SearchPage() {
                                 onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'series')
                             }, void 0, false, {
                                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                                lineNumber: 503,
+                                lineNumber: 506,
                                 columnNumber: 19
                             }, this)
                         }, `${item.type}-${item.id}`, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 502,
+                            lineNumber: 505,
                             columnNumber: 17
                         }, this);
                     })
                 }, void 0, false, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 494,
+                    lineNumber: 497,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/(main)/search/page.tsx",
-            lineNumber: 492,
+            lineNumber: 495,
             columnNumber: 7
         }, this);
         return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26175,7 +26178,7 @@ function SearchPage() {
                             children: t('ourExclusiveChannels')
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 524,
+                            lineNumber: 527,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26192,23 +26195,23 @@ function SearchPage() {
                                         onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'channel')
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 528,
+                                        lineNumber: 531,
                                         columnNumber: 19
                                     }, this)
                                 }, `${item.type}-${item.id}`, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 527,
+                                    lineNumber: 530,
                                     columnNumber: 17
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 525,
+                            lineNumber: 528,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 523,
+                    lineNumber: 526,
                     columnNumber: 11
                 }, this),
                 isAll ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -26246,7 +26249,7 @@ function SearchPage() {
                             children: "D Television"
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 576,
+                            lineNumber: 579,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26267,24 +26270,24 @@ function SearchPage() {
                                         onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'series')
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 586,
+                                        lineNumber: 589,
                                         columnNumber: 23
                                     }, this)
                                 }, `${item.type}-${item.id}-dtelevision`, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 585,
+                                    lineNumber: 588,
                                     columnNumber: 21
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 577,
+                            lineNumber: 580,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 575,
+                    lineNumber: 578,
                     columnNumber: 11
                 }, this),
                 rPlusResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26294,7 +26297,7 @@ function SearchPage() {
                             children: "R+"
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 605,
+                            lineNumber: 608,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26315,24 +26318,24 @@ function SearchPage() {
                                         onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'series')
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 615,
+                                        lineNumber: 618,
                                         columnNumber: 23
                                     }, this)
                                 }, `${item.type}-${item.id}-rplus`, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 614,
+                                    lineNumber: 617,
                                     columnNumber: 21
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 606,
+                            lineNumber: 609,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 604,
+                    lineNumber: 607,
                     columnNumber: 11
                 }, this),
                 kidzToonzResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26342,7 +26345,7 @@ function SearchPage() {
                             children: "KidzToonz Channel Original"
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 634,
+                            lineNumber: 637,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26363,24 +26366,24 @@ function SearchPage() {
                                         onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'series')
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 644,
+                                        lineNumber: 647,
                                         columnNumber: 23
                                     }, this)
                                 }, `${item.type}-${item.id}-kidztoonz`, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 643,
+                                    lineNumber: 646,
                                     columnNumber: 21
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 635,
+                            lineNumber: 638,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 633,
+                    lineNumber: 636,
                     columnNumber: 11
                 }, this),
                 hitsOriginalsResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26390,7 +26393,7 @@ function SearchPage() {
                             children: "HITS Originals"
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 663,
+                            lineNumber: 666,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26411,24 +26414,24 @@ function SearchPage() {
                                         onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'movie')
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 673,
+                                        lineNumber: 676,
                                         columnNumber: 23
                                     }, this)
                                 }, `${item.type}-${item.id}-hits`, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 672,
+                                    lineNumber: 675,
                                     columnNumber: 21
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 664,
+                            lineNumber: 667,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 662,
+                    lineNumber: 665,
                     columnNumber: 11
                 }, this),
                 youthCinemaResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26438,7 +26441,7 @@ function SearchPage() {
                             children: "سينما الشباب"
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 692,
+                            lineNumber: 695,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26459,24 +26462,24 @@ function SearchPage() {
                                         onFavoriteToggle: (id)=>handleFavoriteToggle(id, 'movie')
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 702,
+                                        lineNumber: 705,
                                         columnNumber: 23
                                     }, this)
                                 }, `${item.type}-${item.id}-youth`, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 701,
+                                    lineNumber: 704,
                                     columnNumber: 21
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 693,
+                            lineNumber: 696,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 691,
+                    lineNumber: 694,
                     columnNumber: 11
                 }, this),
                 vivaOriginalResults.length > 0 && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26486,7 +26489,7 @@ function SearchPage() {
                             children: t('vivaOriginal')
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 721,
+                            lineNumber: 724,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26512,30 +26515,30 @@ function SearchPage() {
                                         onFavoriteToggle: (id)=>handleFavoriteToggle(id, item.type)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 736,
+                                        lineNumber: 739,
                                         columnNumber: 23
                                     }, this)
                                 }, `${item.type}-${item.id}-viva`, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 735,
+                                    lineNumber: 738,
                                     columnNumber: 21
                                 }, this);
                             })
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 722,
+                            lineNumber: 725,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                    lineNumber: 720,
+                    lineNumber: 723,
                     columnNumber: 11
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/(main)/search/page.tsx",
-            lineNumber: 521,
+            lineNumber: 524,
             columnNumber: 7
         }, this);
     };
@@ -26565,12 +26568,12 @@ function SearchPage() {
                                         className: "h-6 w-6"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                                        lineNumber: 769,
+                                        lineNumber: 772,
                                         columnNumber: 21
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 768,
+                                    lineNumber: 771,
                                     columnNumber: 17
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26580,14 +26583,14 @@ function SearchPage() {
                                             className: "absolute ltr:right-3 rtl:left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                                            lineNumber: 772,
+                                            lineNumber: 775,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$search$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Search$3e$__["Search"], {
                                             className: "absolute ltr:right-3 rtl:left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground"
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                                            lineNumber: 773,
+                                            lineNumber: 776,
                                             columnNumber: 21
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$input$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Input"], {
@@ -26598,24 +26601,24 @@ function SearchPage() {
                                             onChange: (e)=>setQuery(e.target.value)
                                         }, void 0, false, {
                                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                                            lineNumber: 774,
+                                            lineNumber: 777,
                                             columnNumber: 21
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 771,
+                                    lineNumber: 774,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 767,
+                            lineNumber: 770,
                             columnNumber: 17
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                        lineNumber: 766,
+                        lineNumber: 769,
                         columnNumber: 13
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26628,7 +26631,7 @@ function SearchPage() {
                                     className: "h-7 w-20 rounded-full"
                                 }, index, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 789,
+                                    lineNumber: 792,
                                     columnNumber: 25
                                 }, this)) : chips.map((chip)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
                                     size: "sm",
@@ -26643,28 +26646,28 @@ function SearchPage() {
                                     children: chip
                                 }, chip, false, {
                                     fileName: "[project]/src/app/(main)/search/page.tsx",
-                                    lineNumber: 793,
+                                    lineNumber: 796,
                                     columnNumber: 25
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/src/app/(main)/search/page.tsx",
-                            lineNumber: 786,
+                            lineNumber: 789,
                             columnNumber: 17
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/search/page.tsx",
-                        lineNumber: 785,
+                        lineNumber: 788,
                         columnNumber: 13
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                lineNumber: 765,
+                lineNumber: 768,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                lineNumber: 824,
+                lineNumber: 827,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26672,13 +26675,13 @@ function SearchPage() {
                 children: renderResults()
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/search/page.tsx",
-                lineNumber: 826,
+                lineNumber: 829,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/search/page.tsx",
-        lineNumber: 764,
+        lineNumber: 767,
         columnNumber: 5
     }, this);
 }

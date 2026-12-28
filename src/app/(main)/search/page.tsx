@@ -232,7 +232,10 @@ export default function SearchPage() {
               'speedpaint',
               'in-your-arms',
               'big-brother-minescope',
-              'ghalaba-craft'
+              'ghalaba-craft',
+              'minescope-music',
+              'minescope-creative-series',
+              'deviantart-arabic'
             ];
             const youthClassicsSeries = allSeriesPool.filter(s => youthClassicsIds.includes(s.id));
             allContent.push(...getFiltered(youthClassicsSeries).map(s => ({...s, type: 'series' as const})));

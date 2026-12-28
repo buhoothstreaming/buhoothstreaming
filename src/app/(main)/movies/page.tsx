@@ -47,8 +47,39 @@ const ACTION_EXCLUDED_IDS = new Set([
   'booty-heroes',
 ]);
 
+const APHMAU_GENRE_EXCLUDED_IDS = [
+  'the-secret-life-of-wolves',
+  'forced-to-marry-the-vampire-king',
+  'life-with-my-crazy-yandere-boyfriend',
+  'hes-dead-but-hes-still-here',
+  'ai-girl-is-obsessed-now-hes-hers',
+  'who-kissed-me-at-monster-high',
+  'you-should-never-go-to-poppy-playtime',
+  'alone-on-firewatch',
+  'i-was-born-wicked-but-im-not-evil',
+  'im-the-prize-in-a-monster-love-war',
+  'no-they-are-not-human',
+  'becoming-a-pink-soldier-in-squid-game',
+  'my-eyes-are-cursed-so-i-live-alone',
+  'my-new-sister-controls-monster-high',
+  'cat-and-dog-forbidden-marriage',
+  'murder-at-monster-high',
+  'staying-five-nights-at-school',
+  'the-life-of-aphmau-the-movie',
+  'i-accidentally-summoned-a-demon-king',
+  'cat-and-dogs-forbidden-family',
+  'yanderes-became-my-bodyguards',
+  'my-werewolf-boyfriends-dark-secret',
+];
+
 const HORROR_EXCLUDED_IDS = new Set([
   'last-modded-vs-mostafa-game-over',
+  ...APHMAU_GENRE_EXCLUDED_IDS,
+]);
+
+const MUSICAL_EXCLUDED_IDS = new Set([
+  'tendencia',
+  ...APHMAU_GENRE_EXCLUDED_IDS,
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
@@ -78,6 +109,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'bad-santa',
   'bad-santa-2',
   'tendencia',
+  ...APHMAU_GENRE_EXCLUDED_IDS,
 ]);
 
 const COMEDY_EXCLUDED_IDS = new Set([
@@ -136,6 +168,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'bad-santa',
   'bad-santa-2',
   'booty-heroes',
+  ...APHMAU_GENRE_EXCLUDED_IDS,
 ]);
 
 const FANTASY_EXCLUDED_IDS = new Set([
@@ -161,6 +194,7 @@ const FANTASY_EXCLUDED_IDS = new Set([
   'love-and-crime',
   'sonic-unleashed-the-movie',
   'booty-heroes',
+  ...APHMAU_GENRE_EXCLUDED_IDS,
 ]);
 
 export default function MoviesPage() {
@@ -296,7 +330,7 @@ export default function MoviesPage() {
         break;
       case 'musical':
         filteredMovies = shuffledMovies.filter(movie => 
-          movie.id !== 'tendencia' && (
+          !MUSICAL_EXCLUDED_IDS.has(movie.id) && (
             movie.category === 'Musical' || 
             movie.category === 'أفلام موسيقية' || 
             movie.subCategories?.includes('أفلام موسيقية') || 
