@@ -1491,9 +1491,17 @@ const channels = [
         category: 'OTHER'
     },
     {
+        id: 'mbc-masr-drama',
+        name: 'MBC Masr Drama',
+        number: '0130',
+        logo: 'https://up6.cc/2026/12/179839835038381.jpg',
+        streamUrl: 'https://player.eishha.com/p/mbc-misr-drama.html',
+        category: 'OTHER'
+    },
+    {
         id: 'mbc-iraq',
         name: 'MBC Iraq',
-        number: '0130',
+        number: '0131',
         logo: 'https://f.top4top.io/p_3764lf67w5.jpg',
         streamUrl: 'https://tv.qanwatlive.com/2025/03/blog-post_47.html',
         category: 'OTHER'
@@ -1501,7 +1509,7 @@ const channels = [
     {
         id: 'mbc-persia',
         name: 'MBC Persia',
-        number: '0131',
+        number: '0132',
         logo: 'https://e.top4top.io/p_3764hu8c21.png',
         streamUrl: 'https://www.irtv.website/embed.php?name=MBC-Persia',
         category: 'OTHER'
@@ -1509,7 +1517,7 @@ const channels = [
     {
         id: 'mbc-plus-drama',
         name: 'MBC+ Drama',
-        number: '0132',
+        number: '0133',
         logo: 'https://f.top4top.io/p_3764kch172.png',
         streamUrl: 'https://babaktv.com/embed/mbc-drama-plus-link01/',
         category: 'OTHER'
@@ -1517,7 +1525,7 @@ const channels = [
     {
         id: 'mbc-plus-variety',
         name: 'MBC+ Variety',
-        number: '0133',
+        number: '0134',
         logo: 'https://g.top4top.io/p_37645xpyh3.jpg',
         streamUrl: 'https://mbc-variety.catsbengal.com/tv.php',
         category: 'OTHER'
@@ -1525,7 +1533,7 @@ const channels = [
     {
         id: 'siyan',
         name: 'Siyan',
-        number: '0134',
+        number: '0135',
         logo: 'https://d.top4top.io/p_36928ha1s1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGwMhFjD0g/iS15NlkQd4uOeJj7o27KYw/watch',
         category: 'OTHER'
@@ -1533,7 +1541,7 @@ const channels = [
     {
         id: 'siyan-2',
         name: 'Siyan 2',
-        number: '0135',
+        number: '0136',
         logo: 'https://e.top4top.io/p_3692pksw02.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG3Dl3qm-Q/seAbx8h8VTL06fPow34PTw/watch',
         category: 'OTHER'
@@ -1541,7 +1549,7 @@ const channels = [
     {
         id: 'siyan-news',
         name: 'Siyan News',
-        number: '0136',
+        number: '0137',
         logo: 'https://f.top4top.io/p_3692yxd4s3.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGvc_lkQSs/C-Cmh3lLSLW3dsQS0ekzyw/watch',
         category: 'OTHER'
@@ -1549,7 +1557,7 @@ const channels = [
     {
         id: 'siyan-kids',
         name: 'Siyan Kids',
-        number: '0137',
+        number: '0138',
         logo: 'https://g.top4top.io/p_3692mbh6i4.jpeg',
         streamUrl: 'https://drive.google.com/file/d/1qtfmtNWnGncEXMnCxqv7N9evMd4iKv6t/view?usp=drive_link',
         category: 'OTHER'
@@ -1557,7 +1565,7 @@ const channels = [
     {
         id: 'siyan-clip',
         name: 'Siyan Clip',
-        number: '0138',
+        number: '0139',
         logo: 'https://k.top4top.io/p_39037mchw1.jpeg',
         streamUrl: 'https://c.top4top.io/m_3692yoa6e1.mp4',
         category: 'OTHER'
@@ -1565,7 +1573,7 @@ const channels = [
     {
         id: 'siyan-drama',
         name: 'Siyan Drama',
-        number: '0139',
+        number: '0140',
         logo: 'https://b.top4top.io/p_3942nrkhu2.jpeg',
         streamUrl: 'https://j.top4top.io/m_3942ue7191.mp4',
         category: 'OTHER'
@@ -1573,7 +1581,7 @@ const channels = [
     {
         id: 'siyan-classic',
         name: 'Siyan Classic',
-        number: '0140',
+        number: '0141',
         logo: 'https://a.top4top.io/p_3942nqkbg1.jpeg',
         streamUrl: 'https://c.top4top.io/m_39425114l1.mp4',
         category: 'OTHER'
@@ -1581,7 +1589,7 @@ const channels = [
     {
         id: 'siyan-cinema',
         name: 'Siyan Cinema',
-        number: '0141',
+        number: '0142',
         logo: 'https://i.top4top.io/p_36926wvkh6.jpeg',
         streamUrl: 'https://www.canva.com/design/DAGwkTqponw/knbPAyw_ckT-rmjt7GVzA/watch',
         category: 'OTHER'
@@ -1589,7 +1597,7 @@ const channels = [
     {
         id: 'siyan-comedy',
         name: 'Siyan Comedy',
-        number: '0142',
+        number: '0143',
         logo: 'https://j.top4top.io/p_3692x6gfz7.jpeg',
         streamUrl: 'https://a.top4top.io/m_36920luc21.mp4',
         category: 'OTHER'
@@ -1597,7 +1605,7 @@ const channels = [
     {
         id: 'siyan-sports',
         name: 'Siyan Sports',
-        number: '0143',
+        number: '0144',
         logo: 'https://k.top4top.io/p_36929jlt88.jpeg',
         streamUrl: 'https://c.top4top.io/m_36922szwj1.mp4',
         category: 'OTHER'
@@ -1605,7 +1613,7 @@ const channels = [
     {
         id: 'siyan-sports-plus-1',
         name: 'Siyan Sports +1',
-        number: '0144',
+        number: '0145',
         logo: 'https://c.top4top.io/p_38549762b1.jpeg',
         streamUrl: 'https://l.top4top.io/m_3692ohtpi1.mp4',
         category: 'OTHER'
@@ -1613,7 +1621,7 @@ const channels = [
     {
         id: 'siyan-sports-al-akhbaria',
         name: 'Siyan Sports Al Akhbaria',
-        number: '0145',
+        number: '0146',
         logo: 'https://a.top4top.io/p_3692o3ryh10.jpeg',
         streamUrl: 'https://e.top4top.io/m_3692fwtaw1.mp4',
         category: 'OTHER'
@@ -1621,7 +1629,7 @@ const channels = [
     {
         id: 'siyan-sofra',
         name: 'Siyan Sofra',
-        number: '0146',
+        number: '0147',
         logo: 'https://j.top4top.io/p_3734l7wk91.png',
         streamUrl: 'https://k.top4top.io/m_3734jzrx52.mp4',
         category: 'OTHER'
@@ -1629,7 +1637,7 @@ const channels = [
     {
         id: 'sk1-hd',
         name: 'SK1 HD',
-        number: '0147',
+        number: '0148',
         logo: 'https://g.top4top.io/p_3692u62tj1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
         category: 'OTHER'
@@ -1637,7 +1645,7 @@ const channels = [
     {
         id: 'sk1-sd',
         name: 'SK1 SD',
-        number: '0148',
+        number: '0149',
         logo: 'https://b.top4top.io/p_37323uwmh1.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8YpJnJCA/rJspFuGdzsEP5gSzv7f0vQ/watch',
         category: 'OTHER'
@@ -1645,7 +1653,7 @@ const channels = [
     {
         id: 'sk4-hd',
         name: 'SK4 HD',
-        number: '0149',
+        number: '0150',
         logo: 'https://i.top4top.io/p_3692bwtkg3.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG9AriHSiM/-Xn9DgOZkeO61JaSsqiOeg/watch',
         category: 'OTHER'
@@ -1653,7 +1661,7 @@ const channels = [
     {
         id: 'sk4-sd',
         name: 'SK4 SD',
-        number: '0150',
+        number: '0151',
         logo: 'https://j.top4top.io/p_3692l7vwh4.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG9CGujypQ/YghEoEWJKdt_XpdZtpV4kA/watch',
         category: 'OTHER'
@@ -1661,7 +1669,7 @@ const channels = [
     {
         id: 'sk7-hd',
         name: 'SK7 HD',
-        number: '0151',
+        number: '0152',
         logo: 'https://l.top4top.io/p_3903dqqsd2.jpeg',
         streamUrl: 'https://www.canva.com/design/DAG8XtaQUSA/SpoG3jz-50RPPkFKcs39Qg/watch',
         category: 'OTHER'
@@ -1669,7 +1677,7 @@ const channels = [
     {
         id: 'sk7-sd',
         name: 'SK7 SD',
-        number: '0152',
+        number: '0153',
         logo: 'https://e.top4top.io/p_37018yn3q1.jpeg',
         streamUrl: 'https://www.canva.com/design/Ubg1d0--F0b5rU7kvY1snA/watch',
         category: 'OTHER'
@@ -1677,7 +1685,7 @@ const channels = [
     {
         id: 'balwanaala',
         name: 'BalwaNaala',
-        number: '0153',
+        number: '0154',
         logo: 'https://c.top4top.io/p_3956565z01.jpeg',
         streamUrl: 'https://canva.link/2rt2tvl3icy7a5m',
         category: 'OTHER'
@@ -1685,7 +1693,7 @@ const channels = [
     {
         id: 'balwanaala-2',
         name: 'BalwaNaala 2',
-        number: '0154',
+        number: '0155',
         logo: 'https://d.top4top.io/p_3956yyqet2.jpeg',
         streamUrl: 'https://canva.link/wo7xiljikv3dzjo',
         category: 'OTHER'
@@ -1693,7 +1701,7 @@ const channels = [
     {
         id: 'balwanaala-humor',
         name: 'BalwaNaala Humor',
-        number: '0155',
+        number: '0156',
         logo: 'https://e.top4top.io/p_39568ejc43.jpeg',
         streamUrl: 'https://canva.link/qjd6z7wo5jk9u67',
         category: 'OTHER'
@@ -1701,7 +1709,7 @@ const channels = [
     {
         id: 'balwanaala-kids',
         name: 'BalwaNaala Kids',
-        number: '0156',
+        number: '0157',
         logo: 'https://f.top4top.io/p_3956174nq4.jpeg',
         streamUrl: 'https://canva.link/dsrm7yj1tnreksb',
         category: 'OTHER'
@@ -1709,7 +1717,7 @@ const channels = [
     {
         id: 'balwanaala-4k',
         name: 'BalwaNaala 4K',
-        number: '0157',
+        number: '0158',
         logo: 'https://g.top4top.io/p_3956mwcuo5.jpeg',
         streamUrl: 'https://canva.link/d0apnajecyy7i12',
         category: 'OTHER'
@@ -1717,7 +1725,7 @@ const channels = [
     {
         id: 'tv8-ms',
         name: 'TV8 MS',
-        number: '0158',
+        number: '0159',
         logo: 'https://h.top4top.io/p_3970ycpl21.jpeg',
         streamUrl: 'https://canva.link/a1bpzryfbpj469x',
         category: 'C10SAT'
@@ -1725,7 +1733,7 @@ const channels = [
     {
         id: 'tv8-plus',
         name: 'TV8 Plus',
-        number: '0159',
+        number: '0160',
         logo: 'https://c.top4top.io/p_39724k9e21.jpeg',
         streamUrl: 'https://canva.link/t5ra5yfwrvcy9pz',
         category: 'C10SAT'
@@ -1733,7 +1741,7 @@ const channels = [
     {
         id: 'tv8-action',
         name: 'TV8 Action',
-        number: '0160',
+        number: '0161',
         logo: 'https://e.top4top.io/p_3973oypcm1.jpeg',
         streamUrl: 'https://canva.link/u06k2z0mmz87prr',
         category: 'C10SAT'
@@ -1741,7 +1749,7 @@ const channels = [
     {
         id: 'tv8-crime',
         name: 'TV8 Crime',
-        number: '0161',
+        number: '0162',
         logo: 'https://g.top4top.io/p_3976w9r2w1.jpeg',
         streamUrl: 'https://canva.link/0yeiy8qny1xjyjk',
         category: 'C10SAT'
@@ -1749,7 +1757,7 @@ const channels = [
     {
         id: 'tv8-comedy',
         name: 'TV8 Comedy',
-        number: '0162',
+        number: '0163',
         logo: 'https://k.top4top.io/p_3979qho311.jpeg',
         streamUrl: 'https://canva.link/gwoq1sq9lurf9ub',
         category: 'C10SAT'
@@ -1757,7 +1765,7 @@ const channels = [
     {
         id: 'tv8-drama',
         name: 'TV8 Drama',
-        number: '0163',
+        number: '0164',
         logo: 'https://b.top4top.io/p_3982zlak91.jpeg',
         streamUrl: 'https://canva.link/6fwifecx98bjff0',
         category: 'C10SAT'
@@ -1765,7 +1773,7 @@ const channels = [
     {
         id: 'tv8-select',
         name: 'TV8 Select',
-        number: '0164',
+        number: '0165',
         logo: 'https://j.top4top.io/p_3983s8l9c1.jpeg',
         streamUrl: 'https://canva.link/6kjsqqj8l6w4mo8',
         category: 'C10SAT'
@@ -1773,7 +1781,7 @@ const channels = [
     {
         id: 'tv8-classic',
         name: 'TV8 Classic',
-        number: '0165',
+        number: '0166',
         logo: 'https://k.top4top.io/p_3983ppool2.jpeg',
         streamUrl: 'https://canva.link/6trm95isuihi9hx',
         category: 'C10SAT'
@@ -1781,7 +1789,7 @@ const channels = [
     {
         id: 'tv8-movies',
         name: 'TV8 Movies',
-        number: '0166',
+        number: '0167',
         logo: 'https://l.top4top.io/p_39837qksa3.jpeg',
         streamUrl: 'https://canva.link/0w60fnym7e3tgk7',
         category: 'C10SAT'
@@ -1789,7 +1797,7 @@ const channels = [
     {
         id: 'tv8-massia',
         name: 'TV8 Massia',
-        number: '0167',
+        number: '0168',
         logo: 'https://a.top4top.io/p_3983yk6jr4.jpeg',
         streamUrl: 'https://canva.link/1n6pkx0vg9swzub',
         category: 'C10SAT'
@@ -1797,7 +1805,7 @@ const channels = [
     {
         id: 'tv8-verta',
         name: 'TV8 Verta',
-        number: '0168',
+        number: '0169',
         logo: 'https://b.top4top.io/p_3983sgm8l5.jpeg',
         streamUrl: 'https://canva.link/248w38aluzv0s5g',
         category: 'C10SAT'
@@ -1805,7 +1813,7 @@ const channels = [
     {
         id: 'on-music-tv',
         name: 'ON Music TV',
-        number: '0169',
+        number: '0170',
         logo: 'https://up6.cc/2026/12/1797991164721.jpeg',
         streamUrl: 'https://canva.link/52ayzrcxh5kczgu',
         category: 'C10SAT'
@@ -5101,6 +5109,99 @@ const movies = [
             'English'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'scream-a-short-gacha-horror-film',
+        title: 'screamShortGachaTitle',
+        year: 2018,
+        posterUrl: 'https://up6.cc/2026/12/179842154591081.jpg',
+        ageRating: 18,
+        rating: 7.4,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'screamShortGachaPlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/H_PFxhBH7jk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'scream-2-revenge-of-the-ghost',
+        title: 'scream2RevengeOfTheGhostTitle',
+        year: 2020,
+        posterUrl: 'https://up6.cc/2026/12/179842185430091.jpg',
+        ageRating: 18,
+        rating: 7.5,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'scream2RevengeOfTheGhostPlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/RU9WWooxsUo?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'scream-3-the-last-scare',
+        title: 'scream3TheLastScareTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179842192672931.jpg',
+        ageRating: 18,
+        rating: 7.6,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'scream3TheLastScarePlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/GQ_0omL5Liw?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -6288,6 +6389,14 @@ const series = [
                         thumbnailUrl: 'https://up6.cc/2026/12/179791069789641.jpeg',
                         description: 'voices_s1e19_desc',
                         ageRating: 12
+                    },
+                    {
+                        episodeNumber: 20,
+                        title: 'voices_s1e20_title',
+                        streamUrl: 'https://files.catbox.moe/jws95x.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/1798418902651.jpeg',
+                        description: 'voices_s1e20_desc',
+                        ageRating: 12
                     }
                 ]
             }
@@ -7154,7 +7263,7 @@ const series = [
         id: 'chloe-the-butterfly-girl',
         title: 'chloeTheButterflyGirl',
         year: '2025-2026',
-        posterUrl: 'https://g.top4top.io/p_39000du4z1.png',
+        posterUrl: 'https://up6.cc/2026/12/179838573712661.png',
         ageRating: 12,
         rating: 7.5,
         genres: [
@@ -8121,7 +8230,7 @@ const series = [
         id: 'hammer-crew',
         title: 'hammerCrewTitle',
         year: '2026-',
-        posterUrl: 'https://l.top4top.io/p_3741kjmss1.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179838573726882.jpeg',
         ageRating: 12,
         rating: 8.5,
         genres: [
@@ -8151,8 +8260,8 @@ const series = [
                     {
                         episodeNumber: 2,
                         title: 'hammerCrew_s1e2_title',
-                        streamUrl: 'https://www.youtube.com/embed/iZqkGzsOHl0?autoplay=1',
-                        thumbnailUrl: 'https://img.youtube.com/vi/iZqkGzsOHl0/0.jpg',
+                        streamUrl: 'https://www.youtube.com/embed/ZOXa-xBmSzw?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/ZOXa-xBmSzw/0.jpg',
                         description: 'hammerCrew_s1e2_title',
                         ageRating: 12
                     },
@@ -8186,6 +8295,38 @@ const series = [
                         streamUrl: 'https://www.youtube.com/embed/1wFGvg_vXaY?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/1wFGvg_vXaY/0.jpg',
                         description: 'hammerCrew_s1e6_title',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 7,
+                        title: 'hammerCrew_s1e7_title',
+                        streamUrl: 'https://www.youtube.com/embed/0Oc_s6G5A0o?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/0Oc_s6G5A0o/0.jpg',
+                        description: 'hammerCrew_s1e7_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 8,
+                        title: 'hammerCrew_s1e8_title',
+                        streamUrl: 'https://www.youtube.com/embed/KM9pREjuje8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/KM9pREjuje8/0.jpg',
+                        description: 'hammerCrew_s1e8_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 9,
+                        title: 'hammerCrew_s1e9_title',
+                        streamUrl: 'https://www.youtube.com/embed/uqGw7IuCWB8?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/uqGw7IuCWB8/0.jpg',
+                        description: 'hammerCrew_s1e9_desc',
+                        ageRating: 12
+                    },
+                    {
+                        episodeNumber: 10,
+                        title: 'hammerCrew_s1e10_title',
+                        streamUrl: 'https://www.youtube.com/embed/9TCeE753Ar0?autoplay=1',
+                        thumbnailUrl: 'https://img.youtube.com/vi/9TCeE753Ar0/0.jpg',
+                        description: 'hammerCrew_s1e10_desc',
                         ageRating: 12
                     }
                 ]
@@ -8306,7 +8447,7 @@ const series = [
         id: 'telegachers',
         title: 'telegachersTitle',
         year: '2023',
-        posterUrl: 'https://d.top4top.io/p_3766byzqc1.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179838573734443.jpeg',
         ageRating: 12,
         rating: 7.5,
         genres: [
@@ -13740,7 +13881,7 @@ const series = [
         id: 'the-purge',
         title: 'thePurgeTitle',
         year: '2016-2020',
-        posterUrl: 'https://l.top4top.io/p_3939atu5v1.jpg',
+        posterUrl: 'https://up6.cc/2026/12/179838573745064.jpg',
         ageRating: 18,
         rating: 8.0,
         genres: [
@@ -16822,7 +16963,7 @@ const series = [
     {
         id: 'speedpaint',
         title: 'speedpaintTitle',
-        year: '2023-',
+        year: '2023-2026',
         posterUrl: '/images/speedpaint.jpg',
         ageRating: 12,
         rating: 8.5,
@@ -17589,7 +17730,7 @@ const series = [
         "id": "al-fashla",
         "title": "alFashlaTitle",
         "year": "2021",
-        "posterUrl": "https://j.top4top.io/p_3957hotab1.jpeg",
+        "posterUrl": "https://up6.cc/2026/12/179838580508482.jpeg",
         "ageRating": 14,
         "rating": 8,
         "genres": [
@@ -17724,7 +17865,7 @@ const series = [
         id: 'garteam',
         title: 'garteamTitle',
         year: '2023-2024',
-        posterUrl: 'https://j.top4top.io/p_39833qntu1.jpeg',
+        posterUrl: 'https://up6.cc/2026/12/179838580499751.jpeg',
         ageRating: 16,
         rating: 8.5,
         genres: [
@@ -22917,8 +23058,8 @@ const series = [
     {
         id: 'sevdigim-sensin',
         title: 'sevdigimSensinTitle',
-        year: '2026-',
-        posterUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+        year: '2026',
+        posterUrl: 'https://up6.cc/2026/12/179838580516323.jpg',
         ageRating: 14,
         rating: 7.7,
         genres: [
@@ -23147,6 +23288,13 @@ const series = [
                         episodeNumber: 14,
                         title: 'Episode 14',
                         streamUrl: 'https://arabhd.onl/embed-56zpj70bq798.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'Episode 15',
+                        streamUrl: 'https://arabhd.onl/embed-f7p4y1eublls.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
                         ageRating: 14
                     }
@@ -24006,6 +24154,72 @@ const series = [
                 ]
             }
         ]
+    },
+    {
+        id: 'alrawabi-school-for-girls',
+        title: 'alRawabiSchoolForGirlsTitle',
+        year: '2021-2024',
+        posterUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+        ageRating: 16,
+        rating: 7.3,
+        genres: [
+            'Teen drama'
+        ],
+        description: 'alRawabiSchoolForGirlsPlot',
+        category: 'Netflix',
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-01.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-02.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-03.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-04.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-05.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-06.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
     }
 ];
 const C10SAT_REMOVED_CHANNEL_IDS = [
@@ -24078,6 +24292,7 @@ const MBC_CHANNEL_IDS = [
     'mbc-max',
     'mbc-masr',
     'mbc-masr-2',
+    'mbc-masr-drama',
     'mbc-iraq',
     'mbc-persia',
     'mbc-plus-drama',
@@ -24113,9 +24328,9 @@ function getOtherChannels() {
         'nbn2'
     ].map((id)=>channels.find((c)=>c.id === id)).filter((c)=>Boolean(c));
     return [
-        ...baseOther.slice(0, 29),
+        ...baseOther.slice(0, 30),
         ...extra,
-        ...baseOther.slice(29)
+        ...baseOther.slice(30)
     ].filter((c)=>!MBC_CHANNEL_SET.has(c.id) && !ROTANA_CHANNEL_SET.has(c.id));
 }
 const C10SAT_REMOVED_SET = new Set(C10SAT_REMOVED_CHANNEL_IDS);

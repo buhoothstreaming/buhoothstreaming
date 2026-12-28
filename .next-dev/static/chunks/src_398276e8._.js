@@ -1390,6 +1390,8 @@ const translations = {
         "voices_s1e18_desc": "نهارك سعيد",
         "voices_s1e19_title": "المرح في الشتاء",
         "voices_s1e19_desc": "المرح في الشتاء",
+        "voices_s1e20_title": "عالم سونيك",
+        "voices_s1e20_desc": "عالم سونيك",
         "egyptianMovies": "أفلام مصرية",
         "sport": "رياضة",
         "alHareefa": "الحريفة",
@@ -2418,7 +2420,15 @@ const translations = {
         "yanderesBecameMyBodyguardsTitle": "أصبح المهووسون حراسي الشخصيين",
         "yanderesBecameMyBodyguardsPlot": "بينما تستمتع أفماو بشهرتها كأحدث نجمة في هوليوود، يعود مطارد مهووس من ماضيها للظهور. وللبقاء آمنة من مصوري الباباراتزي والخطر، توظف أكثر معجبيها إخلاصاً وحماية مفرطة كحراس شخصيين لها.",
         "myWerewolfBoyfriendsDarkSecretTitle": "السر المظلم لحبيبي المستذئب",
-        "myWerewolfBoyfriendsDarkSecretPlot": "في قصة مستلهمة من أجواء مدرستي Phoenix Drop High وFalcon Claw University، تكتشف أفماو أن حبيبها المستذئب آرون يخفي سر أولتيما الخطير، بينما يكافح للسيطرة على عينيه الحمراوين المتوهجتين وغرائزه الذئبية أمامها مع تصاعد الدراما المدرسية واقتراب الذئاب المنافسة."
+        "myWerewolfBoyfriendsDarkSecretPlot": "في قصة مستلهمة من أجواء مدرستي Phoenix Drop High وFalcon Claw University، تكتشف أفماو أن حبيبها المستذئب آرون يخفي سر أولتيما الخطير، بينما يكافح للسيطرة على عينيه الحمراوين المتوهجتين وغرائزه الذئبية أمامها مع تصاعد الدراما المدرسية واقتراب الذئاب المنافسة.",
+        "alRawabiSchoolForGirlsTitle": "مدرسة الروابي للبنات",
+        "alRawabiSchoolForGirlsPlot": "في مدرسة الروابي المرموقة للبنات في عمّان بالأردن، تتعرض مريم، الطالبة الهادئة والمثالية، للتنمر القاسي من زميلاتها دون أن تتدخل إدارة المدرسة. وعندما تتحول معاناتها إلى رغبة جامحة في الانتقام، تتعاون مع المنبوذتين دينا ونوف لتدبير خطة محكمة ضد المتنمرات، لتكتشف أن الخط الفاصل بين الضحية والجاني أرقّ بكثير مما تخيلت.",
+        "screamShortGachaTitle": "صرخة: فيلم رعب غاتشا قصير",
+        "screamShortGachaPlot": "بعد تلقي مكالمة هاتفية تهديدية، تكتشف مينا لاحقاً أنها الهدف التالي لقاتل غوست فيس. وهذا يعني أنه يتعين عليها وعلى روهان اكتشاف من يختبئ تحت القناع قبل فوات الأوان.",
+        "scream2RevengeOfTheGhostTitle": "صرخة 2: انتقام الشبح",
+        "scream2RevengeOfTheGhostPlot": "بعد أحداث الجزء الأول، يعود الرعب مجدداً حين تظهر مكالمات غامضة وقاتل مقنّع جديد يسعى للانتقام، لتجد مينا وأصدقاؤها أنفسهم في سباق جديد مع الزمن لكشف الحقيقة والنجاة.",
+        "scream3TheLastScareTitle": "صرخة 3: الرعب الأخير",
+        "scream3TheLastScarePlot": "في المواجهة الأخيرة والمشوقة، يعود قاتل غوست فيس لإنهاء ما بدأه، مما يدفع الناجين لمواجهة أسرار الماضي المظلمة ومحاولة إيقاف كابوس القناع إلى الأبد."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3242,6 +3252,8 @@ const translations = {
         "voices_s1e18_desc": "Have a Nice Day",
         "voices_s1e19_title": "Winter's Fun",
         "voices_s1e19_desc": "Winter's Fun",
+        "voices_s1e20_title": "Sonic's World",
+        "voices_s1e20_desc": "Sonic's World",
         "egyptianMovies": "Egyptian Movies",
         "sport": "Sport",
         "alHareefa": "Al Hareefa",
@@ -4271,7 +4283,15 @@ const translations = {
         "yanderesBecameMyBodyguardsTitle": "Yanderes Became My Bodyguards",
         "yanderesBecameMyBodyguardsPlot": "As Hollywood's newest leading lady, Aphmau enjoys fame until an obsessive stalker from her past resurfaces. To stay safe from paparazzi and danger, she hires her most devoted—and wildly overprotective—yandere fans as personal bodyguards.",
         "myWerewolfBoyfriendsDarkSecretTitle": "My Werewolf Boyfriend's Dark Secret",
-        "myWerewolfBoyfriendsDarkSecretPlot": "Drawing heavily from Phoenix Drop High and Falcon Claw University nostalgia, Aphmau discovers her werewolf boyfriend Aaron is hiding a dangerous Ultima secret—struggling to control his glowing red eyes and wolf instincts around her while school drama and rival wolves close in."
+        "myWerewolfBoyfriendsDarkSecretPlot": "Drawing heavily from Phoenix Drop High and Falcon Claw University nostalgia, Aphmau discovers her werewolf boyfriend Aaron is hiding a dangerous Ultima secret—struggling to control his glowing red eyes and wolf instincts around her while school drama and rival wolves close in.",
+        "alRawabiSchoolForGirlsTitle": "AlRawabi School for Girls",
+        "alRawabiSchoolForGirlsPlot": "At the prestigious AlRawabi School for Girls in Amman, Jordan, quiet outcast Mariam endures relentless bullying from popular classmates while the administration turns a blind eye. Teaming up with fellow outcasts Dina and Noaf, she devises a daring plan for revenge—only to discover that the line between victim and perpetrator is far thinner than she imagined.",
+        "screamShortGachaTitle": "Scream: A Short Gacha Horror Film",
+        "screamShortGachaPlot": "After getting a threatening phone call, Mina later finds out that she's the next target of the Ghostface killer. That means, she and Rohan need to find out who's under the mask before it's too late.",
+        "scream2RevengeOfTheGhostTitle": "Scream 2: Revenge of the Ghost",
+        "scream2RevengeOfTheGhostPlot": "Following the events of the first film, terror returns as eerie phone calls and a masked killer seeking revenge resurface—forcing Mina and her friends into another desperate race to uncover the truth and survive.",
+        "scream3TheLastScareTitle": "Scream 3: The Last Scare",
+        "scream3TheLastScarePlot": "In a chilling final chapter, the Ghostface killer returns to finish what began, pushing the survivors to confront the dark secrets of the past and end the nightmare once and for all."
     }
 };
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
