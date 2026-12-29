@@ -976,9 +976,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-kids',
+        name: 'Buhooth Kids',
+        number: '0012',
+        logo: 'https://up6.cc/2026/12/179855821305761.jpeg',
+        streamUrl: 'https://canva.link/465bt6huhlucs9h',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-hikayat',
         name: 'Buhooth Hikayat',
-        number: '0012',
+        number: '0013',
         logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
         streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
@@ -986,7 +994,7 @@ const channels = [
     {
         id: 'buhooth-crime',
         name: 'Buhooth Crime',
-        number: '0013',
+        number: '0014',
         logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
         streamUrl: 'https://canva.link/nxfiim4go1n6czl',
         category: 'OUR_CHANNELS'
@@ -994,7 +1002,7 @@ const channels = [
     {
         id: 'buhooth-romance',
         name: 'Buhooth Romance',
-        number: '0014',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
         streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
         category: 'OUR_CHANNELS'
@@ -1002,15 +1010,23 @@ const channels = [
     {
         id: 'buhooth-action',
         name: 'Buhooth Action',
-        number: '0015',
+        number: '0016',
         logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
         streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-extreme',
+        name: 'Buhooth Extreme',
+        number: '0017',
+        logo: 'https://up6.cc/2026/12/179855965060211.jpeg',
+        streamUrl: 'https://canva.link/ey4bs42zznossj5',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-fantasy',
         name: 'Buhooth Fantasy',
-        number: '0016',
+        number: '0018',
         logo: 'https://up6.cc/2026/12/179831178427961.jpeg',
         streamUrl: 'https://canva.link/t8dq19yanhnqfym',
         category: 'OUR_CHANNELS'
@@ -1018,15 +1034,23 @@ const channels = [
     {
         id: 'buhooth-classic',
         name: 'Buhooth Classic',
-        number: '0017',
+        number: '0019',
         logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
         streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-select',
+        name: 'Buhooth Select',
+        number: '0020',
+        logo: 'https://up6.cc/2026/12/179856174817511.jpeg',
+        streamUrl: 'https://canva.link/if0snlix52c2se4',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-replay',
         name: 'Buhooth Replay',
-        number: '0018',
+        number: '0021',
         logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
         streamUrl: 'https://canva.link/86hgc34nndku1vv',
         category: 'OUR_CHANNELS'
@@ -1034,7 +1058,7 @@ const channels = [
     {
         id: 'buhooth-365',
         name: 'Buhooth 365',
-        number: '0019',
+        number: '0022',
         logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
         streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
         category: 'OUR_CHANNELS'
@@ -1042,7 +1066,7 @@ const channels = [
     {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0020',
+        number: '0023',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -5717,6 +5741,99 @@ const movies = [
             'English'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'scream-a-short-gacha-horror-film',
+        title: 'screamShortGachaTitle',
+        year: 2018,
+        posterUrl: 'https://up6.cc/2026/12/179842154591081.jpg',
+        ageRating: 18,
+        rating: 7.4,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'screamShortGachaPlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/H_PFxhBH7jk?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'scream-2-revenge-of-the-ghost',
+        title: 'scream2RevengeOfTheGhostTitle',
+        year: 2020,
+        posterUrl: 'https://up6.cc/2026/12/179842185430091.jpg',
+        ageRating: 18,
+        rating: 7.5,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'scream2RevengeOfTheGhostPlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/RU9WWooxsUo?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
+    },
+    {
+        id: 'scream-3-the-last-scare',
+        title: 'scream3TheLastScareTitle',
+        year: 2025,
+        posterUrl: 'https://up6.cc/2026/12/179842192672931.jpg',
+        ageRating: 18,
+        rating: 7.6,
+        genres: [
+            'Horror',
+            'Thriller',
+            'Mystery',
+            'Animation',
+            'Youth'
+        ],
+        description: 'scream3TheLastScarePlot',
+        category: '4Entertainment Original',
+        subCategories: [
+            'MineScope Original',
+            '4Entertainment Original',
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne',
+            'Original Movies',
+            'Adult Content'
+        ],
+        streamUrl: 'https://www.youtube.com/embed/GQ_0omL5Liw?autoplay=1',
+        audioTracks: [
+            'English'
+        ],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -6904,6 +7021,14 @@ const series = [
                         thumbnailUrl: 'https://up6.cc/2026/12/179791069789641.jpeg',
                         description: 'voices_s1e19_desc',
                         ageRating: 12
+                    },
+                    {
+                        episodeNumber: 20,
+                        title: 'voices_s1e20_title',
+                        streamUrl: 'https://files.catbox.moe/jws95x.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/1798418902651.jpeg',
+                        description: 'voices_s1e20_desc',
+                        ageRating: 12
                     }
                 ]
             }
@@ -7769,7 +7894,7 @@ const series = [
     {
         id: 'chloe-the-butterfly-girl',
         title: 'chloeTheButterflyGirl',
-        year: '2025-2026',
+        year: '2025-',
         posterUrl: 'https://up6.cc/2026/12/179838573712661.png',
         ageRating: 12,
         rating: 7.5,
@@ -7868,6 +7993,14 @@ const series = [
                         description: 'chloe_s1e10_desc',
                         ageRating: 12,
                         thumbnailUrl: 'https://b.top4top.io/p_3971r92841.png'
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'chloe_s1e11_title',
+                        streamUrl: 'https://files.catbox.moe/wed97d.mp4',
+                        description: 'chloe_s1e11_desc',
+                        ageRating: 12,
+                        thumbnailUrl: 'https://up6.cc/2026/12/179848523974821.png'
                     }
                 ]
             }
@@ -17470,7 +17603,7 @@ const series = [
     {
         id: 'speedpaint',
         title: 'speedpaintTitle',
-        year: '2023-',
+        year: '2023-2026',
         posterUrl: '/images/speedpaint.jpg',
         ageRating: 12,
         rating: 8.5,
@@ -23565,7 +23698,7 @@ const series = [
     {
         id: 'sevdigim-sensin',
         title: 'sevdigimSensinTitle',
-        year: '2026-',
+        year: '2026',
         posterUrl: 'https://up6.cc/2026/12/179838580516323.jpg',
         ageRating: 14,
         rating: 7.7,
@@ -23795,6 +23928,13 @@ const series = [
                         episodeNumber: 14,
                         title: 'Episode 14',
                         streamUrl: 'https://arabhd.onl/embed-56zpj70bq798.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
+                        ageRating: 14
+                    },
+                    {
+                        episodeNumber: 15,
+                        title: 'Episode 15',
+                        streamUrl: 'https://arabhd.onl/embed-f7p4y1eublls.html',
                         thumbnailUrl: 'https://up6.cc/2026/12/179755652289751.jpg',
                         ageRating: 14
                     }
@@ -24649,6 +24789,119 @@ const series = [
                         title: 'Episode 8',
                         streamUrl: 'https://www.youtube.com/embed/2YXUewDzclY?autoplay=1',
                         thumbnailUrl: 'https://img.youtube.com/vi/2YXUewDzclY/hqdefault.jpg',
+                        ageRating: 16
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        id: 'alrawabi-school-for-girls',
+        title: 'alRawabiSchoolForGirlsTitle',
+        year: '2021-2024',
+        posterUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+        ageRating: 16,
+        rating: 7.3,
+        genres: [
+            'Teen drama'
+        ],
+        description: 'alRawabiSchoolForGirlsPlot',
+        category: 'Netflix',
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: [],
+        seasons: [
+            {
+                seasonNumber: 1,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-01.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-02.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-03.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-04.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-05.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://videos.alooytv.work/arabic-series/qow6z36e4550/episode-06.mp4',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    }
+                ]
+            },
+            {
+                seasonNumber: 2,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0zfilehn73zk.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-5bqsl5pumztv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-6h5hxvx72grp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-pzfhe1lxt0ub.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-cbqpp75juoes.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0150tdfjvvjq.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
                         ageRating: 16
                     }
                 ]
