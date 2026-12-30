@@ -938,9 +938,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-massia',
+        name: 'Buhooth Massia',
+        number: '0008',
+        logo: 'https://up6.cc/2026/12/179860235679221.jpeg',
+        streamUrl: 'https://canva.link/j3qdmnrb1mjjul3',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0008',
+        number: '0009',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -951,7 +959,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0009',
+        number: '0010',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -962,7 +970,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0010',
+        number: '0011',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -970,23 +978,47 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0011',
+        number: '0012',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-kids',
+        name: 'Buhooth Kids',
+        number: '0013',
+        logo: 'https://up6.cc/2026/12/179855821305761.jpeg',
+        streamUrl: 'https://canva.link/465bt6huhlucs9h',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-max',
+        name: 'Buhooth Max',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/17986023569042.jpeg',
+        streamUrl: 'https://canva.link/kvod7j6i6zfb6r6',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-hikayat',
         name: 'Buhooth Hikayat',
-        number: '0012',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
         streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-drama',
+        name: 'Buhooth Drama',
+        number: '0016',
+        logo: 'https://up6.cc/2026/12/179860235698793.jpeg',
+        streamUrl: 'https://canva.link/rvpo7dm77tqa3jr',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-crime',
         name: 'Buhooth Crime',
-        number: '0013',
+        number: '0017',
         logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
         streamUrl: 'https://canva.link/nxfiim4go1n6czl',
         category: 'OUR_CHANNELS'
@@ -994,7 +1026,7 @@ const channels = [
     {
         id: 'buhooth-romance',
         name: 'Buhooth Romance',
-        number: '0014',
+        number: '0018',
         logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
         streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
         category: 'OUR_CHANNELS'
@@ -1002,15 +1034,23 @@ const channels = [
     {
         id: 'buhooth-action',
         name: 'Buhooth Action',
-        number: '0015',
+        number: '0019',
         logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
         streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-extreme',
+        name: 'Buhooth Extreme',
+        number: '0020',
+        logo: 'https://up6.cc/2026/12/179859012451021.jpeg',
+        streamUrl: 'https://canva.link/ey4bs42zznossj5',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-fantasy',
         name: 'Buhooth Fantasy',
-        number: '0016',
+        number: '0021',
         logo: 'https://up6.cc/2026/12/179831178427961.jpeg',
         streamUrl: 'https://canva.link/t8dq19yanhnqfym',
         category: 'OUR_CHANNELS'
@@ -1018,15 +1058,23 @@ const channels = [
     {
         id: 'buhooth-classic',
         name: 'Buhooth Classic',
-        number: '0017',
+        number: '0022',
         logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
         streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-select',
+        name: 'Buhooth Select',
+        number: '0023',
+        logo: 'https://up6.cc/2026/12/179856174817511.jpeg',
+        streamUrl: 'https://canva.link/if0snlix52c2se4',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-replay',
         name: 'Buhooth Replay',
-        number: '0018',
+        number: '0024',
         logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
         streamUrl: 'https://canva.link/86hgc34nndku1vv',
         category: 'OUR_CHANNELS'
@@ -1034,7 +1082,7 @@ const channels = [
     {
         id: 'buhooth-365',
         name: 'Buhooth 365',
-        number: '0019',
+        number: '0025',
         logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
         streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
         category: 'OUR_CHANNELS'
@@ -1042,7 +1090,7 @@ const channels = [
     {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0020',
+        number: '0026',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -7870,7 +7918,7 @@ const series = [
     {
         id: 'chloe-the-butterfly-girl',
         title: 'chloeTheButterflyGirl',
-        year: '2025-2026',
+        year: '2025-',
         posterUrl: 'https://up6.cc/2026/12/179838573712661.png',
         ageRating: 12,
         rating: 7.5,
@@ -7969,6 +8017,22 @@ const series = [
                         description: 'chloe_s1e10_desc',
                         ageRating: 12,
                         thumbnailUrl: 'https://b.top4top.io/p_3971r92841.png'
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'chloe_s1e11_title',
+                        streamUrl: 'https://files.catbox.moe/wed97d.mp4',
+                        description: 'chloe_s1e11_desc',
+                        ageRating: 12,
+                        thumbnailUrl: 'https://up6.cc/2026/12/179848523974821.png'
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'chloe_s1e12_title',
+                        streamUrl: 'https://files.catbox.moe/4fncne.mp4',
+                        description: 'chloe_s1e12_desc',
+                        ageRating: 12,
+                        thumbnailUrl: 'https://up6.cc/2026/12/179857778627491.png'
                     }
                 ]
             }
@@ -24826,6 +24890,53 @@ const series = [
                         ageRating: 16
                     }
                 ]
+            },
+            {
+                seasonNumber: 2,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0zfilehn73zk.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-5bqsl5pumztv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-6h5hxvx72grp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-pzfhe1lxt0ub.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-cbqpp75juoes.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0150tdfjvvjq.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    }
+                ]
             }
         ]
     }
@@ -25401,13 +25512,8 @@ const SERIES_PAGE_CHIPS = [
         numbered: true
     },
     {
-        id: 'korean',
-        labelKey: 'koreanSeries',
-        numbered: true
-    },
-    {
-        id: 'japanese',
-        labelKey: 'japaneseSeries',
+        id: 'asian',
+        labelKey: 'asianSeries',
         numbered: true
     },
     {
@@ -25896,18 +26002,11 @@ function SeriesPage() {
                         return item.category === 'Turkish Series' || item.category === 'مسلسلات تركية' || ((_item_subCategories = item.subCategories) === null || _item_subCategories === void 0 ? void 0 : _item_subCategories.includes('Turkish Series')) || ((_item_subCategories1 = item.subCategories) === null || _item_subCategories1 === void 0 ? void 0 : _item_subCategories1.includes('مسلسلات تركية')) || ((_item_audioTracks = item.audioTracks) === null || _item_audioTracks === void 0 ? void 0 : _item_audioTracks.includes('Turkish'));
                     }
                 }["SeriesPage.useMemo[displayedSeries]"]);
-            } else if (activeCategory === 'korean') {
+            } else if (activeCategory === 'asian') {
                 filteredSeries = shuffledSeries.filter({
                     "SeriesPage.useMemo[displayedSeries]": (item)=>{
-                        var _item_subCategories, _item_subCategories1, _item_audioTracks;
-                        return item.category === 'Korean Series' || item.category === 'مسلسلات كورية' || ((_item_subCategories = item.subCategories) === null || _item_subCategories === void 0 ? void 0 : _item_subCategories.includes('Korean Series')) || ((_item_subCategories1 = item.subCategories) === null || _item_subCategories1 === void 0 ? void 0 : _item_subCategories1.includes('مسلسلات كورية')) || ((_item_audioTracks = item.audioTracks) === null || _item_audioTracks === void 0 ? void 0 : _item_audioTracks.includes('Korean'));
-                    }
-                }["SeriesPage.useMemo[displayedSeries]"]);
-            } else if (activeCategory === 'japanese') {
-                filteredSeries = shuffledSeries.filter({
-                    "SeriesPage.useMemo[displayedSeries]": (item)=>{
-                        var _item_subCategories, _item_subCategories1, _item_audioTracks;
-                        return item.category === 'Japanese Series' || item.category === 'مسلسلات يابانية' || ((_item_subCategories = item.subCategories) === null || _item_subCategories === void 0 ? void 0 : _item_subCategories.includes('Japanese Series')) || ((_item_subCategories1 = item.subCategories) === null || _item_subCategories1 === void 0 ? void 0 : _item_subCategories1.includes('مسلسلات يابانية')) || ((_item_audioTracks = item.audioTracks) === null || _item_audioTracks === void 0 ? void 0 : _item_audioTracks.includes('Japanese'));
+                        var _item_subCategories, _item_subCategories1, _item_subCategories2, _item_subCategories3, _item_subCategories4, _item_subCategories5, _item_audioTracks, _item_audioTracks1;
+                        return item.category === 'Asian Series' || item.category === 'مسلسلات آسيوية' || item.category === 'Korean Series' || item.category === 'مسلسلات كورية' || item.category === 'Japanese Series' || item.category === 'مسلسلات يابانية' || ((_item_subCategories = item.subCategories) === null || _item_subCategories === void 0 ? void 0 : _item_subCategories.includes('Asian Series')) || ((_item_subCategories1 = item.subCategories) === null || _item_subCategories1 === void 0 ? void 0 : _item_subCategories1.includes('مسلسلات آسيوية')) || ((_item_subCategories2 = item.subCategories) === null || _item_subCategories2 === void 0 ? void 0 : _item_subCategories2.includes('Korean Series')) || ((_item_subCategories3 = item.subCategories) === null || _item_subCategories3 === void 0 ? void 0 : _item_subCategories3.includes('مسلسلات كورية')) || ((_item_subCategories4 = item.subCategories) === null || _item_subCategories4 === void 0 ? void 0 : _item_subCategories4.includes('Japanese Series')) || ((_item_subCategories5 = item.subCategories) === null || _item_subCategories5 === void 0 ? void 0 : _item_subCategories5.includes('مسلسلات يابانية')) || ((_item_audioTracks = item.audioTracks) === null || _item_audioTracks === void 0 ? void 0 : _item_audioTracks.includes('Korean')) || ((_item_audioTracks1 = item.audioTracks) === null || _item_audioTracks1 === void 0 ? void 0 : _item_audioTracks1.includes('Japanese'));
                     }
                 }["SeriesPage.useMemo[displayedSeries]"]);
             } else if (activeCategory === 'ramadan') {
@@ -25954,7 +26053,7 @@ function SeriesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 299,
+                lineNumber: 312,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -25974,11 +26073,11 @@ function SeriesPage() {
                                     color: 'white',
                                     border: 'none'
                                 } : {},
-                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === 'd-television' && "bg-[#AA00FF] hover:bg-[#AA00FF]/90 text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'canal-plus' && "bg-black hover:bg-black/90 text-white border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent", activeChip === chip.label && chip.id === 'japanese' && "bg-white hover:bg-white/90 text-[#8a0020] border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
+                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === 'd-television' && "bg-[#AA00FF] hover:bg-[#AA00FF]/90 text-white border-transparent", activeChip === chip.label && chip.id === '4entertainment' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'r-plus' && "bg-[#212121] hover:bg-[#212121]/90 text-[#ff0000] border-transparent", activeChip === chip.label && chip.id === 'verta' && "bg-[#752EE5] hover:bg-[#752EE5]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'kidztoonz' && "bg-[#ffb700] hover:bg-[#ffb700]/90 text-[#0088ff] border-transparent", activeChip === chip.label && chip.id === 'virginsone' && "bg-[#e30000] text-white hover:bg-[#e30000]/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'canal-plus' && "bg-black hover:bg-black/90 text-white border-transparent", activeChip === chip.label && chip.id === 'mbc-shahid' && "bg-gradient-to-r from-[#00D358] via-[#00CC99] to-[#0099FF] text-white border-transparent", activeChip === chip.label && chip.id === 'animation' && "bg-gradient-to-r from-blue-500 to-cyan-500 text-white", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'telenovelas' && "bg-gradient-to-r from-[#bf17a3] to-[#a317bf] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent", activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'asian' && "bg-white hover:bg-white/90 border-transparent", activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"),
                                 onClick: ()=>handleChipClick(chip.label),
-                                children: activeChip === chip.label && chip.id === 'korean' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                children: activeChip === chip.label && chip.id === 'asian' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                     style: {
-                                        backgroundImage: 'linear-gradient(to right, #00042b, #e81010)',
+                                        backgroundImage: 'linear-gradient(to right, #00042b, #e81010, #8a0020)',
                                         WebkitBackgroundClip: 'text',
                                         backgroundClip: 'text',
                                         color: 'transparent'
@@ -25986,28 +26085,28 @@ function SeriesPage() {
                                     children: chip.label
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/(main)/series/page.tsx",
-                                    lineNumber: 343,
+                                    lineNumber: 355,
                                     columnNumber: 17
                                 }, this) : chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                                lineNumber: 303,
+                                lineNumber: 316,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 301,
+                        lineNumber: 314,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 359,
+                        lineNumber: 371,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 300,
+                lineNumber: 313,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26018,7 +26117,7 @@ function SeriesPage() {
                         type: "series"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 364,
+                        lineNumber: 376,
                         columnNumber: 15
                     }, this)) : displayedSeries.map((item)=>{
                     const isFuture = item.premiereDate && new Date(item.premiereDate) > new Date();
@@ -26034,13 +26133,13 @@ function SeriesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, item.id, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 373,
+                        lineNumber: 385,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 361,
+                lineNumber: 373,
                 columnNumber: 7
             }, this),
             !loading && displayedSeries.length === 0 && ((_chips_find = chips.find((c)=>c.label === activeChip)) === null || _chips_find === void 0 ? void 0 : _chips_find.id) === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -26050,26 +26149,26 @@ function SeriesPage() {
                         children: t('noFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 389,
+                        lineNumber: 401,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteSeries')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/series/page.tsx",
-                        lineNumber: 390,
+                        lineNumber: 402,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/series/page.tsx",
-                lineNumber: 388,
+                lineNumber: 400,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/series/page.tsx",
-        lineNumber: 298,
+        lineNumber: 311,
         columnNumber: 5
     }, this);
 }

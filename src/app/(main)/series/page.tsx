@@ -264,10 +264,23 @@ export default function SeriesPage() {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Crime Series' || item.category === 'مسلسلات جريمة' || item.subCategories?.includes('Crime Series') || item.subCategories?.includes('مسلسلات جريمة'));
     } else if (activeCategory === 'turkish') {
         filteredSeries = shuffledSeries.filter(item => item.category === 'Turkish Series' || item.category === 'مسلسلات تركية' || item.subCategories?.includes('Turkish Series') || item.subCategories?.includes('مسلسلات تركية') || item.audioTracks?.includes('Turkish'));
-    } else if (activeCategory === 'korean') {
-        filteredSeries = shuffledSeries.filter(item => item.category === 'Korean Series' || item.category === 'مسلسلات كورية' || item.subCategories?.includes('Korean Series') || item.subCategories?.includes('مسلسلات كورية') || item.audioTracks?.includes('Korean'));
-    } else if (activeCategory === 'japanese') {
-        filteredSeries = shuffledSeries.filter(item => item.category === 'Japanese Series' || item.category === 'مسلسلات يابانية' || item.subCategories?.includes('Japanese Series') || item.subCategories?.includes('مسلسلات يابانية') || item.audioTracks?.includes('Japanese'));
+    } else if (activeCategory === 'asian') {
+        filteredSeries = shuffledSeries.filter(item =>
+          item.category === 'Asian Series' ||
+          item.category === 'مسلسلات آسيوية' ||
+          item.category === 'Korean Series' ||
+          item.category === 'مسلسلات كورية' ||
+          item.category === 'Japanese Series' ||
+          item.category === 'مسلسلات يابانية' ||
+          item.subCategories?.includes('Asian Series') ||
+          item.subCategories?.includes('مسلسلات آسيوية') ||
+          item.subCategories?.includes('Korean Series') ||
+          item.subCategories?.includes('مسلسلات كورية') ||
+          item.subCategories?.includes('Japanese Series') ||
+          item.subCategories?.includes('مسلسلات يابانية') ||
+          item.audioTracks?.includes('Korean') ||
+          item.audioTracks?.includes('Japanese')
+        );
     } else if (activeCategory === 'ramadan') {
       filteredSeries = shuffledSeries.filter(item => item.category === 'Ramadan' || item.id === 'tango' || item.id === 'cello' || item.id === 'julia' || item.id === 'abousi-al-jameel' || item.id === 'yomyat-fawazeer');
     } else if (activeCategory === 'adult-toggle') {
@@ -333,16 +346,15 @@ export default function SeriesPage() {
                 activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90 border-transparent",
                 activeChip === chip.label && chip.id === 'crime' && "bg-[#2a5242] hover:bg-[#2a5242]/90 text-white border-transparent",
                 activeChip === chip.label && chip.id === 'turkish' && "bg-[#fc0303] hover:bg-[#fc0303]/90 text-white border-transparent",
-                activeChip === chip.label && chip.id === 'korean' && "bg-white hover:bg-white/90 border-transparent",
-                activeChip === chip.label && chip.id === 'japanese' && "bg-white hover:bg-white/90 text-[#8a0020] border-transparent",
+                activeChip === chip.label && chip.id === 'asian' && "bg-white hover:bg-white/90 border-transparent",
                 activeChip === chip.label && chip.id === 'ramadan' && "bg-gradient-to-r from-[#001b47] to-[#000f5c] text-[#ffe58f] border-transparent"
               )}
               onClick={() => handleChipClick(chip.label)}
             >
-              {activeChip === chip.label && chip.id === 'korean' ? (
+              {activeChip === chip.label && chip.id === 'asian' ? (
                 <span
                   style={{
-                    backgroundImage: 'linear-gradient(to right, #00042b, #e81010)',
+                    backgroundImage: 'linear-gradient(to right, #00042b, #e81010, #8a0020)',
                     WebkitBackgroundClip: 'text',
                     backgroundClip: 'text',
                     color: 'transparent',
