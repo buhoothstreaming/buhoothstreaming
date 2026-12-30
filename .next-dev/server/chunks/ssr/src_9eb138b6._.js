@@ -792,9 +792,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-massia',
+        name: 'Buhooth Massia',
+        number: '0008',
+        logo: 'https://up6.cc/2026/12/179860235679221.jpeg',
+        streamUrl: 'https://canva.link/j3qdmnrb1mjjul3',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0008',
+        number: '0009',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -805,7 +813,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0009',
+        number: '0010',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -816,7 +824,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0010',
+        number: '0011',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -824,7 +832,7 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0011',
+        number: '0012',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
@@ -832,23 +840,39 @@ const channels = [
     {
         id: 'buhooth-kids',
         name: 'Buhooth Kids',
-        number: '0012',
+        number: '0013',
         logo: 'https://up6.cc/2026/12/179855821305761.jpeg',
         streamUrl: 'https://canva.link/465bt6huhlucs9h',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-max',
+        name: 'Buhooth Max',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/17986023569042.jpeg',
+        streamUrl: 'https://canva.link/kvod7j6i6zfb6r6',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-hikayat',
         name: 'Buhooth Hikayat',
-        number: '0013',
+        number: '0015',
         logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
         streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-drama',
+        name: 'Buhooth Drama',
+        number: '0016',
+        logo: 'https://up6.cc/2026/12/179860235698793.jpeg',
+        streamUrl: 'https://canva.link/rvpo7dm77tqa3jr',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-crime',
         name: 'Buhooth Crime',
-        number: '0014',
+        number: '0017',
         logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
         streamUrl: 'https://canva.link/nxfiim4go1n6czl',
         category: 'OUR_CHANNELS'
@@ -856,7 +880,7 @@ const channels = [
     {
         id: 'buhooth-romance',
         name: 'Buhooth Romance',
-        number: '0015',
+        number: '0018',
         logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
         streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
         category: 'OUR_CHANNELS'
@@ -864,7 +888,7 @@ const channels = [
     {
         id: 'buhooth-action',
         name: 'Buhooth Action',
-        number: '0016',
+        number: '0019',
         logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
         streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
         category: 'OUR_CHANNELS'
@@ -872,15 +896,15 @@ const channels = [
     {
         id: 'buhooth-extreme',
         name: 'Buhooth Extreme',
-        number: '0017',
-        logo: 'https://up6.cc/2026/12/179855965060211.jpeg',
+        number: '0020',
+        logo: 'https://up6.cc/2026/12/179859012451021.jpeg',
         streamUrl: 'https://canva.link/ey4bs42zznossj5',
         category: 'OUR_CHANNELS'
     },
     {
         id: 'buhooth-fantasy',
         name: 'Buhooth Fantasy',
-        number: '0018',
+        number: '0021',
         logo: 'https://up6.cc/2026/12/179831178427961.jpeg',
         streamUrl: 'https://canva.link/t8dq19yanhnqfym',
         category: 'OUR_CHANNELS'
@@ -888,7 +912,7 @@ const channels = [
     {
         id: 'buhooth-classic',
         name: 'Buhooth Classic',
-        number: '0019',
+        number: '0022',
         logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
         streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
         category: 'OUR_CHANNELS'
@@ -896,7 +920,7 @@ const channels = [
     {
         id: 'buhooth-select',
         name: 'Buhooth Select',
-        number: '0020',
+        number: '0023',
         logo: 'https://up6.cc/2026/12/179856174817511.jpeg',
         streamUrl: 'https://canva.link/if0snlix52c2se4',
         category: 'OUR_CHANNELS'
@@ -904,7 +928,7 @@ const channels = [
     {
         id: 'buhooth-replay',
         name: 'Buhooth Replay',
-        number: '0021',
+        number: '0024',
         logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
         streamUrl: 'https://canva.link/86hgc34nndku1vv',
         category: 'OUR_CHANNELS'
@@ -912,7 +936,7 @@ const channels = [
     {
         id: 'buhooth-365',
         name: 'Buhooth 365',
-        number: '0022',
+        number: '0025',
         logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
         streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
         category: 'OUR_CHANNELS'
@@ -920,7 +944,7 @@ const channels = [
     {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0023',
+        number: '0026',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -7855,6 +7879,14 @@ const series = [
                         description: 'chloe_s1e11_desc',
                         ageRating: 12,
                         thumbnailUrl: 'https://up6.cc/2026/12/179848523974821.png'
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'chloe_s1e12_title',
+                        streamUrl: 'https://files.catbox.moe/4fncne.mp4',
+                        description: 'chloe_s1e12_desc',
+                        ageRating: 12,
+                        thumbnailUrl: 'https://up6.cc/2026/12/179857778627491.png'
                     }
                 ]
             }
