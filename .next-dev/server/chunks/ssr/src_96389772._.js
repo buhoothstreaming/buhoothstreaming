@@ -717,7 +717,8 @@ const adVideos = [
     "https://l.top4top.io/m_3962po4dw1.mp4",
     "https://l.top4top.io/m_3981dl0yd1.mp4",
     "https://e.top4top.io/m_39821kvwx1.mov",
-    "https://files.catbox.moe/884phf.mp4"
+    "https://files.catbox.moe/884phf.mp4",
+    "https://files.catbox.moe/y3wm34.mp4"
 ];
 const channels = [
     {
@@ -792,9 +793,17 @@ const channels = [
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-massia',
+        name: 'Buhooth Massia',
+        number: '0008',
+        logo: 'https://up6.cc/2026/12/179860235679221.jpeg',
+        streamUrl: 'https://canva.link/j3qdmnrb1mjjul3',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-cinema',
         name: 'Buhooth Cinema',
-        number: '0008',
+        number: '0009',
         logo: 'https://d.top4top.io/p_3795z8kjp1.jpeg',
         streamUrl: [
             'https://canva.link/r3jn6p5hd95r8af',
@@ -805,7 +814,7 @@ const channels = [
     {
         id: 'buhooth-series',
         name: 'Buhooth Series',
-        number: '0009',
+        number: '0010',
         logo: 'https://a.top4top.io/p_3800lenr31.jpeg',
         streamUrl: [
             'https://canva.link/ajf4gj6rn4dp6pj',
@@ -816,7 +825,7 @@ const channels = [
     {
         id: 'buhooth-show',
         name: 'Buhooth Show',
-        number: '0010',
+        number: '0011',
         logo: 'https://c.top4top.io/p_3817elo0e1.jpeg',
         streamUrl: 'https://canva.link/jbcxzzvff2tu9g6',
         category: 'OUR_CHANNELS'
@@ -824,23 +833,55 @@ const channels = [
     {
         id: 'buhooth-fictions',
         name: 'Buhooth Fictions',
-        number: '0011',
+        number: '0012',
         logo: 'https://d.top4top.io/p_38507v5e31.jpeg',
         streamUrl: 'https://canva.link/3oei5nv44alohy3',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-atlantic',
+        name: 'Buhooth Atlantic',
+        number: '0013',
+        logo: 'https://up6.cc/2026/12/179864680611061.jpeg',
+        streamUrl: 'https://canva.link/vk7djy9paao115q',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-kids',
+        name: 'Buhooth Kids',
+        number: '0014',
+        logo: 'https://up6.cc/2026/12/179855821305761.jpeg',
+        streamUrl: 'https://canva.link/465bt6huhlucs9h',
+        category: 'OUR_CHANNELS'
+    },
+    {
+        id: 'buhooth-max',
+        name: 'Buhooth Max',
+        number: '0015',
+        logo: 'https://up6.cc/2026/12/17986023569042.jpeg',
+        streamUrl: 'https://canva.link/kvod7j6i6zfb6r6',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-hikayat',
         name: 'Buhooth Hikayat',
-        number: '0012',
+        number: '0016',
         logo: 'https://up6.cc/2026/12/179638897706941.jpeg',
         streamUrl: 'https://canva.link/wcxj48fq5gg1esf',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-drama',
+        name: 'Buhooth Drama',
+        number: '0017',
+        logo: 'https://up6.cc/2026/12/179860235698793.jpeg',
+        streamUrl: 'https://canva.link/rvpo7dm77tqa3jr',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-crime',
         name: 'Buhooth Crime',
-        number: '0013',
+        number: '0018',
         logo: 'https://up6.cc/2026/12/179801874148921.jpeg',
         streamUrl: 'https://canva.link/nxfiim4go1n6czl',
         category: 'OUR_CHANNELS'
@@ -848,7 +889,7 @@ const channels = [
     {
         id: 'buhooth-romance',
         name: 'Buhooth Romance',
-        number: '0014',
+        number: '0019',
         logo: 'https://up6.cc/2026/12/179830319090011.jpeg',
         streamUrl: 'https://canva.link/ib8o5bhmjfwv4pc',
         category: 'OUR_CHANNELS'
@@ -856,15 +897,23 @@ const channels = [
     {
         id: 'buhooth-action',
         name: 'Buhooth Action',
-        number: '0015',
+        number: '0020',
         logo: 'https://up6.cc/2026/12/179830434313721.jpeg',
         streamUrl: 'https://canva.link/onrjeqhwlgkskrk',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-extreme',
+        name: 'Buhooth Extreme',
+        number: '0021',
+        logo: 'https://up6.cc/2026/12/179859012451021.jpeg',
+        streamUrl: 'https://canva.link/ey4bs42zznossj5',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-fantasy',
         name: 'Buhooth Fantasy',
-        number: '0016',
+        number: '0022',
         logo: 'https://up6.cc/2026/12/179831178427961.jpeg',
         streamUrl: 'https://canva.link/t8dq19yanhnqfym',
         category: 'OUR_CHANNELS'
@@ -872,15 +921,23 @@ const channels = [
     {
         id: 'buhooth-classic',
         name: 'Buhooth Classic',
-        number: '0017',
+        number: '0023',
         logo: 'https://up6.cc/2026/12/179830901977311.jpeg',
         streamUrl: 'https://canva.link/8sb1c1rgsbz2joc',
         category: 'OUR_CHANNELS'
     },
     {
+        id: 'buhooth-select',
+        name: 'Buhooth Select',
+        number: '0024',
+        logo: 'https://up6.cc/2026/12/179856174817511.jpeg',
+        streamUrl: 'https://canva.link/if0snlix52c2se4',
+        category: 'OUR_CHANNELS'
+    },
+    {
         id: 'buhooth-replay',
         name: 'Buhooth Replay',
-        number: '0018',
+        number: '0025',
         logo: 'https://up6.cc/2026/12/179830702413731.jpeg',
         streamUrl: 'https://canva.link/86hgc34nndku1vv',
         category: 'OUR_CHANNELS'
@@ -888,7 +945,7 @@ const channels = [
     {
         id: 'buhooth-365',
         name: 'Buhooth 365',
-        number: '0019',
+        number: '0026',
         logo: 'https://i.top4top.io/p_3843pg5941.jpeg',
         streamUrl: 'https://canva.link/6fr5dry09dn9wdx',
         category: 'OUR_CHANNELS'
@@ -896,7 +953,7 @@ const channels = [
     {
         id: 'buhooth-cafe',
         name: 'Buhooth Café',
-        number: '0020',
+        number: '0027',
         logo: 'https://up6.cc/2026/12/179717744317641.jpeg',
         streamUrl: 'https://canva.link/y4316piz7vjf0oo',
         category: 'OUR_CHANNELS'
@@ -5664,6 +5721,29 @@ const movies = [
             'English'
         ],
         subtitleTracks: []
+    },
+    {
+        id: 'minescope-christmas-beamer',
+        title: 'minescopeChristmasBeamerTitle',
+        year: 2021,
+        posterUrl: 'https://up6.cc/2026/12/179874067640921.jpg',
+        ageRating: 12,
+        rating: 7.5,
+        genres: [
+            'Adventure'
+        ],
+        description: 'minescopeChristmasBeamerPlot',
+        category: 'سينما الشباب',
+        subCategories: [
+            'سينما الشباب',
+            'Youth Cinema',
+            'VirginsOne'
+        ],
+        streamUrl: 'https://canva.link/zp1ueh5r0mubprt',
+        audioTracks: [
+            'Arabic'
+        ],
+        subtitleTracks: []
     }
 ];
 const series = [
@@ -7724,7 +7804,7 @@ const series = [
     {
         id: 'chloe-the-butterfly-girl',
         title: 'chloeTheButterflyGirl',
-        year: '2025-2026',
+        year: '2025-',
         posterUrl: 'https://up6.cc/2026/12/179838573712661.png',
         ageRating: 12,
         rating: 7.5,
@@ -7823,6 +7903,22 @@ const series = [
                         description: 'chloe_s1e10_desc',
                         ageRating: 12,
                         thumbnailUrl: 'https://b.top4top.io/p_3971r92841.png'
+                    },
+                    {
+                        episodeNumber: 11,
+                        title: 'chloe_s1e11_title',
+                        streamUrl: 'https://files.catbox.moe/wed97d.mp4',
+                        description: 'chloe_s1e11_desc',
+                        ageRating: 12,
+                        thumbnailUrl: 'https://up6.cc/2026/12/179848523974821.png'
+                    },
+                    {
+                        episodeNumber: 12,
+                        title: 'chloe_s1e12_title',
+                        streamUrl: 'https://files.catbox.moe/4fncne.mp4',
+                        description: 'chloe_s1e12_desc',
+                        ageRating: 12,
+                        thumbnailUrl: 'https://up6.cc/2026/12/179857778627491.png'
                     }
                 ]
             }
@@ -24680,6 +24776,53 @@ const series = [
                         ageRating: 16
                     }
                 ]
+            },
+            {
+                seasonNumber: 2,
+                episodes: [
+                    {
+                        episodeNumber: 1,
+                        title: 'Episode 1',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0zfilehn73zk.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 2,
+                        title: 'Episode 2',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-5bqsl5pumztv.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 3,
+                        title: 'Episode 3',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-6h5hxvx72grp.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 4,
+                        title: 'Episode 4',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-pzfhe1lxt0ub.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 5,
+                        title: 'Episode 5',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-cbqpp75juoes.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    },
+                    {
+                        episodeNumber: 6,
+                        title: 'Episode 6',
+                        streamUrl: 'https://vipserver.liiivideo.com/embed-0150tdfjvvjq.html',
+                        thumbnailUrl: 'https://up6.cc/2026/12/17984007142741.jpg',
+                        ageRating: 16
+                    }
+                ]
             }
         ]
     }
@@ -24999,11 +25142,6 @@ const MOVIES_PAGE_CHIPS = [
         numbered: true
     },
     {
-        id: 'minescope',
-        staticLabel: 'MineScope Original Movies',
-        numbered: true
-    },
-    {
         id: 'four-ent',
         staticLabel: '4Entertainment Original Movies',
         numbered: true
@@ -25228,13 +25366,8 @@ const SERIES_PAGE_CHIPS = [
         numbered: true
     },
     {
-        id: 'korean',
-        labelKey: 'koreanSeries',
-        numbered: true
-    },
-    {
-        id: 'japanese',
-        labelKey: 'japaneseSeries',
+        id: 'asian',
+        labelKey: 'asianSeries',
         numbered: true
     },
     {
@@ -25634,14 +25767,11 @@ function MoviesPage() {
             case 'favorites':
                 filteredMovies = shuffledMovies.filter((movie)=>favorites.has(movie.id));
                 break;
-            case 'minescope':
-                filteredMovies = shuffledMovies.filter((movie)=>(movie.category === 'MineScope Original' || movie.category === '4Entertainment Original') && movie.id !== 'love-and-crime');
-                break;
             case 'four-ent':
                 filteredMovies = shuffledMovies.filter((movie)=>movie.category === '4Entertainment Original');
                 break;
             case 'youth-cinema':
-                filteredMovies = shuffledMovies.filter((movie)=>movie.category === 'سينما الشباب' || [
+                filteredMovies = shuffledMovies.filter((movie)=>movie.category === 'سينما الشباب' || movie.category === 'MineScope Original' || movie.category === '4Entertainment Original' || [
                         'the-final-revenge',
                         'creepypasta',
                         'obaydfox-imitating-middle-eastern-clips',
@@ -25794,7 +25924,7 @@ function MoviesPage() {
         children: [
             !loading && showBanner && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$advert$2d$banner$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 464,
+                lineNumber: 463,
                 columnNumber: 34
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -25805,28 +25935,28 @@ function MoviesPage() {
                         children: chips.map((chip)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
                                 size: "sm",
                                 variant: activeChip === chip.label ? 'default' : 'secondary',
-                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === 'minescope' && "bg-[#ff0000] hover:bg-[#ff0000]/90 text-white", activeChip === chip.label && chip.id === 'four-ent' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'youth-cinema' && "bg-gradient-to-r from-[#0022ff] to-[#00aeff] text-white border-transparent", activeChip === chip.label && chip.id === 'hits-originals' && "bg-black text-white hover:bg-black/90", activeChip === chip.label && chip.id === 'docstory' && "bg-black text-white hover:bg-black/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'marvel' && "bg-[#e21b22] hover:bg-[#c4151b] text-white border-transparent shadow-sm", activeChip === chip.label && chip.id === 'paramount' && "bg-[#002473] hover:bg-[#002473]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'pepin' && "bg-[linear-gradient(to_right,#001e4a,#000000,#630000,#e30000)] text-white border-transparent", activeChip === chip.label && chip.id === 'family' && "bg-gradient-to-r from-[#ffaa00] to-[#ff0000] text-white border-transparent", activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90", activeChip === chip.label && chip.id === 'egyptian' && "bg-gradient-to-r from-[#ff1100] via-[#ffffff] to-[#000000] text-[#a37000] border-transparent", activeChip === chip.label && chip.id === 'russian' && "bg-gradient-to-r from-red-600 to-blue-600 text-white border-transparent", activeChip === chip.label && chip.id === 'superhero' && "bg-gradient-to-r from-[#0055ff] to-[#e62429] text-white border-transparent", activeChip === chip.label && chip.id === 'horror' && "bg-gradient-to-r from-[#780000] to-[#4d0000] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'musical' && "bg-gradient-to-r from-[#ba03fc] to-[#fc03ba] text-white border-transparent", activeChip === chip.label && chip.id === 'documentary' && "bg-gradient-to-r from-[#313d39] to-[#313a3d] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'classic' && "bg-gradient-to-r from-[#4a4a4a] to-[#878787] text-white border-transparent", activeChip === chip.label && chip.id === 'christmas' && "bg-[#ffffff] hover:bg-[#ffffff]/90 text-[#ff0000] border-transparent"),
+                                className: (0, __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$lib$2f$utils$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["cn"])("rounded-full h-7 px-3 shrink-0", activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent", activeChip === chip.label && chip.id === 'four-ent' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent", activeChip === chip.label && chip.id === 'youth-cinema' && "bg-gradient-to-r from-[#0022ff] to-[#00aeff] text-white border-transparent", activeChip === chip.label && chip.id === 'hits-originals' && "bg-black text-white hover:bg-black/90", activeChip === chip.label && chip.id === 'docstory' && "bg-black text-white hover:bg-black/90", activeChip === chip.label && chip.id === 'netflix' && "bg-[#E50914] text-white hover:bg-[#E50914]/90 border-transparent", activeChip === chip.label && chip.id === 'marvel' && "bg-[#e21b22] hover:bg-[#c4151b] text-white border-transparent shadow-sm", activeChip === chip.label && chip.id === 'paramount' && "bg-[#002473] hover:bg-[#002473]/90 text-white border-transparent", activeChip === chip.label && chip.id === 'pepin' && "bg-[linear-gradient(to_right,#001e4a,#000000,#630000,#e30000)] text-white border-transparent", activeChip === chip.label && chip.id === 'family' && "bg-gradient-to-r from-[#ffaa00] to-[#ff0000] text-white border-transparent", activeChip === chip.label && chip.id === 'romantic' && "bg-[#ff3da1] hover:bg-[#ff3da1]/90 text-white", activeChip === chip.label && chip.id === 'action' && "bg-yellow-400 text-black hover:bg-yellow-400/90", activeChip === chip.label && chip.id === 'egyptian' && "bg-gradient-to-r from-[#ff1100] via-[#ffffff] to-[#000000] text-[#a37000] border-transparent", activeChip === chip.label && chip.id === 'russian' && "bg-gradient-to-r from-red-600 to-blue-600 text-white border-transparent", activeChip === chip.label && chip.id === 'superhero' && "bg-gradient-to-r from-[#0055ff] to-[#e62429] text-white border-transparent", activeChip === chip.label && chip.id === 'horror' && "bg-gradient-to-r from-[#780000] to-[#4d0000] text-white border-transparent", activeChip === chip.label && chip.id === 'drama' && "bg-gradient-to-r from-[#9003fc] to-[#6200ad] text-white border-transparent", activeChip === chip.label && chip.id === 'musical' && "bg-gradient-to-r from-[#ba03fc] to-[#fc03ba] text-white border-transparent", activeChip === chip.label && chip.id === 'documentary' && "bg-gradient-to-r from-[#313d39] to-[#313a3d] text-white border-transparent", activeChip === chip.label && chip.id === 'comedy' && "bg-[linear-gradient(to_right,#ffa200,#ff8400)] text-white border-transparent", activeChip === chip.label && chip.id === 'fantasy' && "bg-gradient-to-r from-[#007d73] to-[#00c99a] text-white border-transparent", activeChip === chip.label && chip.id === 'classic' && "bg-gradient-to-r from-[#4a4a4a] to-[#878787] text-white border-transparent", activeChip === chip.label && chip.id === 'christmas' && "bg-[#ffffff] hover:bg-[#ffffff]/90 text-[#ff0000] border-transparent"),
                                 onClick: ()=>handleChipClick(chip.label),
                                 children: chip.label
                             }, chip.id, false, {
                                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                                lineNumber: 468,
+                                lineNumber: 467,
                                 columnNumber: 13
                             }, this))
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 466,
+                        lineNumber: 465,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$separator$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Separator"], {}, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 504,
+                        lineNumber: 502,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 465,
+                lineNumber: 464,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -25837,7 +25967,7 @@ function MoviesPage() {
                         type: "movie"
                     }, index, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 509,
+                        lineNumber: 507,
                         columnNumber: 15
                     }, this)) : displayedMovies.map((movie)=>{
                     const isFuture = movie.premiereDate && new Date(movie.premiereDate) > new Date();
@@ -25853,13 +25983,13 @@ function MoviesPage() {
                         onFavoriteToggle: handleFavoriteToggle
                     }, movie.id, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 518,
+                        lineNumber: 516,
                         columnNumber: 17
                     }, this);
                 })
             }, void 0, false, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 506,
+                lineNumber: 504,
                 columnNumber: 7
             }, this),
             !loading && displayedMovies.length === 0 && chips.find((c)=>c.label === activeChip)?.id === 'favorites' && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -25869,26 +25999,26 @@ function MoviesPage() {
                         children: t('noFavoriteMovies')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 534,
+                        lineNumber: 532,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         children: t('addFavoriteMovies')
                     }, void 0, false, {
                         fileName: "[project]/src/app/(main)/movies/page.tsx",
-                        lineNumber: 535,
+                        lineNumber: 533,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/(main)/movies/page.tsx",
-                lineNumber: 533,
+                lineNumber: 531,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/(main)/movies/page.tsx",
-        lineNumber: 463,
+        lineNumber: 462,
         columnNumber: 5
     }, this);
 }

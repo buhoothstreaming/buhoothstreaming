@@ -344,7 +344,12 @@ export default function SearchPage() {
     const isScrollable = is4Ent || isJoyt1 || isAll || isDoc || isFamily || isAdult;
     
     const youthCinemaResults = is4Ent 
-      ? moviesResults.filter(m => youthCinemaIds.includes(m.id) || m.category === 'سينما الشباب') 
+      ? moviesResults.filter(m =>
+          youthCinemaIds.includes(m.id) ||
+          m.category === 'سينما الشباب' ||
+          m.category === 'MineScope Original' ||
+          m.category === '4Entertainment Original'
+        )
       : [];
     
     const regularMoviesResults = moviesResults;

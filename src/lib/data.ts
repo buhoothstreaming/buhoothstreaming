@@ -44,7 +44,9 @@ export const adVideos = [
   "https://l.top4top.io/m_3962po4dw1.mp4",
   "https://l.top4top.io/m_3981dl0yd1.mp4",
   "https://e.top4top.io/m_39821kvwx1.mov",
-  "https://files.catbox.moe/884phf.mp4"
+  "https://files.catbox.moe/884phf.mp4",
+  "https://files.catbox.moe/y3wm34.mp4",
+  "https://files.catbox.moe/3orkbt.mp4"
 ];
 
 export const channels: Channel[] = [
@@ -3661,6 +3663,21 @@ export const movies: Movie[] = [
     subCategories: ['MineScope Original', '4Entertainment Original', 'سينما الشباب', 'Youth Cinema', 'VirginsOne', 'Original Movies', 'Adult Content'],
     streamUrl: 'https://www.youtube.com/embed/GQ_0omL5Liw?autoplay=1',
     audioTracks: ['English'],
+    subtitleTracks: [],
+  },
+  {
+    id: 'minescope-christmas-beamer',
+    title: 'minescopeChristmasBeamerTitle',
+    year: 2021,
+    posterUrl: 'https://up6.cc/2026/12/179874067640921.jpg',
+    ageRating: 12,
+    rating: 7.5,
+    genres: ['Adventure'],
+    description: 'minescopeChristmasBeamerPlot',
+    category: 'سينما الشباب',
+    subCategories: ['سينما الشباب', 'Youth Cinema', 'VirginsOne'],
+    streamUrl: 'https://canva.link/zp1ueh5r0mubprt',
+    audioTracks: ['Arabic'],
     subtitleTracks: [],
   },
 ];

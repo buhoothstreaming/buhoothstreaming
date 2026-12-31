@@ -285,15 +285,14 @@ export default function MoviesPage() {
       case 'favorites':
         filteredMovies = shuffledMovies.filter(movie => favorites.has(movie.id));
         break;
-      case 'minescope':
-        filteredMovies = shuffledMovies.filter(movie => (movie.category === 'MineScope Original' || movie.category === '4Entertainment Original') && movie.id !== 'love-and-crime');
-        break;
       case 'four-ent':
         filteredMovies = shuffledMovies.filter(movie => movie.category === '4Entertainment Original');
         break;
       case 'youth-cinema':
         filteredMovies = shuffledMovies.filter(movie => 
           movie.category === 'سينما الشباب' || 
+          movie.category === 'MineScope Original' ||
+          movie.category === '4Entertainment Original' ||
           ['the-final-revenge', 'creepypasta', 'obaydfox-imitating-middle-eastern-clips', 'minescope-red-wedding', 'best-vs-mbc6', 'mad-hound', 'enemies-to-lovers', 'love-and-crime', 'aphmaus-first-movie', 'master-x-home', 'sonic-unleashed-the-movie', 'ms-playgirl-fell-in-love-with-mr-romantic', 'booty-heroes', 'yomyat-oka-wal-iphone', 'yomyat-oka-wal-playstation', 'the-secret-life-of-wolves', 'forced-to-marry-the-vampire-king', 'life-with-my-crazy-yandere-boyfriend', 'hes-dead-but-hes-still-here', 'ai-girl-is-obsessed-now-hes-hers', 'who-kissed-me-at-monster-high', 'you-should-never-go-to-poppy-playtime', 'alone-on-firewatch', 'i-was-born-wicked-but-im-not-evil', 'im-the-prize-in-a-monster-love-war', 'no-they-are-not-human', 'becoming-a-pink-soldier-in-squid-game', 'my-eyes-are-cursed-so-i-live-alone', 'my-new-sister-controls-monster-high', 'cat-and-dog-forbidden-marriage', 'murder-at-monster-high', 'staying-five-nights-at-school', 'the-life-of-aphmau-the-movie', 'i-accidentally-summoned-a-demon-king', 'cat-and-dogs-forbidden-family', 'yanderes-became-my-bodyguards', 'my-werewolf-boyfriends-dark-secret', 'scream-a-short-gacha-horror-film', 'scream-2-revenge-of-the-ghost', 'scream-3-the-last-scare'].includes(movie.id)
         );
         break;
@@ -471,7 +470,6 @@ export default function MoviesPage() {
               variant={activeChip === chip.label ? 'default' : 'secondary'}
               className={cn("rounded-full h-7 px-3 shrink-0", 
                 activeChip === chip.label && chip.id === 'adult-toggle' && "bg-gradient-to-r from-[#cf2929] to-[#e80000] text-white border-transparent",
-                activeChip === chip.label && chip.id === 'minescope' && "bg-[#ff0000] hover:bg-[#ff0000]/90 text-white",
                 activeChip === chip.label && chip.id === 'four-ent' && "bg-gradient-to-r from-[#000000] to-[#121212] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'youth-cinema' && "bg-gradient-to-r from-[#0022ff] to-[#00aeff] text-white border-transparent",
                 activeChip === chip.label && chip.id === 'hits-originals' && "bg-black text-white hover:bg-black/90",

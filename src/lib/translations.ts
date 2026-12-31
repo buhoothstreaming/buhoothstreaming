@@ -1865,7 +1865,9 @@ export const translations: Record<Language, Record<string, string>> = {
         "scream2RevengeOfTheGhostTitle": "صرخة 2: انتقام الشبح",
         "scream2RevengeOfTheGhostPlot": "بعد أحداث الجزء الأول، يعود الرعب مجدداً حين تظهر مكالمات غامضة وقاتل مقنّع جديد يسعى للانتقام، لتجد مينا وأصدقاؤها أنفسهم في سباق جديد مع الزمن لكشف الحقيقة والنجاة.",
         "scream3TheLastScareTitle": "صرخة 3: الرعب الأخير",
-        "scream3TheLastScarePlot": "في المواجهة الأخيرة والمشوقة، يعود قاتل غوست فيس لإنهاء ما بدأه، مما يدفع الناجين لمواجهة أسرار الماضي المظلمة ومحاولة إيقاف كابوس القناع إلى الأبد."
+        "scream3TheLastScarePlot": "في المواجهة الأخيرة والمشوقة، يعود قاتل غوست فيس لإنهاء ما بدأه، مما يدفع الناجين لمواجهة أسرار الماضي المظلمة ومحاولة إيقاف كابوس القناع إلى الأبد.",
+        "minescopeChristmasBeamerTitle": "ماين سكوب: كريسماس بيمر",
+        "minescopeChristmasBeamerPlot": "مصطفى جيم اوفر ومؤمن طالب يلعبون تحدي باب نؤيل يقول في Hypixel."
     },
     en: {
         "laBreaTitle": "La Brea",
@@ -3733,6 +3735,8 @@ export const translations: Record<Language, Record<string, string>> = {
         "scream2RevengeOfTheGhostTitle": "Scream 2: Revenge of the Ghost",
         "scream2RevengeOfTheGhostPlot": "Following the events of the first film, terror returns as eerie phone calls and a masked killer seeking revenge resurface—forcing Mina and her friends into another desperate race to uncover the truth and survive.",
         "scream3TheLastScareTitle": "Scream 3: The Last Scare",
-        "scream3TheLastScarePlot": "In a chilling final chapter, the Ghostface killer returns to finish what began, pushing the survivors to confront the dark secrets of the past and end the nightmare once and for all."
+        "scream3TheLastScarePlot": "In a chilling final chapter, the Ghostface killer returns to finish what began, pushing the survivors to confront the dark secrets of the past and end the nightmare once and for all.",
+        "minescopeChristmasBeamerTitle": "MineScope: Christmas Beamer",
+        "minescopeChristmasBeamerPlot": "Mostafa Game Over and Moamen Taleb play the Santa Says challenge in Hypixel."
     }
 };

@@ -26,7 +26,6 @@ export const CHANNELS_PAGE_CHIPS: NavigationChipDef[] = [
 export const MOVIES_PAGE_CHIPS: NavigationChipDef[] = [
   { id: 'favorites', labelKey: 'favorites', numbered: true },
   { id: 'all', labelKey: 'all', numbered: true },
-  { id: 'minescope', staticLabel: 'MineScope Original Movies', numbered: true },
   { id: 'four-ent', staticLabel: '4Entertainment Original Movies', numbered: true },
   { id: 'youth-cinema', labelKey: 'youthCinema', numbered: true },
   { id: 'hits-originals', staticLabel: 'HITS Originals', numbered: true },
