@@ -109,6 +109,7 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'bad-santa',
   'bad-santa-2',
   'tendencia',
+  'yeni-sunucu-mahkeme',
   ...APHMAU_GENRE_EXCLUDED_IDS,
 ]);
 
@@ -168,6 +169,7 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'bad-santa',
   'bad-santa-2',
   'booty-heroes',
+  'yeni-sunucu-mahkeme',
   ...APHMAU_GENRE_EXCLUDED_IDS,
 ]);
 
@@ -366,12 +368,14 @@ export default function MoviesPage() {
         break;
       case 'family':
         filteredMovies = shuffledMovies.filter(movie => 
-          movie.category === 'أفلام العائلة' || 
-          movie.category === 'أفلام عائلية' || 
-          movie.subCategories?.includes('أفلام العائلة') || 
-          movie.genres.includes('Family') || 
-          movie.id === 'al-hareefa' || 
-          movie.id === 'al-hareefa-2'
+          movie.id !== 'al-saem-al-kadhib' && (
+            movie.category === 'أفلام العائلة' || 
+            movie.category === 'أفلام عائلية' || 
+            movie.subCategories?.includes('أفلام العائلة') || 
+            movie.genres.includes('Family') || 
+            movie.id === 'al-hareefa' || 
+            movie.id === 'al-hareefa-2'
+          )
         );
         break;
       case 'romantic':

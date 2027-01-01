@@ -35,6 +35,17 @@ const FANTASY_EXCLUDED_IDS = new Set([
   'telegachers',
   'the-music-freaks',
   'valeria-and-erick',
+  'super-craft',
+  'diamond-craft',
+  'giant-blocks',
+  'mustafa-gameover-hardcore',
+  'pixel-craft',
+  'road-to-the-warden',
+  'clans-craft',
+  'sky-craft',
+  'kingdom-of-dragons',
+  'real-craft',
+  'dream-craft',
 ]);
 
 const COMEDY_EXCLUDED_IDS = new Set([
@@ -74,6 +85,17 @@ const COMEDY_EXCLUDED_IDS = new Set([
   'epic-center',
   'ghalaba-craft',
   'django',
+  'lastcraft',
+  'crazy-craft',
+  'super-craft',
+  'pixel-craft',
+  'biome-craft',
+  'sky-craft',
+  'earth-craft',
+  'infinity-craft',
+  'drone-craft',
+  'real-craft',
+  'dream-craft',
 ]);
 
 const DRAMA_EXCLUDED_IDS = new Set([
@@ -103,6 +125,8 @@ const DRAMA_EXCLUDED_IDS = new Set([
   'the-remarried-empress',
   'ghalaba-craft',
   'django',
+  'lastcraft',
+  'mustafa-gameover-hardcore',
 ]);
 
 export default function SeriesPage() {
