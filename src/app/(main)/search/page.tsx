@@ -269,7 +269,9 @@ export default function SearchPage() {
               'drone-craft',
               'real-craft',
               'dream-craft',
-              'cloud-craft'
+              'cloud-craft',
+              'minecraft-tutorials-lastmodded',
+              'surviving-the-lava-world'
             ];
             const youthClassicsSeries = allSeriesPool.filter(s => youthClassicsIds.includes(s.id));
             allContent.push(...getFiltered(youthClassicsSeries).map(s => ({...s, type: 'series' as const})));
